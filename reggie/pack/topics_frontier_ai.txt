@@ -1,0 +1,209 @@
+@topic Tokenization
+@cat tech
+@kw token tokenizer tokenization subword byte pair encoding vocabulary
+@ph byte pair|tokenization|subword|what is a token
+Language models do not read letters or whole words; they read tokens, chunks of text from a fixed vocabulary. Byte-pair encoding builds that vocabulary by repeatedly merging the most frequent adjacent pairs of symbols, so common words become one token and rare words split into pieces. In English a token averages roughly three quarters of a word. Tokenization explains odd failures such as miscounting letters in a word, and it makes some languages costlier to process than others.
+
+@topic Embeddings and meaning vectors
+@cat tech
+@kw embedding embeddings vector semantic similarity word2vec cosine
+@ph embeddings|word2vec|cosine similarity|semantic similarity
+An embedding turns a word, sentence, image or user into a list of numbers so that similar things land near each other in space. Word2vec showed that directions in that space can carry meaning, the famous example being king minus man plus woman landing near queen, though it is only approximate. Closeness is usually measured with cosine similarity, the angle between two vectors. Embeddings power search, recommendations, clustering and the retrieval step in many AI systems.
+
+@topic Attention and context windows
+@cat tech
+@kw attention self-attention context window query key value kv cache
+@ph self attention|context window|attention mechanism|kv cache
+Attention lets each token in a sequence look at every other token and decide how much to draw from it. Each token produces a query, a key and a value; the query is compared with all keys, a softmax turns the scores into weights, and the output is the weighted sum of values. The cost grows with the square of the sequence length, which is why the context window, the amount of text a model can consider at once, is a hard engineering limit. A KV cache stores past keys and values so generation does not recompute them for every new token.
+
+@topic Scaling laws
+@cat tech
+@kw scaling laws chinchilla compute parameters data loss power law
+@ph scaling laws|chinchilla|compute optimal|more compute
+Scaling laws are empirical findings that a language model's loss falls smoothly, roughly as a power law, as parameters, training data and compute grow. A 2020 OpenAI study first charted this, and DeepMind's 2022 Chinchilla work argued that many large models were undertrained: for a fixed compute budget, parameters and data should grow together, at roughly twenty training tokens per parameter. Scaling laws predict average loss well, but they do not guarantee that a specific skill appears at a given size, and returns depend on data quality.
+
+@topic Reinforcement learning
+@cat tech
+@kw reinforcement learning reward agent policy q-learning exploration alphago
+@ph reinforcement learning|reward signal|q learning|alphago
+Reinforcement learning trains an agent by trial and error. The agent observes a state, takes an action, receives a reward and adjusts its policy to collect more reward over time. The hard parts are exploration versus exploitation, credit assignment over long delays, and rewards that can be gamed. It produced AlphaGo, which beat top Go professionals in 2016, and it is now used to shape language models, robot control and game-playing systems.
+
+@topic RLHF and preference tuning
+@cat tech
+@kw rlhf human feedback reward model preference dpo constitutional alignment
+@ph rlhf|human feedback|reward model|constitutional ai|preference tuning
+A pretrained language model predicts text; preference tuning shapes it into an assistant. In reinforcement learning from human feedback, people compare pairs of answers, a reward model learns which answers they prefer, and the language model is then optimised against that reward with methods like PPO. Direct preference optimisation skips the separate reward model. Constitutional AI replaces some human labels with AI feedback guided by written principles. Known risks include sycophancy, where a model flatters the user, and over-optimising a flawed reward.
+
+@topic Fine-tuning and LoRA
+@cat tech
+@kw fine-tuning finetuning lora adapter low-rank peft instruction tuning
+@ph fine tuning|lora|low rank adapter|instruction tuning
+Fine-tuning continues training a pretrained model on a smaller, targeted dataset so it adopts a style, format or specialty. Full fine-tuning updates every weight and is expensive. LoRA freezes the base model and trains small low-rank matrices added to certain layers, so a task adapter may be a tiny fraction of the model's size and many adapters can share one base. Fine-tuning is good for behaviour and format; it is a poor way to add large amounts of fresh factual knowledge, where retrieval usually works better.
+
+@topic Retrieval-augmented generation
+@cat tech
+@kw rag retrieval augmented generation grounding documents chunking citations
+@ph retrieval augmented|rag pipeline|grounded generation
+Retrieval-augmented generation lets a model look things up before answering. Documents are split into chunks and embedded as vectors; at question time the system finds the chunks closest to the query, places them in the prompt and asks the model to answer from them. This gives access to private or recent information, makes citations possible and reduces made-up answers. Quality depends on chunking, retrieval ranking and whether the model really sticks to the supplied text.
+
+@topic Vector databases and similarity search
+@cat tech
+@kw vector database nearest neighbour hnsw ann index similarity search faiss
+@ph vector database|nearest neighbor|nearest neighbour|hnsw
+A vector database stores embeddings and answers the question: which stored vectors are closest to this one? Exact search compares against everything, which is too slow at scale, so systems use approximate nearest-neighbour indexes such as HNSW graphs or clustering schemes, trading a little recall for large speedups. They are usually combined with metadata filters and keyword search. They are a core component of retrieval-augmented generation and recommendation systems.
+
+@topic AI agents and tool use
+@cat tech
+@kw agent agents agentic tool use function calling planning loop autonomous
+@ph ai agent|agentic|tool use|function calling
+An AI agent wraps a language model in a loop: it reads a goal, decides on an action, calls a tool such as search, code execution or a file editor, observes the result and repeats until done. Function calling gives the model a structured way to request tools. Agents can finish multi-step jobs, but errors compound across steps, long tasks need good memory and checkpoints, and tools open security risks such as prompt injection, where hostile text in a web page or document tries to hijack the agent.
+
+@topic Model Context Protocol
+@cat tech
+@kw mcp model context protocol connector server client tools standard
+@ph model context protocol|mcp server|mcp connector
+The Model Context Protocol is an open standard, introduced by Anthropic in November 2024, for connecting AI applications to tools and data. An MCP server exposes capabilities such as tools, resources and prompts over a JSON-RPC based protocol, and an AI application acts as the client. The aim is that one connector works across many assistants instead of every pairing needing custom integration code. Because servers can read data and take actions, permissions and trust in each server matter.
+
+@topic Hallucination in language models
+@cat tech
+@kw hallucination hallucinate confabulation fabricated factual errors grounding
+@ph hallucination|hallucinate|makes things up|confabulation
+A hallucination is fluent output that is false or unsupported, such as an invented citation or a wrong date stated confidently. Models are trained to produce plausible text, and when they lack knowledge they can still produce something plausible. Rates fall with better training, grounding in retrieved documents, tool use and teaching models to say they do not know, but they are not zero. The safe habit is to check important claims against primary sources.
+
+@topic Prompt engineering
+@cat tech
+@kw prompt prompting few-shot zero-shot system prompt instructions examples
+@ph prompt engineering|few shot|zero shot|system prompt|how to prompt
+Good prompts state the task, audience, constraints and desired format plainly, and give the needed context instead of hoping the model guesses it. Worked examples, called few-shot prompting, steer style and structure strongly. Splitting hard jobs into steps, asking for reasoning before a final answer and stating what to do rather than only what to avoid all help. Treat prompts like code: test them on varied cases, change one thing at a time and keep the versions that work.
+
+@topic Reasoning models and test-time compute
+@cat tech
+@kw reasoning chain of thought test-time compute thinking step by step verifier
+@ph chain of thought|reasoning model|test time compute|thinking tokens
+Reasoning models are trained, often with reinforcement learning on problems that have checkable answers, to produce a long chain of thought before the final reply. Spending more computation at answer time, called test-time compute, can raise accuracy on maths, coding and planning, giving a second scaling axis besides bigger training runs. Techniques include sampling many solutions and voting, or scoring steps with a verifier. The trade-offs are higher latency and cost, and a written chain of thought is not guaranteed to be a faithful account of the model's real computation.
+
+@topic Mixture of experts
+@cat tech
+@kw mixture of experts moe router sparse experts gating
+@ph mixture of experts|sparse model|expert routing
+A mixture-of-experts model replaces some dense layers with many parallel expert sub-networks plus a small router that sends each token to just a few of them. The model can hold many more parameters while using only a fraction per token, so quality improves for a given compute cost per token. The catches are that all experts must still sit in memory, routing must be balanced so some experts are not overloaded, and training and serving are more complicated.
+
+@topic Quantization and model compression
+@cat tech
+@kw quantization quantisation int8 4-bit pruning distillation compression inference
+@ph quantization|quantisation|4 bit|model compression|distillation
+Quantization stores a model's weights, and sometimes activations, in fewer bits, for example 8 or 4 instead of 16, shrinking memory and often speeding inference with a small accuracy loss. Pruning removes weights that matter little. Distillation trains a small student model to imitate a larger teacher's outputs. Together these make it possible to run capable models on a laptop or phone, which matters for privacy, cost and offline use.
+
+@topic GPUs and AI hardware
+@cat tech
+@kw gpu gpus tpu tpus tensor core hbm accelerator nvlink training hardware matrix multiplication
+@ph gpus|why are gpus used|tpus|tensor core|ai chips|ai hardware
+Neural networks are dominated by matrix multiplication, which graphics processors do well because they run thousands of simple operations in parallel. Tensor cores accelerate low-precision matrix maths, and Google's TPUs are custom chips built for the same purpose. Often the limit is not arithmetic but memory bandwidth, which is why accelerators use stacked high-bandwidth memory and fast interconnects such as NVLink to link many chips. Large training runs use thousands of accelerators, so power, cooling and networking become central costs.
+
+@topic Diffusion models
+@cat tech
+@kw diffusion model denoising stable diffusion image generation noise latent
+@ph diffusion model|stable diffusion|denoising|image generation
+Diffusion models generate images by learning to reverse a corruption process. During training, noise is added to real images in many small steps and a network learns to predict and remove it; to generate, the model starts from pure noise and denoises step by step, steered by a text embedding. Latent diffusion, used in Stable Diffusion, does this in a compressed space to save compute. The same idea is applied to video, audio and even protein design.
+
+@topic Generative adversarial networks
+@cat tech
+@kw gan generative adversarial generator discriminator goodfellow deepfake
+@ph generative adversarial|gan|discriminator|generator network
+A generative adversarial network, introduced by Ian Goodfellow and colleagues in 2014, pits two networks against each other. A generator makes fake samples and a discriminator tries to tell them from real ones; each improvement in one forces improvement in the other. GANs produced sharp images but training can be unstable and prone to mode collapse. Diffusion models have largely replaced them for image generation, though GANs remain in some real-time and enhancement uses.
+
+@topic Multimodal models
+@cat tech
+@kw multimodal vision language clip image audio video encoder vlm
+@ph multimodal|vision language model|clip model|image understanding
+Multimodal models handle more than one kind of input or output, such as text, images, audio and video. A common design uses an encoder to turn an image or sound into embeddings or tokens that a language model reads next to words. The CLIP model trained images and captions into a shared space so a photo and its description land close together. Multimodality enables describing pictures, reading charts and speaking with voice, but models can still misread fine detail.
+
+@topic Convolutional neural networks
+@cat tech
+@kw convolutional cnn filter kernel pooling alexnet image recognition
+@ph convolutional neural|cnn|alexnet|image recognition
+A convolutional neural network slides small learned filters across an image, detecting edges in early layers and shapes and objects in later ones. Sharing the same filter at every position and pooling nearby responses exploit the fact that images have local structure, so far fewer weights are needed than in a fully connected layer. AlexNet's 2012 ImageNet win started the deep learning boom. Vision transformers now compete with and often replace them at large scale.
+
+@topic Gradient descent and backpropagation
+@cat tech
+@kw gradient descent backpropagation backprop learning rate adam loss optimiser
+@ph gradient descent|backpropagation|learning rate|adam optimizer
+Gradient descent trains a network by repeatedly nudging each weight a little in the direction that lowers the loss. Backpropagation computes all those gradients efficiently by applying the chain rule backwards through the layers. The learning rate sets the step size: too big diverges, too small crawls. Variants such as momentum and Adam adapt steps per weight, and mini-batches estimate the gradient from a small random subset of data.
+
+@topic Overfitting and regularization
+@cat tech
+@kw overfitting underfitting regularization dropout generalization validation bias variance
+@ph overfitting|regularization|dropout|generalization|bias variance
+A model overfits when it memorises quirks of its training data and then does worse on new data; it underfits when it is too simple to capture the pattern. The signature is training error falling while validation error rises. Remedies include more data, simpler models, early stopping, weight decay, dropout and data augmentation. A held-out test set, touched only at the end, gives an honest estimate of real-world performance.
+
+@topic AI safety and alignment
+@cat tech
+@kw ai safety alignment red teaming misuse oversight robustness catastrophic risk
+@ph ai safety|alignment problem|red teaming|ai risk
+AI safety studies how to make powerful systems behave as intended and avoid harm. Concerns range from present issues such as bias, misuse, privacy leaks and unreliable answers to longer-term worries about highly capable systems pursuing goals that differ from human intentions. Practical tools include red-teaming, where testers try to break a model, evaluations for dangerous capabilities, training for honesty and refusal of harmful requests, monitoring, and research on scalable oversight. Experts disagree about how large the long-term risks are and how fast to move.
+
+@topic Mechanistic interpretability
+@cat tech
+@kw interpretability mechanistic features circuits sparse autoencoder superposition neurons
+@ph interpretability|mechanistic|sparse autoencoder|superposition
+Mechanistic interpretability tries to reverse-engineer what is happening inside a trained network. Individual neurons often respond to mixtures of unrelated ideas, a phenomenon called superposition, so researchers use methods such as sparse autoencoders to extract cleaner features and trace circuits showing how features combine to produce an output. Success would help detect deception, debug failures and verify safety, but scaling the methods to the largest models is still an open research problem.
+
+@topic AI benchmarks and evaluation
+@cat tech
+@kw benchmark evaluation eval mmlu swe-bench contamination leaderboard saturation
+@ph benchmark|ai evaluation|data contamination|leaderboard
+Benchmarks are standard test sets used to compare models, such as MMLU for broad knowledge or SWE-bench for fixing real software issues. They suffer from saturation, where top models score near the ceiling, and contamination, where test items leak into training data. Preference arenas rank models by human votes but reward style as well as correctness. Good evaluation combines public benchmarks with private tests that reflect the actual task and checks for robustness and failure cases.
+
+@topic AI regulation and governance
+@cat tech
+@kw ai regulation ai act governance policy law risk-based aida
+@ph ai act|ai regulation|ai governance|aida
+Governments are deciding how to regulate AI. The European Union's AI Act, in force since August 2024 with obligations phased in over several years, takes a risk-based approach: banned practices, strict rules for high-risk uses and transparency duties for others, plus rules for general-purpose models. Canada's proposed Artificial Intelligence and Data Act died when Parliament was prorogued in January 2025, leaving Canada relying on existing privacy, consumer and human-rights law and voluntary codes. Approaches elsewhere range from sector rules to company commitments.
+
+@topic Bias and fairness in AI
+@cat tech
+@kw bias fairness discrimination algorithmic bias audit disparate impact proxies
+@ph algorithmic bias|ai bias|fairness in ai|disparate impact
+AI systems can reproduce or amplify unfairness when training data reflects past discrimination, when some groups are underrepresented, or when seemingly neutral features act as proxies for protected traits. Fairness has several mathematical definitions, such as equal error rates across groups or equal selection rates, and they generally cannot all be satisfied at once, so choosing one is a value judgment. Practical steps include auditing outcomes by group, improving data, keeping humans accountable for high-stakes decisions and documenting limits.
+
+@topic Open-weight models
+@cat tech
+@kw open weights open-weight llama mistral open source model license download
+@ph open weight|open weights|open source model|llama
+An open-weight model is one whose trained parameters are published so anyone can download, run, fine-tune and inspect it, as with Meta's Llama and Mistral's releases. That is not always the same as open source, because training data, code and licence terms may be withheld or restricted. Benefits include privacy, local use, customisation and independent research; concerns include the difficulty of removing safeguards or recalling a model once released.
+
+@topic AlphaFold and AI for science
+@cat sci
+@kw alphafold protein folding deepmind casp structure prediction nobel
+@ph alphafold|protein folding|protein structure prediction
+AlphaFold, from Google DeepMind, predicts a protein's three-dimensional shape from its amino-acid sequence, a problem biologists had worked on for fifty years. AlphaFold2 won the 2020 CASP14 assessment with accuracy close to experiments, and a public database now holds predicted structures for hundreds of millions of proteins. Demis Hassabis and John Jumper shared the 2024 Nobel Prize in Chemistry with David Baker, who was honoured for computational protein design. Predictions still need experimental checking, especially for complexes and flexible regions.
+
+@topic Computer vision
+@cat tech
+@kw computer vision object detection segmentation image classification ocr lidar
+@ph computer vision|object detection|image segmentation|image classification
+Computer vision teaches machines to interpret images and video. Core tasks include classification, which says what is in a picture; detection, which finds and boxes objects; segmentation, which labels every pixel; depth and pose estimation; and optical character recognition. Deep networks trained on large labelled datasets made these tasks reliable enough for medical imaging, factory inspection, photo search and driver assistance, though they can fail on unusual lighting, rare cases or deliberately altered images.
+
+@topic Speech recognition and synthesis
+@cat tech
+@kw speech recognition asr text to speech tts whisper voice synthesis
+@ph speech recognition|text to speech|speech synthesis|voice assistant
+Automatic speech recognition converts audio into text; modern systems, such as OpenAI's Whisper, use transformer networks trained on huge amounts of transcribed audio and handle many languages and accents. Text-to-speech goes the other way, and neural voices now sound natural and can clone a speaker from short samples, which raises consent and fraud concerns. Hard cases include background noise, overlapping speakers, names and technical jargon.
+
+@topic Self-driving cars
+@cat tech
+@kw self-driving autonomous vehicle lidar radar waymo sae levels robotaxi
+@ph self driving|autonomous vehicle|robotaxi|waymo
+Self-driving systems combine sensors such as cameras, radar and lidar with maps and neural networks that detect objects, predict what others will do and plan a path. The SAE scale runs from level 0, no automation, to level 5, driving anywhere without a human. Driver-assistance features are level 2, where the human must supervise. Robotaxi services in limited areas operate with no safety driver, but rare edge cases, bad weather and unpredictable human behaviour make full autonomy everywhere much harder.
+
+@topic Synthetic data
+@cat tech
+@kw synthetic data generated data self-distillation data augmentation simulation
+@ph synthetic data|generated training data|data augmentation
+Synthetic data is training data produced by algorithms, simulators or other models rather than collected from the world. It is useful for rare or sensitive cases, such as medical records or crash scenarios, for filling gaps in coverage and for creating verified reasoning examples. The risks are copying the generator's errors and biases, and model collapse, where repeated training on a model's own output narrows diversity. Mixing in real data and filtering with checks keeps quality up.
+
+@topic Natural language processing
+@cat tech
+@kw nlp natural language processing parsing translation sentiment named entity
+@ph natural language processing|nlp|machine translation|sentiment analysis
+Natural language processing covers how computers handle human language: translation, summarisation, question answering, sentiment analysis, entity recognition and dialogue. The field moved from hand-written grammar rules to statistical methods, then neural networks, and since 2017 to transformer-based language models that handle many tasks with one system. Remaining difficulties include ambiguity, sarcasm, low-resource languages and knowing when a fluent answer is actually correct.

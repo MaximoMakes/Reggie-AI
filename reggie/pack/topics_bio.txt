@@ -1,0 +1,119 @@
+@topic DNA
+@cat sci
+@kw dna gene genome nucleotide base pair
+@ph double helix|genetic code
+DNA is the molecule that stores genetic information in almost all living organisms. It is a double helix of two strands made of four bases: adenine, thymine, cytosine and guanine. Base pairs form specific matches (A-T and C-G). The sequence of bases encodes proteins and regulatory information. Genes are stretches of DNA that are transcribed into RNA and often translated into proteins. The human genome contains about three billion base pairs.
+
+@topic RNA
+@cat sci
+@kw rna messenger transfer ribosomal transcription
+@ph messenger rna|mrna
+RNA is a close chemical relative of DNA, usually single-stranded. Messenger RNA carries the genetic message from DNA to the ribosome. Transfer RNA brings amino acids during protein synthesis. Ribosomal RNA forms the core of the ribosome. Some RNA molecules act as enzymes (ribozymes) or regulate gene expression. RNA viruses use RNA as their genetic material.
+
+@topic Proteins
+@cat sci
+@kw protein amino acid enzyme structure folding
+@ph protein folding|amino acids
+Proteins are chains of amino acids folded into precise three-dimensional shapes. The sequence is determined by the genetic code. Enzymes are proteins that catalyse chemical reactions with high specificity. Structural proteins form tissues; others transport molecules, signal between cells, or defend against pathogens. Misfolded proteins are linked to several diseases. Understanding protein structure is central to modern biology and drug design.
+
+@topic Cell biology
+@cat sci
+@kw cell membrane nucleus cytoplasm organelle
+@ph eukaryotic cell|prokaryotic
+Cells are the basic units of life. Prokaryotic cells (bacteria and archaea) lack a nucleus; eukaryotic cells have a nucleus and membrane-bound organelles. The plasma membrane controls what enters and leaves. Mitochondria produce ATP; chloroplasts perform photosynthesis in plants. The cytoskeleton provides structure and enables movement. Cell division allows growth and reproduction.
+
+@topic Photosynthesis
+@cat sci
+@kw photosynthesis chlorophyll chloroplast glucose oxygen
+@ph light reaction|calvin cycle
+Photosynthesis converts light energy into chemical energy. Plants, algae and some bacteria use chlorophyll to capture photons. In the light reactions, water is split, oxygen is released, and energy carriers are formed. In the Calvin cycle, carbon dioxide is fixed into sugars. This process is the ultimate source of energy for nearly all ecosystems and produced the oxygen-rich atmosphere.
+
+@topic Cellular respiration
+@cat sci
+@kw respiration mitochondria atp glycolysis krebs
+@ph cellular respiration|krebs cycle
+Cellular respiration extracts energy from food molecules, mainly glucose, and stores it in ATP. Glycolysis breaks glucose in the cytoplasm. The Krebs cycle and electron transport chain occur in mitochondria and yield far more ATP when oxygen is present. Without oxygen, fermentation produces less energy and by-products such as lactic acid or ethanol. Almost every cell relies on this process.
+
+@topic Evolution
+@cat sci
+@kw evolution natural selection darwin adaptation
+@ph natural selection|descent with modification
+Evolution is the change in heritable traits of populations over generations. Natural selection favours variants that improve survival or reproduction in a given environment. Mutation, genetic drift, migration and non-random mating also change allele frequencies. Common ancestry is supported by the fossil record, comparative anatomy, embryology and molecular sequences. All life on Earth shares a common origin.
+
+@topic Genetics
+@cat sci
+@kw genetics mendel allele chromosome inheritance
+@ph mendelian genetics|dominant recessive
+Genetics studies how traits are inherited. Mendel discovered that discrete factors (genes) are passed from parents to offspring. Alleles can be dominant or recessive. Chromosomes carry genes; humans have 23 pairs. Modern genetics includes molecular mechanisms, population genetics, and the use of DNA sequencing to diagnose disease and understand ancestry.
+
+@topic Immunology
+@cat sci
+@kw immune antibody antigen vaccine lymphocyte
+@ph immune system|adaptive immunity
+The immune system defends against pathogens. Innate immunity is rapid and non-specific. Adaptive immunity learns to recognise specific antigens and remembers them. Antibodies produced by B cells bind to foreign molecules. T cells kill infected cells or help other immune cells. Vaccines train the adaptive system without causing disease. Autoimmune diseases occur when the system attacks the body’s own tissues.
+
+@topic Neuroscience
+@cat sci
+@kw neuron synapse brain nervous system
+@ph action potential|neurotransmitter
+Neurons communicate via electrical signals (action potentials) and chemical signals (neurotransmitters) across synapses. The brain contains roughly 86 billion neurons and vast numbers of connections. Different regions specialise in sensory processing, movement, memory, emotion and language. Plasticity allows circuits to change with experience. Neuroscience links biology to behaviour and mental processes.
+
+@topic Ecology
+@cat sci
+@kw ecology ecosystem population community biodiversity
+@ph food web|trophic level
+Ecology studies interactions among organisms and their environment. Populations grow or shrink according to birth, death and migration rates. Communities are assemblages of species; ecosystems include the physical environment. Energy flows through food webs while nutrients cycle. Biodiversity supports ecosystem stability and provides resources and services humans depend on.
+
+@topic Microbiology
+@cat sci
+@kw microbe bacteria virus archaea fungi
+@ph microorganism|pathogen
+Microorganisms include bacteria, archaea, viruses, fungi and protists. Most are harmless or beneficial; a minority cause disease. Bacteria recycle nutrients, live in our guts, and can be engineered for biotechnology. Viruses are obligate parasites that hijack host cells. Understanding microbes is essential for medicine, agriculture and environmental science.
+
+@topic Botany
+@cat sci
+@kw plant photosynthesis root stem leaf flower
+@ph vascular plant|angiosperm
+Plants are multicellular organisms that typically photosynthesise. Vascular plants have specialised tissues for transporting water and nutrients. Roots absorb water and minerals; leaves capture light; stems provide support. Flowers are reproductive structures of angiosperms. Plants form the base of most terrestrial food webs and produce oxygen, wood, fibres and many medicines.
+
+@topic Zoology
+@cat sci
+@kw animal vertebrate invertebrate mammal
+@ph animal kingdom|chordate
+Animals are multicellular heterotrophs that usually move and have specialised tissues. Invertebrates lack a backbone and make up the vast majority of animal species. Vertebrates include fish, amphibians, reptiles, birds and mammals. Comparative anatomy, behaviour and molecular data reveal evolutionary relationships. Animals occupy nearly every habitat on Earth.
+
+@topic Human anatomy
+@cat sci
+@kw anatomy organ system skeleton muscle
+@ph human body|organ systems
+Human anatomy describes the structure of the body. The skeletal system supports and protects; muscles produce movement. The circulatory system transports blood; the respiratory system exchanges gases. The nervous system coordinates activity; the endocrine system uses hormones. Digestive, urinary, reproductive and immune systems each perform specialised roles. Form and function are tightly linked.
+
+@topic Physiology
+@cat sci
+@kw physiology homeostasis hormone metabolism
+@ph human physiology|homeostasis
+Physiology studies how living systems function. Homeostasis keeps internal conditions (temperature, pH, glucose, etc.) within narrow ranges. Feedback loops involving sensors, control centres and effectors maintain balance. Hormones and nerves coordinate responses across organs. Exercise, diet, sleep and disease all affect physiological processes.
+
+@topic Developmental biology
+@cat sci
+@kw development embryo differentiation stem cell
+@ph embryonic development|cell differentiation
+Developmental biology explains how a single fertilised egg becomes a complex organism. Cell division, differentiation and morphogenesis produce tissues and organs. Stem cells can both renew themselves and give rise to specialised cell types. Signalling pathways and gene regulatory networks control the process. Errors in development can cause birth defects.
+
+@topic Cancer biology
+@cat sci
+@kw cancer tumour mutation oncogene metastasis
+@ph malignant|benign tumour
+Cancer arises when cells acquire mutations that allow uncontrolled growth and division. Oncogenes promote proliferation; tumour suppressor genes normally restrain it. Metastasis is the spread to distant sites and is the main cause of cancer death. Treatment includes surgery, radiation, chemotherapy, targeted drugs and immunotherapy. Prevention and early detection remain critical.
+
+@topic CRISPR
+@cat sci
+@kw crispr gene editing cas9 genome
+@ph crispr cas9|gene editing
+CRISPR-Cas systems are bacterial immune mechanisms that have been adapted into precise gene-editing tools. A guide RNA directs the Cas9 enzyme to a matching DNA sequence, where it cuts. The cell’s repair machinery can then introduce changes. CRISPR has transformed research and holds promise for treating genetic diseases, though ethical and safety questions remain.
+
+@topic Microbiome
+@cat sci
+@kw microbiome gut bacteria microbiota
+@ph human microbiome|gut flora
+The human microbiome is the community of microorganisms living on and in us, especially in the gut. These microbes help digest food, train the immune system and produce vitamins and other compounds. Composition varies with diet, age, antibiotics and environment. Research links the microbiome to metabolism, immunity and possibly mood and neurological conditions.

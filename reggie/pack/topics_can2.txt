@@ -1,0 +1,119 @@
+@topic Canadian Confederation
+@cat can
+@kw confederation 1867 macdonald provinces
+@ph canadian confederation|british north america act
+Canadian Confederation united the provinces of Canada (Ontario and Quebec), Nova Scotia and New Brunswick in 1867 under the British North America Act. John A. Macdonald became the first prime minister. The new Dominion retained ties to Britain while gaining substantial self-government. Later provinces and territories joined over time.
+
+@topic Indigenous peoples of Canada
+@cat can
+@kw indigenous first nations inuit metis
+@ph indigenous peoples of canada|first nations
+Indigenous peoples—First Nations, Inuit and Métis—have lived on the land now called Canada for thousands of years with diverse languages, cultures and governance systems. European colonisation brought disease, displacement and assimilation policies including residential schools. Treaties, land claims and reconciliation efforts shape the present relationship.
+
+@topic Residential schools
+@cat can
+@kw residential school assimilation truth reconciliation
+@ph residential school system|truth and reconciliation
+The residential school system removed Indigenous children from their families to assimilate them into Euro-Canadian culture. Many suffered abuse and cultural loss; thousands died. The Truth and Reconciliation Commission documented the history and issued calls to action. The legacy continues to affect families and communities.
+
+@topic Canadian political system
+@cat can
+@kw parliament prime minister federal provincial
+@ph canadian government|parliamentary system
+Canada is a constitutional monarchy and parliamentary democracy. The federal government shares power with provinces and territories. The prime minister leads the party that holds the confidence of the House of Commons. The Charter of Rights and Freedoms (1982) protects fundamental rights. Elections use first-past-the-post in most cases.
+
+@topic Official languages of Canada
+@cat can
+@kw bilingual english french official language
+@ph official languages|bilingualism canada
+English and French are Canada’s official languages at the federal level. New Brunswick is officially bilingual; Quebec’s official language is French. The Official Languages Act and Charter provisions protect language rights. Bilingualism is a defining feature of Canadian identity and institutions, though practice varies by region.
+
+@topic Canadian economy
+@cat can
+@kw economy natural resources trade banking
+@ph canadian economy|natural resources canada
+Canada’s economy is advanced and mixed, with strong natural-resource sectors (energy, minerals, forestry, agriculture), manufacturing and services. Trade with the United States is dominant. Banking is relatively concentrated and stable by international standards. Regional differences are large; energy prices and commodity cycles matter.
+
+@topic Canadian healthcare
+@cat can
+@kw healthcare medicare public health insurance
+@ph canadian healthcare|medicare canada
+Canada has a largely publicly funded healthcare system often called Medicare. Provinces administer insurance for medically necessary hospital and physician services; the federal government sets principles and provides transfers. Drug coverage, dental and other services vary. Wait times and access in rural areas are ongoing concerns.
+
+@topic Multiculturalism in Canada
+@cat can
+@kw multiculturalism immigration diversity
+@ph canadian multiculturalism|immigration canada
+Canada adopted multiculturalism as official policy and receives significant immigration. Newcomers settle especially in large cities. Integration, recognition of diversity, and debates over accommodation and social cohesion are continuous themes. Indigenous peoples’ relationship to the multicultural framework is distinct and complex.
+
+@topic Canadian geography regions
+@cat can
+@kw region atlantic quebec ontario prairies british columbia
+@ph regions of canada|canadian regions
+Canada is often described by regions: Atlantic, Quebec, Ontario, the Prairies, British Columbia, and the North. Each has distinct climate, economy, history and political culture. The concentration of population near the southern border and the vast sparsely populated North shape infrastructure and politics.
+
+@topic TTC and Toronto transit
+@cat can
+@kw ttc toronto transit subway streetcar
+@ph toronto transit commission|ttc
+The Toronto Transit Commission operates subways, streetcars and buses in Toronto. It is one of the most used transit systems in North America. Crowding, reliability and expansion (including new subway lines) are persistent public issues. Streetcars are a distinctive part of the city’s character.
+
+@topic Canadian sports culture
+@cat can
+@kw hockey maple leafs raptors curling
+@ph canadian sports|hockey canada
+Hockey holds a central place in Canadian culture; the NHL and international competition draw intense interest. Basketball (Raptors), football (CFL), soccer and curling also have strong followings. Outdoor rinks, minor hockey and community sport are part of many childhoods. Olympic success is a source of national pride.
+
+@topic Canadian literature
+@cat can
+@kw literature atwood munro canadian author
+@ph canadian literature|canadian writers
+Canadian literature in English and French includes major figures such as Margaret Atwood, Alice Munro, Michael Ondaatje, and many others. Themes often engage landscape, identity, Indigenous experience, immigration and the country’s relationship to the United States and Britain. Publishing and prizes support a lively literary culture.
+
+@topic Canadian climate and weather
+@cat can
+@kw climate weather winter snow canada
+@ph canadian climate|canadian winter
+Canada’s climate ranges from temperate on the coasts and in the south to subarctic and arctic in the north. Winters are long and cold in much of the country; snow and ice shape daily life, infrastructure and culture. Climate change is altering seasons, ice cover and extreme weather patterns.
+
+@topic Energy in Canada
+@cat can
+@kw energy oil gas hydroelectric nuclear
+@ph canadian energy|oil sands
+Canada is a major energy producer: oil (including oil sands), natural gas, hydroelectricity, nuclear and growing renewables. Energy policy involves federal-provincial tensions, export markets, climate commitments and Indigenous rights. Transition pathways are actively debated.
+
+@topic Canadian Arctic sovereignty
+@cat can
+@kw arctic sovereignty northwest passage
+@ph arctic sovereignty|northwest passage
+Canada asserts sovereignty over its Arctic lands and waters, including the Northwest Passage. Melting sea ice increases accessibility and commercial interest. Other states and commercial actors also have interests. Surveillance, infrastructure and diplomacy support Canada’s position. Inuit communities are central to the region’s future.
+
+@topic Charter of Rights and Freedoms
+@cat can
+@kw charter rights freedoms constitution
+@ph charter of rights|canadian charter
+The Canadian Charter of Rights and Freedoms is part of the Constitution Act, 1982. It protects fundamental freedoms, democratic rights, mobility rights, legal rights, equality rights and language rights. Courts can strike down laws that unjustifiably infringe the Charter. Section 1 allows reasonable limits; section 33 (notwithstanding clause) allows temporary legislative override of certain rights.
+
+@topic Canadian education system
+@cat can
+@kw education school university province
+@ph canadian education|public education canada
+Education is primarily a provincial responsibility. Public schools are free and widely attended. Universities and colleges are public or publicly supported; tuition is regulated but significant. International students are a large presence in higher education. Outcomes are generally strong by international comparison, with regional variation.
+
+@topic Banking and finance in Canada
+@cat can
+@kw bank finance osfi big five
+@ph canadian banks|financial system canada
+Canada’s banking system is dominated by a few large banks and is supervised by the Office of the Superintendent of Financial Institutions. It weathered the 2008 global financial crisis relatively well. Mortgage rules, household debt and housing affordability are major policy concerns. The Bank of Canada sets monetary policy.
+
+@topic Canadian foreign policy
+@cat can
+@kw foreign policy nato peacekeeping trade
+@ph canadian foreign policy|canada international
+Canada’s foreign policy traditionally emphasises multilateralism, NATO membership, peacekeeping contributions, and strong trade and security ties with the United States. Development assistance, Arctic diplomacy and engagement in international organisations are ongoing themes. Policy priorities shift with governments and global events.
+
+@topic Reconciliation in Canada
+@cat can
+@kw reconciliation indigenous truth calls to action
+@ph reconciliation canada|calls to action
+Reconciliation refers to establishing and maintaining mutually respectful relationships between Indigenous and non-Indigenous peoples in Canada. The Truth and Reconciliation Commission’s Calls to Action address child welfare, education, language, health, justice and more. Progress is uneven; many calls remain unimplemented. Land, self-determination and economic opportunity are central issues.

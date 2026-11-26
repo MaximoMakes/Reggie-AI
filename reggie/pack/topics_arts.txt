@@ -1,0 +1,70 @@
+# arts topics (converted from the web version)
+
+@topic Photography: exposure triangle
+@kw photography aperture shutter speed iso exposure triangle
+Exposure is controlled mainly by aperture, shutter speed and ISO. Aperture changes the lens opening and depth of field; shutter speed controls how long the sensor receives light and affects motion blur; ISO changes amplification or sensitivity settings and can affect noise and dynamic range. These controls interact, so a creative choice in one often requires adjustment in another.
+
+@topic Photography: focal length and perspective
+@kw photography focal length lens perspective field of view
+Focal length affects a lens’s angle of view and image scale for a given sensor size. Short focal lengths show a wider field; long focal lengths show a narrower field. Perspective is determined by camera position, not focal length itself: changing focal length while keeping position fixed changes framing, while moving the camera changes relative object sizes and perspective.
+
+@topic Colour theory
+@kw colour theory hue saturation value complementary
+Colour can be described by hue, saturation and lightness or value. Complementary colours sit opposite each other in a chosen colour model and can create strong contrast. Additive RGB mixing combines light; subtractive CMYK mixing combines inks or pigments. Perceived colour also depends on illumination, surrounding colours, display calibration and human vision.
+
+@topic How film editing works
+@kw film editing continuity montage cut pacing visual storytelling
+Film editing selects and arranges shots to shape time, space, rhythm and meaning. Continuity editing helps viewers follow action and geography; montage creates meaning through juxtaposition; cross-cutting alternates between events; a match cut links visual or conceptual elements. Shot duration, sound bridges and transitions influence pacing and audience attention.
+
+@topic Music: rhythm and meter
+@kw music rhythm beat meter time signature syncopation
+Rhythm organizes sounds and silences in time. A beat is a perceived pulse; meter groups beats into recurring patterns, often indicated by a time signature. Syncopation emphasizes unexpected subdivisions or weak beats. Tempo describes pulse speed, while groove comes from timing, accents, articulation and interaction among performers.
+
+@topic Music: harmony and chords
+@kw music harmony chord triad major minor progression
+Harmony concerns how pitches sound together and how chords relate over time. A triad contains three notes commonly built by stacking thirds. Major and minor triads differ in the quality of their third. Chord progressions create expectations and resolutions, but harmonic meaning depends on style, voice leading, rhythm, timbre and cultural listening conventions.
+
+@topic Audio sampling and digital sound
+@kw audio sampling sample rate bit depth nyquist quantization
+Digital audio represents a changing signal as discrete samples. Sample rate is the number of samples per second; the Nyquist principle says a band-limited signal needs a sampling rate greater than twice its highest frequency to avoid aliasing. Bit depth affects quantization resolution and noise floor. Real converters also have filters, clocking limits and analogue noise.
+
+@topic The history of photography
+@kw photography history camera obscura daguerreotype film digital
+Photography developed from camera obscura experiments and early chemical processes. The daguerreotype became a major early photographic process in the 19th century; roll film made photography more accessible; digital sensors later replaced film in many applications. Each technological shift changed exposure, reproduction, editing, cost and who could make images.
+
+@topic The history of jazz
+@kw jazz history blues ragtime swing bebop improvisation
+Jazz emerged in African American communities, especially in New Orleans, from traditions including blues, ragtime, spirituals and brass-band music. Its history includes swing, bebop, cool jazz, hard bop, modal jazz, free jazz, fusion and many later styles. Improvisation is central in much jazz, but so are composition, ensemble interaction, rhythm, timbre and cultural history.
+
+@topic The history of hip-hop
+@kw hip hop history bronx djing emceeing breakdance graffiti
+Hip-hop culture emerged in the Bronx in New York City in the 1970s, shaped by Black and Latino communities. Its commonly recognized elements include DJing, MCing, breaking and graffiti, alongside broader cultural practices. Hip-hop music developed through sampling, turntablism, beat-making and lyrical innovation, becoming a global art form while retaining diverse local scenes.
+
+@topic Literary analysis: theme and motif
+@kw literary analysis theme motif symbol characterization narrative
+A theme is a central idea or question explored by a work; a motif is a recurring element that helps develop meaning. A symbol is an image, object or action that carries significance beyond its literal role. Strong literary analysis connects specific textual evidence to patterns in form, characterization, imagery, structure and context rather than simply naming a theme.
+
+@topic Rhetoric and persuasive writing
+@kw rhetoric ethos pathos logos argument audience evidence
+Rhetoric is the art of shaping communication for an audience and purpose. Ethos concerns credibility, pathos appeals to emotion, and logos concerns reasoning and evidence. Effective persuasive writing makes a clear claim, supports it with relevant evidence, addresses counterarguments fairly and explains why the evidence supports the conclusion. Emotional force cannot substitute for factual accuracy.
+
+@topic The design of bridges
+@kw bridge engineering beam arch suspension truss load
+Bridges carry loads across obstacles using structural forms such as beams, arches, trusses, cable-stayed systems and suspension cables. Design considers dead loads, live loads, wind, temperature, earthquakes, fatigue, corrosion and foundation conditions. Material and geometry determine how forces are transferred. Inspection and maintenance are essential because small defects can grow under repeated loading.
+
+@topic The basics of architecture
+@kw architecture form function structure materials context
+Architecture integrates space, structure, materials, climate, use and cultural meaning. A building must meet functional needs while responding to site, accessibility, safety, energy performance and budget. Form and material affect light, acoustics, comfort and experience. Good design balances constraints rather than optimizing one visual feature in isolation.
+
+@topic Acoustics and room sound
+@kw acoustics reverberation absorption reflection room modes sound
+Room acoustics concerns how sound behaves in enclosed spaces. Hard surfaces reflect sound; absorptive materials reduce reflections; diffusion scatters them. Reverberation time describes how quickly sound energy decays after a source stops. Room dimensions can create resonant modes, affecting bass response. The right acoustic treatment depends on whether the room is for speech, music, recording or listening.
+
+@topic The transformer architecture
+@kw transformer attention query key value positional encoding llm
+Transformers use attention to let token representations combine information from other positions. In self-attention, queries are compared with keys to weight values; multiple heads learn different patterns. Feed-forward layers, residual connections and normalization help build deep networks. Positional information is needed because attention alone does not encode token order. The architecture is widely used in language and multimodal models.
+
+@topic The history of Toronto music
+@kw toronto music history hip hop jazz punk drake scene
+Toronto’s music history includes jazz, Caribbean sound-system culture, punk, indie rock, electronic music, hip-hop, R&B and many immigrant-community traditions. The city’s neighbourhoods, venues, radio, studios and independent labels have shaped distinct scenes. No single genre represents Toronto; its music reflects a changing, multilingual and culturally diverse city.
+

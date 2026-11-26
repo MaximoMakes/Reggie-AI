@@ -1,0 +1,119 @@
+@topic Logic
+@cat arts
+@kw logic argument validity fallacy
+@ph formal logic
+Logic studies valid reasoning. Deductive arguments aim for conclusions that must be true if the premises are true. Inductive arguments support conclusions with probability. Formal systems use symbols and rules. Common fallacies include ad hominem, straw man, false dilemma and affirming the consequent. Clear thinking depends on recognising both valid forms and common errors.
+
+@topic Ethics
+@cat arts
+@kw ethics moral philosophy utilitarianism deontology
+@ph moral philosophy|ethical theory
+Ethics asks how we ought to live and what makes actions right or wrong. Utilitarianism evaluates actions by their consequences for overall well-being. Deontology emphasises duties and rules. Virtue ethics focuses on character. Applied ethics examines issues in medicine, business, environment and technology. Disagreement is common; careful argument remains essential.
+
+@topic Epistemology
+@cat arts
+@kw epistemology knowledge belief justification
+@ph theory of knowledge|justified true belief
+Epistemology studies the nature and limits of knowledge. Traditional accounts require belief, truth and justification. Scepticism challenges whether we can know anything with certainty. Empiricism emphasises experience; rationalism emphasises reason. Testimony, memory and perception are important sources. Understanding knowledge matters for science, law and everyday life.
+
+@topic Political philosophy
+@cat arts
+@kw political philosophy justice liberty state
+@ph political theory|social contract
+Political philosophy examines the state, justice, rights and authority. Social contract theories imagine legitimate government as arising from agreement. Debates continue over liberty versus equality, individual versus collective goods, and the proper scope of state power. Thinkers from Plato to contemporary theorists shape these discussions.
+
+@topic Philosophy of science
+@cat arts
+@kw philosophy of science falsifiability paradigm
+@ph scientific method|philosophy of science
+Philosophy of science asks what makes science distinctive, how theories are confirmed or refuted, and what scientific theories say about reality. Falsifiability (Popper) and paradigm shifts (Kuhn) are influential ideas. Realism and anti-realism disagree about whether theories describe unobservable entities. Understanding science’s methods and limits is part of understanding knowledge itself.
+
+@topic Economics basics
+@cat life
+@kw economics supply demand market incentive
+@ph basic economics|market economy
+Economics studies how people allocate scarce resources. Incentives shape behaviour. Markets coordinate buyers and sellers through prices. Supply and demand interact to determine quantities and prices. Opportunity cost is the value of the next best alternative. Understanding these basics helps interpret policy, business and personal decisions.
+
+@topic Macroeconomics
+@cat life
+@kw macroeconomics gdp inflation unemployment
+@ph macroeconomics|gross domestic product
+Macroeconomics looks at the economy as a whole: total output (GDP), unemployment, inflation and growth. Central banks influence interest rates and money supply. Fiscal policy uses government spending and taxation. Recessions, booms and long-run growth have large effects on living standards. Measurement and causation are often debated.
+
+@topic Microeconomics
+@cat life
+@kw microeconomics consumer firm monopoly
+@ph microeconomics|market structure
+Microeconomics analyses individual consumers, firms and markets. Rational choice models and behavioural findings both inform the field. Market structures range from perfect competition to monopoly. Externalities, public goods and asymmetric information can cause markets to fail relative to an ideal. Policy responses include regulation, taxes and subsidies.
+
+@topic Game theory
+@cat life
+@kw game theory strategy nash equilibrium
+@ph game theory|nash equilibrium
+Game theory studies strategic interaction: situations where each participant’s outcome depends on others’ choices. Nash equilibrium is a set of strategies where no one can improve by changing unilaterally. Applications include economics, politics, biology and everyday negotiation. Cooperation and conflict both appear in strategic settings.
+
+@topic Statistics
+@cat math
+@kw statistics probability data inference
+@ph statistical inference|probability
+Statistics provides tools for collecting, analysing and interpreting data. Probability models uncertainty. Estimation and hypothesis testing draw conclusions from samples. Correlation does not imply causation. Good statistical practice requires attention to study design, bias, variability and the limits of inference. Data literacy is increasingly valuable.
+
+@topic Probability
+@cat math
+@kw probability chance random conditional
+@ph probability theory|conditional probability
+Probability quantifies uncertainty. The probability of an event is a number between 0 and 1. Conditional probability updates beliefs given new information (Bayes’ rule). Independence means one event does not affect another. Random variables and distributions describe numerical outcomes. Probability underpins statistics, finance, physics and machine learning.
+
+@topic Critical thinking
+@cat arts
+@kw critical thinking bias evidence argument
+@ph critical thinking|cognitive bias
+Critical thinking is the careful evaluation of claims and arguments. It involves clarifying questions, assessing evidence, spotting assumptions and considering alternatives. Cognitive biases systematically distort judgement. Practising intellectual humility, seeking disconfirming evidence and distinguishing fact from opinion improve reasoning. These skills transfer across domains.
+
+@topic Scientific method
+@cat sci
+@kw scientific method hypothesis experiment
+@ph scientific method|hypothesis testing
+The scientific method is a cycle of observation, hypothesis formation, prediction, experiment or further observation, and revision. Controlled experiments isolate variables. Replication and peer review help filter errors and bias. No single method fits every science; observational, historical and theoretical approaches also matter. Science is self-correcting in the long run but fallible at any moment.
+
+@topic History of philosophy
+@cat arts
+@kw philosophy ancient modern socrates plato
+@ph history of philosophy|western philosophy
+Western philosophy is often traced from ancient Greece through medieval, modern and contemporary periods. Socrates, Plato and Aristotle set enduring questions. Medieval thinkers integrated classical ideas with religious traditions. Modern philosophy (Descartes onward) emphasised reason, experience and the subject. Contemporary philosophy is diverse in method and topic.
+
+@topic Eastern philosophy
+@cat arts
+@kw buddhism confucianism daoism hinduism
+@ph eastern philosophy|buddhist philosophy
+Philosophical traditions from India, China and elsewhere developed sophisticated views on self, ethics, knowledge and reality. Buddhism analyses suffering and its cessation. Confucianism emphasises social harmony and virtue. Daoism values alignment with the natural way. These traditions continue to influence thought and practice worldwide.
+
+@topic Free will
+@cat arts
+@kw free will determinism responsibility
+@ph free will|determinism
+The free will debate asks whether human choices are free in a way that supports moral responsibility. Determinism holds that every event is fixed by prior causes. Compatibilists argue freedom is compatible with determinism; incompatibilists disagree. Neuroscience and psychology inform but do not settle the philosophical questions.
+
+@topic Consciousness
+@cat arts
+@kw consciousness mind qualia hard problem
+@ph consciousness|hard problem of consciousness
+Consciousness is the subjective experience of mind. The “hard problem” asks why physical processes are accompanied by experience at all. Materialist, dualist and other theories compete. Neuroscience correlates brain activity with reported experience but has not fully explained subjectivity. The topic sits at the intersection of philosophy, psychology and biology.
+
+@topic Personal finance
+@cat life
+@kw budget saving investing debt interest
+@ph personal finance|compound interest
+Personal finance is the management of money for an individual or household. Budgeting tracks income and spending. Saving and investing build future resources; compound interest amplifies growth over time. Debt can be useful or destructive depending on cost and purpose. Emergency funds, insurance and long-term planning reduce risk. General principles only; individual circumstances vary.
+
+@topic Nutrition basics
+@cat life
+@kw nutrition calorie protein carbohydrate
+@ph human nutrition|balanced diet
+Nutrition is the science of how food affects health. Macronutrients (carbohydrates, proteins, fats) provide energy and building blocks; micronutrients (vitamins, minerals) support functions. Energy balance influences weight. Whole foods, variety and moderation are common recommendations. Needs vary by age, activity and health status. Evidence-based guidance outperforms fad diets.
+
+@topic Sleep science
+@cat life
+@kw sleep circadian rem insomnia
+@ph sleep cycle|circadian rhythm
+Sleep is an active, structured process essential for health. Cycles of non-REM and REM sleep repeat through the night. Circadian rhythms align sleep with the day-night cycle. Insufficient or poor-quality sleep impairs cognition, mood and physical health. Consistent schedules, light exposure and sleep-friendly habits support better rest.

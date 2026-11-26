@@ -1,0 +1,119 @@
+@topic Engineering design
+@cat tech
+@kw engineering design requirement tradeoff prototype
+@ph engineering design process|design tradeoff
+Engineering design turns needs into working systems under constraints of cost, safety, time and materials. Requirements and constraints are clarified early. Concepts are generated, evaluated and refined. Prototypes test ideas. Trade-offs are inevitable; optimising one goal often hurts another. Iteration and feedback improve the result.
+
+@topic Materials science
+@cat tech
+@kw materials metal ceramic polymer composite
+@ph materials science|material property
+Materials science links structure, processing and properties. Metals are strong and conductive; ceramics are hard and heat-resistant; polymers are light and formable; composites combine advantages. Crystal structure, defects and microstructure control behaviour. Choosing the right material is often as important as the design itself.
+
+@topic Structural engineering
+@cat tech
+@kw structure load beam column foundation
+@ph structural engineering|load bearing
+Structural engineering ensures buildings, bridges and other structures safely carry loads. Dead loads, live loads, wind, earthquake and temperature effects are considered. Beams, columns, trusses and foundations form the skeleton. Safety factors and building codes protect against uncertainty. Failure modes include buckling, fatigue and brittle fracture.
+
+@topic Mechanical engineering
+@cat tech
+@kw mechanical machine thermodynamics dynamics
+@ph mechanical engineering|machine design
+Mechanical engineering deals with machines, energy conversion and moving systems. Statics and dynamics analyse forces and motion. Thermodynamics and heat transfer govern engines and cooling. Design of mechanisms, gears, bearings and fasteners is core work. Manufacturing processes turn designs into parts.
+
+@topic Electrical engineering
+@cat tech
+@kw electrical circuit power electronics signal
+@ph electrical engineering|power systems
+Electrical engineering covers circuits, electronics, power systems and signals. Circuit theory analyses voltage, current and impedance. Power systems generate, transmit and distribute electricity. Electronics use semiconductor devices for switching and amplification. Signal processing extracts information from noisy measurements.
+
+@topic Civil engineering
+@cat tech
+@kw civil infrastructure road bridge water
+@ph civil engineering|infrastructure
+Civil engineering designs and maintains infrastructure: roads, bridges, dams, water supply, sewage and buildings. Geotechnical work studies soil and foundations. Transportation engineering plans networks. Water resources management balances supply, flood control and environmental needs. Public safety and long service life are central goals.
+
+@topic Chemical engineering
+@cat tech
+@kw chemical engineering process reactor separation
+@ph chemical engineering|process design
+Chemical engineering scales chemical reactions and separations to industrial production. Reactors, distillation columns, heat exchangers and pumps are typical equipment. Process control keeps operations stable and safe. Energy integration and waste minimisation improve economics and environmental performance. Safety culture is essential around hazardous materials.
+
+@topic Aerospace engineering
+@cat tech
+@kw aerospace aircraft rocket propulsion aerodynamics
+@ph aerospace engineering|flight dynamics
+Aerospace engineering designs aircraft and spacecraft. Aerodynamics shapes lift and drag. Propulsion systems produce thrust. Structures must be light yet strong. Flight dynamics and control keep vehicles stable. Space systems add orbital mechanics, thermal extremes and vacuum. Reliability and certification are stringent.
+
+@topic Biomedical engineering
+@cat tech
+@kw biomedical medical device implant tissue
+@ph biomedical engineering|medical device
+Biomedical engineering applies engineering to medicine and biology. Medical devices range from simple tools to implants and imaging systems. Biomechanics studies forces in the body. Tissue engineering and biomaterials aim to repair or replace tissue. Regulatory requirements and biocompatibility constrain design.
+
+@topic Control systems
+@cat tech
+@kw control feedback pid stability
+@ph control system|feedback control
+Control systems regulate machines and processes so they behave as desired. Feedback compares measured output to a setpoint and corrects error. PID controllers are widely used. Stability analysis prevents oscillation or divergence. Modern control uses state-space methods and digital implementation. Autonomous vehicles and industrial plants rely on control.
+
+@topic Manufacturing
+@cat tech
+@kw manufacturing machining casting additive cnc
+@ph manufacturing process|additive manufacturing
+Manufacturing turns designs into physical products. Subtractive processes (machining) remove material; formative processes (casting, forging) shape it; additive manufacturing builds layer by layer. CNC machines follow digital instructions. Quality control, tolerances and cost drive process choice. Industry 4.0 integrates sensors and data.
+
+@topic Thermodynamics in engineering
+@cat tech
+@kw thermodynamics engine cycle efficiency
+@ph heat engine|carnot cycle
+Engineering thermodynamics analyses energy conversion in engines, refrigerators and power plants. The first and second laws set fundamental limits. Cycles (Otto, Diesel, Rankine, refrigeration) model real machines. Efficiency is always less than the ideal Carnot limit. Waste heat recovery and combined cycles improve performance.
+
+@topic Fluid mechanics for engineers
+@cat tech
+@kw fluid mechanics pipe pump reynolds
+@ph fluid mechanics|pipe flow
+Engineers use fluid mechanics to design pipes, pumps, turbines and aircraft. Laminar and turbulent regimes behave differently. Reynolds number helps predict the regime. Bernoulli’s equation relates speed, pressure and height in ideal flow. Pressure losses, cavitation and multiphase flow complicate real systems.
+
+@topic Heat transfer
+@cat tech
+@kw heat transfer conduction convection radiation
+@ph heat transfer|thermal conduction
+Heat transfer occurs by conduction, convection and radiation. Conduction is diffusion of thermal energy through matter. Convection involves bulk motion of fluid. Radiation transfers energy by electromagnetic waves and needs no medium. Engineers size heat exchangers, insulate buildings and cool electronics using these principles.
+
+@topic Robotics
+@cat tech
+@kw robot kinematics actuator sensor autonomy
+@ph robotics|robot kinematics
+Robotics integrates mechanics, electronics and software to create machines that sense and act. Kinematics describes motion without forces; dynamics includes them. Actuators provide force; sensors provide feedback. Autonomy levels range from teleoperation to full independence. Applications include manufacturing, surgery, exploration and logistics.
+
+@topic Systems engineering
+@cat tech
+@kw systems engineering requirement integration lifecycle
+@ph systems engineering|system lifecycle
+Systems engineering manages complex projects that combine many disciplines. Requirements are captured and traced. Architectures define structure and interfaces. Integration and testing verify the whole. Lifecycle thinking covers design, production, operation and disposal. Communication among specialists is as important as technical skill.
+
+@topic Reliability engineering
+@cat tech
+@kw reliability failure rate redundancy mtbf
+@ph reliability engineering|failure mode
+Reliability engineering quantifies and improves the probability that a system performs as required over time. Failure modes and effects analysis identifies risks. Redundancy and graceful degradation improve availability. Maintenance strategies balance cost and downtime. Highly reliable systems are essential in aviation, medicine and critical infrastructure.
+
+@topic Environmental engineering
+@cat tech
+@kw environmental pollution treatment wastewater
+@ph environmental engineering|wastewater treatment
+Environmental engineering protects air, water and soil while supporting human activity. Water and wastewater treatment remove contaminants. Air pollution control limits emissions. Solid waste management and remediation of contaminated sites are major areas. Regulations and risk assessment guide decisions. Sustainability links environmental and engineering goals.
+
+@topic Software engineering basics
+@cat tech
+@kw software engineering requirement architecture testing
+@ph software engineering|software architecture
+Software engineering applies engineering discipline to software. Requirements, architecture, implementation, testing and maintenance form a lifecycle. Modular design and clear interfaces reduce complexity. Version control, code review and automated tests improve quality. Technical debt accumulates when shortcuts are taken without later cleanup.
+
+@topic Energy systems
+@cat tech
+@kw energy power generation renewable grid
+@ph energy system|power generation
+Energy systems generate, convert, store and distribute useful energy. Fossil, nuclear and renewable sources each have strengths and limits. The electrical grid balances supply and demand in real time. Storage (batteries, pumped hydro, thermal) helps integrate variable renewables. Efficiency and decarbonisation are central challenges.

@@ -1,0 +1,285 @@
+# tech topics (converted from the web version)
+
+@topic How the internet works
+@kw internet wifi router packet website dns
+@ph the web
+The internet is a giant network of networks. Thy message is chopped into small packets, each labelled with where it goeth. Routers pass the packets along like transfers on the TTC until they reach the destination and are put back together. Names like example.com are turned into addresses by DNS. The web, email and streamin’ are services runnin’ on top.
+
+@topic Neural networks and AI
+@kw neural intelligence
+@ph ai|a.i.|machine learning|neural network|neural networks|what is a neural network
+A neural network is layers of simple math units that adjust numbers called weights to turn inputs into outputs. It learns by guessin’, measurin’ the error, and nudgin’ the weights to do better, over many examples. That is how mine own little net, here in this page, learnt thy words. Giant AI systems use the same idea at huge scale; I am only a wee one with a small library.
+
+@topic How computers work
+@kw computer cpu processor ram transistor binary
+A computer follows instructions very fast. The CPU runs them, RAM is short-term memory for what it is doin’ now, and storage keepeth files when the power is off. Everything is stored as bits, 1s and 0s, that can stand for numbers, text, pictures and sound. Billions of tiny switches called transistors do the work.
+
+@topic Passwords and encryption
+@kw encryption encrypt password hash https security
+Encryption scrambles data with a key so only someone with the right key can read it; that is the padlock on https sites. For passwords: make them long and unique for every site, use a password manager, and turn on two-factor sign-in. Good sites store a hash of thy password, not the password itself.
+
+@topic Ohm's law and circuits
+@kw ohms law circuit current resistance voltage series parallel kirchhoff
+@ph ohms law|ohm s law|series circuit|parallel circuit
+Ohm’s law is V = IR: voltage equals current times resistance for an ohmic component at constant physical conditions. In series, the same current passes through each component and resistances add. In parallel, each branch has the same voltage and the reciprocal resistances add: 1/Rₑq = 1/R₁ + 1/R₂ + …. Kirchhoff’s current law says charge does not pile up at a junction; its voltage law says energy balances around a closed loop.
+
+@topic Organic chemistry
+@kw organic chemistry carbon hydrocarbon alkane alkene functional group groups
+@ph organic chemistry|hydrocarbon|alkane|alkanes|alkene|alkenes
+Organic chemistry focuses on carbon-containing compounds. Carbon can form four covalent bonds, allowing chains, rings and complex structures. Hydrocarbons contain only carbon and hydrogen: alkanes have single bonds, alkenes contain a carbon–carbon double bond, and alkynes contain a triple bond. Functional groups, such as alcohols and carboxylic acids, give families of molecules characteristic reactions.
+
+@topic The human circulatory system
+@kw heart blood circulatory cardiovascular artery vein capillary
+@ph circulatory system|cardiovascular|how does the heart work
+The cardiovascular system moves blood through the heart and blood vessels. The right side of the heart sends blood to the lungs for gas exchange; the left side sends oxygen-rich blood around the body. Arteries carry blood away from the heart, veins return it, and capillaries allow exchange with tissues. These labels describe direction, not oxygen content: pulmonary arteries carry oxygen-poor blood.
+
+@topic Computer programming basics
+@kw programming code algorithm variable loop condition function
+@ph write code|variables and loops
+A program is a set of instructions a computer executes. Variables name stored values; conditionals choose between paths; loops repeat work; functions package reusable behaviour. An algorithm is a precise procedure for solving a problem. Good programs are not merely working: they should also be understandable, testable and robust to unexpected inputs.
+
+@topic Data structures and algorithms
+@kw data structures algorithm array linked list stack queue hash tree graph complexity
+@ph data structure|big o|time complexity|sorting algorithm
+Data structures organize information so operations are efficient. Arrays provide fast indexed access; linked lists make certain insertions easy; stacks are last-in, first-out; queues are first-in, first-out; hash tables offer fast average-case lookup; trees and graphs represent hierarchies and networks. Big-O notation describes how resource use grows with input size, not exact runtime.
+
+@topic How the CPU works
+@kw cpu processor fetch decode execute clock core cache instruction
+@ph fetch decode execute|how does a cpu work|processor architecture
+A CPU repeatedly fetches instructions from memory, decodes what they mean and executes them. Modern processors use caches to keep frequently needed data nearby, pipelines to overlap stages, and multiple cores to run work in parallel. Clock frequency is cycles per second, but performance also depends on instructions per cycle, memory behaviour, architecture and workload. More GHz alone does not guarantee a faster computer.
+
+@topic RAM versus storage
+@kw ram memory ssd hard drive storage volatile nonvolatile
+@ph ram versus storage|difference between ram and storage
+RAM is fast, working memory used while programs run; ordinary system RAM is volatile, so its contents disappear when power is lost. SSDs and hard drives provide persistent storage for files and applications. More RAM helps when active workloads exceed available memory, while faster storage improves loading and file access. They solve different problems and are not interchangeable.
+
+@topic The Linux operating system
+@kw linux kernel distribution ubuntu fedora terminal open source shell process filesystem permissions
+@ph linux|linux kernel|linux distribution
+Linux is an open-source Unix-like operating system built around the Linux kernel. The kernel manages processes, memory, devices, filesystems and system calls; user-space programs provide shells, services and graphical environments. File permissions control read, write and execute access for owners, groups and others. Distributions package the kernel with tools, libraries and software management.
+
+@topic The internet versus the World Wide Web
+@kw internet world wide web browser http protocol network
+@ph world wide web|internet versus the web|difference between internet and web
+The internet is the global network infrastructure connecting networks. The World Wide Web is one service that runs on it, using browsers, URLs, HTTP and linked documents. Email, online games and many messaging systems also use the internet but are not themselves the Web. Wi-Fi is a way to connect devices locally; it is not the internet itself.
+
+@topic Cybersecurity and phishing
+@kw cybersecurity phishing malware social engineering multifactor authentication
+@ph phishing|social engineering|cybersecurity
+Cybersecurity protects systems, accounts and data against misuse. Phishing is a social-engineering trick that impersonates a trusted person or service to steal information or prompt unsafe actions. Check the actual sender and destination, avoid unexpected attachments, use unique passwords with a password manager, enable multifactor authentication and keep software updated. No single measure prevents every attack.
+
+@topic Artificial intelligence and machine learning
+@kw artificial intelligence machine learning model training inference dataset
+@ph artificial intelligence|machine learning|large language model
+Artificial intelligence is a broad field concerned with systems performing tasks associated with perception, prediction, language or decision-making. Machine learning fits models to data so they can make predictions or decisions. Training adjusts model parameters using an objective; inference applies the trained model to new inputs. Performance depends on data quality, evaluation, distribution shifts and the task definition.
+
+@topic How batteries work
+@kw battery electrochemical cell anode cathode electrolyte lithium ion
+@ph how do batteries work|lithiumion battery|lithium ion battery|electrochemical cell
+A battery converts chemical energy into electrical energy through electrochemical reactions. Oxidation at the anode releases electrons to the external circuit; reduction at the cathode accepts them. Ions move through the electrolyte to balance charge. In a rechargeable battery, an external power source drives the reactions in reverse. Exact electrode roles and materials depend on the battery chemistry.
+
+@topic How electric motors work
+@kw electric motor torque rotor stator electromagnetic force
+@ph how do electric motors work|electric motor
+An electric motor converts electrical energy into mechanical motion. Current in conductors experiences a force in a magnetic field, creating torque on the rotor. The stator provides the stationary magnetic field or rotating field; the rotor turns the shaft. Different designs use brushes, electronic switching, induction or permanent magnets. Motors are characterized by torque, speed, power and efficiency.
+
+@topic Engineering design process
+@kw engineering design constraints requirements prototype iteration testing
+@ph engineering design process|design process|engineering design
+Engineering design turns a need into a tested solution. A common cycle is: define the problem and requirements; identify constraints; research; generate alternatives; model or prototype; test against measurable criteria; refine; and communicate the result. Constraints may include cost, safety, materials, energy, reliability and manufacturability. Iteration is expected: testing often reveals assumptions that need revision.
+
+@topic Semiconductors and diodes
+@kw semiconductor silicon doping p type n diode
+Semiconductors have electrical conductivity between that of conductors and insulators, and their behaviour can be controlled by doping and electric fields. N-type material has extra mobile electrons; p-type material has mobile holes. A p–n junction forms a diode that conducts readily in one direction when forward-biased and blocks current in reverse under normal conditions.
+
+@topic Transistors
+@kw transistor mosfet bjt switching amplification semiconductor
+A transistor is a semiconductor device used to switch or amplify electrical signals. Bipolar junction transistors use current and charge carriers; MOSFETs use an electric field to control a conductive channel. Modern processors contain enormous numbers of tiny transistors acting as switches. Real devices have limits such as resistance, capacitance, leakage, heat and maximum voltage.
+
+@topic Control systems and feedback
+@kw control systems feedback open loop closed pid controller
+A control system uses inputs, a process and outputs to achieve a goal. Open-loop control does not measure the result; closed-loop control compares measured output with a target and uses the error to adjust the input. A PID controller combines proportional, integral and derivative responses. Good tuning balances speed, stability, overshoot, noise sensitivity and actuator limits.
+
+@topic Materials science
+@kw materials science metals ceramics polymers composites properties
+Materials science links a material’s structure, processing, properties and performance. Metals are often ductile and conductive; ceramics are often hard and heat-resistant but brittle; polymers are typically lightweight and electrically insulating; composites combine materials to tailor performance. Engineers choose materials by considering strength, stiffness, toughness, fatigue, corrosion, temperature, cost and manufacturability.
+
+@topic Stress, strain and Young's modulus
+@kw mechanical stress strain young modulus elasticity hooke law
+Stress is internal force per cross-sectional area, while strain is relative deformation. In the linear elastic range, stress is proportional to strain; Young’s modulus is the slope of that relationship for tension or compression. Strength describes resistance to failure, stiffness describes resistance to deformation, and toughness describes energy absorbed before fracture. They are related but not interchangeable.
+
+@topic Fluid pumps and turbines
+@kw pump turbine hydraulic head flow rate efficiency
+A pump adds energy to a fluid, increasing its pressure or elevation; a turbine extracts energy from flowing fluid and converts it to shaft work. Flow rate measures volume per time, while head represents energy per unit weight of fluid. Efficiency compares useful output with input. Pump and turbine selection depends on flow, head, fluid properties and operating range.
+
+@topic Programming: variables and types
+@kw programming variable data type integer string boolean float
+A variable is a named reference to a value used by a program. A data type describes what kind of value it is and which operations are valid. Common types include integers, floating-point numbers, strings and Booleans. Static type systems check types before execution; dynamic systems check many type constraints at runtime. Type systems help catch errors and express program structure.
+
+@topic Programming: loops and conditionals
+@kw programming loops for while if else control flow
+Conditionals choose which instructions run based on a Boolean condition. Loops repeat instructions: a for loop commonly iterates over a sequence or range, while a while loop continues as long as a condition remains true. Off-by-one errors and loops that never terminate are common bugs. Clear loop conditions and small tests make control flow easier to reason about.
+
+@topic Data structures: arrays and linked lists
+@kw data structure array linked list index memory complexity
+An array stores elements in indexed positions, often contiguously, allowing fast access by index. A linked list stores nodes connected by references; insertion can be efficient when the position is already known, but access requires traversal. Arrays usually have better cache locality. The best structure depends on access patterns, insertion and deletion needs, memory use and language implementation.
+
+@topic Stacks and queues
+@kw stack queue data structure lifo fifo
+A stack follows last-in, first-out (LIFO): the most recently added item is removed first. A queue follows first-in, first-out (FIFO): the earliest item is removed first. Stacks are useful for function calls, undo history and parsing; queues are useful for scheduling, breadth-first search and message processing. Both can be implemented with arrays or linked structures.
+
+@topic Hash tables
+@kw hash map dictionary collision load factor data structure
+A hash table maps keys to positions using a hash function. It can provide average constant-time lookup, insertion and deletion when hashes are well distributed and the table is managed properly. Different keys can collide; implementations handle collisions with chaining or probing. Performance depends on the hash function, load factor, resizing policy and adversarial inputs.
+
+@topic Algorithms and Big O
+@kw algorithm complexity big o time space
+@ph big o|big o notation|time complexity|algorithm complexity
+An algorithm is a defined procedure for solving a problem. Big O notation describes how resource use grows with input size, often focusing on an upper bound. O(1) is constant, O(log n) logarithmic, O(n) linear, O(n log n) common for efficient comparison sorting, and O(n²) quadratic. Big O ignores many practical constants, so benchmarks and memory use also matter.
+
+@topic Sorting algorithms
+@kw sorting bubble sort insertion merge quicksort complexity
+Sorting arranges data according to an order. Insertion sort is simple and effective for small or nearly sorted inputs; merge sort guarantees O(n log n) time but needs extra memory for arrays; quicksort is often fast in practice but has O(n²) worst-case behaviour without safeguards. Stable sorting preserves the relative order of equal keys. Libraries usually provide optimized implementations.
+
+@topic Binary search
+@kw binary search sorted array algorithm log n
+Binary search finds a target in sorted data by repeatedly comparing with the middle element and discarding half the remaining range. Its time complexity is O(log n), but the data must be sorted and random access is helpful. Correct implementations carefully maintain inclusive or exclusive bounds and avoid integer overflow when calculating the midpoint.
+
+@topic Recursion
+@kw recursion base case call stack programming
+Recursion solves a problem by calling a function on smaller instances of the same problem. A base case stops the calls; without one, recursion may continue until a stack overflow. Recursive algorithms are natural for trees, divide-and-conquer and backtracking. Iteration can often replace recursion, especially when call-stack depth may become large.
+
+@topic Object-oriented programming
+@kw oop class object inheritance encapsulation polymorphism
+Object-oriented programming organizes code around objects that combine state and behaviour. A class defines a kind of object; encapsulation controls access to internal state; inheritance reuses or specializes behaviour; polymorphism lets different types respond through a shared interface. These tools can help model complex systems, but excessive inheritance and unnecessary abstraction can make software harder to maintain.
+
+@topic Functional programming
+@kw functional programming pure function immutability higher order
+Functional programming emphasizes expressions, pure functions and immutable data. A pure function returns the same output for the same input and has no observable side effects. Higher-order functions accept or return functions. Immutability can make state changes easier to track and concurrent code safer, though practical languages often combine functional and imperative styles.
+
+@topic Git version control
+@kw git version control commit branch merge rebase
+Git records project history as commits, which are snapshots connected into a graph. Branches let work proceed independently; merging combines histories, while rebasing moves commits onto a new base. A working tree contains current files, the index stages changes, and a commit records staged content. Small meaningful commits and clear messages make collaboration and debugging easier.
+
+@topic Computer networking: IP and TCP
+@kw networking ip tcp udp packet routing port
+IP moves packets between networks using addresses and routing. TCP provides a reliable ordered byte stream using acknowledgements, retransmission and congestion control. UDP sends datagrams with less built-in overhead and no guarantee of delivery or order. Applications choose protocols based on needs: reliability, latency, broadcast, congestion behaviour and message boundaries.
+
+@topic HTTP and HTTPS
+@kw http https tls request response web protocol
+@ph http|https|how does https work|tls|ssl
+HTTP is an application protocol used for web requests and responses. A client sends a method, path, headers and sometimes a body; a server responds with a status code, headers and content. HTTPS is HTTP protected by TLS, which helps authenticate the server and encrypt data in transit. Encryption does not prove a website is honest or safe to use.
+
+@topic Databases and SQL
+@kw database relational sql table row primary key index
+A relational database stores data in tables with rows and columns. SQL is used to define, query and modify relational data. Primary keys identify rows; foreign keys express relationships; indexes speed up some queries at the cost of storage and write overhead. Transactions group operations with properties commonly described as ACID: atomicity, consistency, isolation and durability.
+
+@topic Large language models
+@kw large language model llm transformer token next word hallucination
+A large language model is trained on text to predict tokens and learn statistical patterns in language. Transformer architectures use attention to combine information across a context window. During generation, the model repeatedly predicts a next token. Fluent output is not proof of truth: models can produce plausible errors, so important claims should be checked against reliable sources.
+
+@topic Databases versus files
+@kw database csv json filesystem data storage
+A plain file is often sufficient for small, simple datasets or portable interchange. A database becomes useful when data needs structured queries, concurrent access, transactions, constraints, indexing or controlled updates. CSV represents tabular text; JSON represents nested objects and arrays. Choosing a format depends on size, schema, access patterns, durability and interoperability.
+
+@topic Cybersecurity: threat modelling
+@kw cybersecurity threat model attack surface vulnerability risk
+Threat modelling identifies what must be protected, who might attack it, possible attack paths and the impact of failure. A useful process maps assets, trust boundaries, entry points and assumptions, then prioritizes mitigations. Security is not a single product: it combines secure design, updates, access control, backups, monitoring and user practices. Risk changes as systems and attackers change.
+
+@topic Public-key cryptography
+@kw public key cryptography asymmetric encryption rsa elliptic curve signature
+Public-key cryptography uses a mathematically related key pair. A public key can be shared; a private key must be protected. Digital signatures use the private key to authenticate a message or digest, and can be checked with the public key. Key exchange protocols establish shared secrets. Real systems use carefully designed protocols and vetted libraries rather than inventing cryptography themselves.
+
+@topic How GPS works
+@kw gps satellite navigation trilateration time signal
+GPS receivers estimate their position by measuring signal travel times from multiple satellites whose orbits and clock information are known. The receiver solves for three spatial coordinates and its clock error, usually requiring at least four satellites. Atmospheric effects, buildings, reflections and satellite geometry affect accuracy. GPS is one part of the broader family of global navigation satellite systems.
+
+@topic Exoplanets
+@kw exoplanet transit radial velocity habitable zone astronomy
+An exoplanet is a planet orbiting a star other than the Sun. Common detection methods include transits, which measure a small dip in starlight as a planet crosses its star, and radial velocity, which detects a star’s motion caused by a planet’s gravity. A habitable zone is a range where liquid water might exist on a suitable planet’s surface; it does not guarantee life.
+
+@topic Engineering safety factors
+@kw engineering factor of safety load design failure reliability
+A factor of safety compares a material or component’s capacity with the expected design demand. It provides margin for uncertainty in loads, materials, manufacturing and use. The appropriate factor depends on failure consequences, standards, variability and the design method. A safety factor does not excuse poor assumptions or replace testing, inspection and compliance with relevant codes.
+
+@topic Renewable energy
+@kw renewable energy solar wind hydro geothermal biomass
+Renewable energy comes from sources replenished on human timescales, including sunlight, wind, moving water, geothermal heat and sustainably managed biomass. Each has different costs, land needs, environmental impacts and variability. Solar and wind output depends on weather and time; grids can balance them with transmission, storage, flexible demand and other generation.
+
+@topic Electricity grids and transformers
+@kw electricity grid transmission transformer voltage power loss
+Electricity grids connect generators, transmission lines, substations and consumers. Transformers use electromagnetic induction to raise voltage for efficient long-distance transmission and lower it for distribution and use. For a given power, higher voltage means lower current, reducing resistive losses proportional to I²R. Grid operation must continuously balance supply and demand while maintaining frequency and voltage.
+
+@topic Robotics: sensors and actuators
+@kw robotics sensor actuator feedback control robot
+A robot combines sensors, computation, actuators and a mechanical structure to interact with its environment. Sensors estimate states such as position, speed, force or distance; actuators create motion or other effects. Control software compares desired and measured behaviour and adjusts commands. Reliable robotics also requires calibration, power management, safety, uncertainty handling and robust responses to unexpected conditions.
+
+@topic 3D printing and additive manufacturing
+@kw 3d printing additive manufacturing fdm sla material layers
+Additive manufacturing builds objects by adding material layer by layer from a digital model. Fused-filament fabrication melts and deposits thermoplastic; resin printing cures liquid photopolymer; powder-bed methods fuse or bind powder. Design must account for supports, layer orientation, tolerances, anisotropy, surface finish, material properties and post-processing.
+
+@topic CAD and finite element analysis
+@kw cad finite element analysis fea mesh boundary condition stress
+Computer-aided design creates precise digital geometry for products and structures. Finite element analysis divides a model into smaller elements to approximate how it responds to loads, heat or other conditions. Results depend on mesh quality, material models, boundary conditions and assumptions. A simulation is not automatically correct; mesh convergence, validation and engineering judgment are essential.
+
+@topic Manufacturing: CNC machining
+@kw cnc machining milling turning toolpath tolerance manufacturing
+CNC machining uses computer-controlled tools to remove material from a workpiece. Milling rotates a cutting tool; turning rotates the workpiece. Tool choice, feeds, speeds, rigidity, coolant, workholding and material properties affect quality and tool life. Tolerances should be specified according to function because unnecessarily tight tolerances increase cost and inspection difficulty.
+
+@topic How search engines work
+@kw search engine crawler index ranking query web
+Search engines discover pages through crawling, organize information in an index, and rank candidate results for a query. Ranking can consider relevance, quality signals, freshness, location and many other factors. Search results are not a neutral or complete representation of the web. Check publication dates, primary sources and independent corroboration, especially for consequential claims.
+
+@topic Privacy and data minimization
+@kw privacy personal data minimization consent retention
+Data minimization means collecting and retaining only the personal information needed for a clear purpose. Good privacy practice includes transparency, meaningful consent where required, access controls, limited retention, secure deletion and careful sharing. Data that seems harmless in isolation can become identifying when combined. Privacy obligations depend on jurisdiction and context.
+
+@topic Urban planning and zoning
+@kw urban planning zoning land use density transit walkability
+Urban planning shapes how land, housing, transport, services and public spaces develop. Zoning rules regulate permitted uses, density, height and building form. Compact mixed-use development can support walking and transit, while low-density patterns often require more driving and infrastructure per person. Outcomes depend on housing supply, affordability, accessibility, design and local context.
+
+@topic Public transit planning
+@kw public transit frequency network coverage ridership headway
+Transit quality depends on frequency, reliability, coverage, speed, capacity, accessibility and connections. Headway is the time between vehicles; shorter headways generally reduce waiting and make service easier to use without a timetable. A useful network balances direct routes with transfers and concentrates service where demand and destinations support it.
+
+@topic Supply chains and logistics
+@kw supply chain logistics inventory warehouse transportation lead time
+A supply chain connects sourcing, production, storage, transport and delivery. Logistics manages the movement and storage of goods and information. Inventory buffers uncertainty but ties up capital; just-in-time systems reduce stock but can be vulnerable to disruption. Resilience can come from diversified suppliers, visibility, strategic inventory and flexible transport options.
+
+@topic The basics of machine learning evaluation
+@kw machine learning validation test set overfitting precision recall
+A machine-learning model should be evaluated on data not used to fit it. Overfitting occurs when a model learns training-specific patterns that do not generalize. A validation set helps tune choices; a test set estimates final performance. Accuracy can be misleading with imbalanced classes, so precision, recall, F1, calibration and task-specific costs may be more informative.
+
+@topic Neural network training
+@kw neural network weights gradient descent backpropagation loss function
+@ph train a neural network|training a neural network|backpropagation|gradient descent|neural network training
+A neural network transforms inputs through layers of parameterized operations. Training defines a loss function, computes gradients—often with backpropagation—and updates weights using an optimizer such as stochastic gradient descent or Adam. Learning rate, data quality, architecture and regularization affect results. A model’s training accuracy does not guarantee useful performance on new inputs.
+
+@topic Data compression
+@kw data compression lossless lossy entropy codec
+Compression reduces the number of bits needed to represent information. Lossless methods reproduce the original exactly and are used for text, code and many archives. Lossy methods discard information to achieve smaller files, often exploiting limits of perception in images, audio or video. Compression efficiency depends on the data, codec settings and acceptable distortion.
+
+@topic Computer memory hierarchy
+@kw computer memory cache ram storage latency bandwidth
+Computers use a memory hierarchy: registers and caches are very fast and small; RAM is larger but slower; SSDs and other storage are persistent and slower still. Caches exploit locality by keeping recently or nearby used data close to the CPU. Performance depends on both latency and bandwidth, and moving data can cost more time and energy than arithmetic.
+
+@topic Parallel computing and concurrency
+@kw parallel computing concurrency threads processes race condition synchronization
+Concurrency structures a program so multiple tasks can make progress; parallelism executes tasks simultaneously on multiple processing units. Threads may share memory, creating risks such as race conditions and deadlocks. Synchronization tools include locks, atomics, queues and message passing. Parallel speedup is limited by serial work, communication overhead and load imbalance.
+
+@topic The basics of cloud computing
+@kw cloud computing virtualization containers serverless scalability
+Cloud computing provides computing, storage and services over networks, often on demand. Virtual machines emulate hardware; containers package applications and dependencies while sharing a host kernel; serverless platforms run code without users managing servers directly. Cloud systems can scale quickly but require attention to cost, security, availability, data location and vendor dependence.
+
+@topic Accessibility in digital design
+@kw web accessibility wcag screen reader keyboard contrast semantic html
+Digital accessibility helps people with different abilities use websites and software. Good practices include semantic structure, keyboard access, visible focus, sufficient colour contrast, text alternatives for meaningful images, captions and clear labels. Accessibility standards such as WCAG provide testable guidance. Automated checks help, but keyboard and assistive-technology testing with users remain important.
+
+@topic User interface and user experience
+@kw ui ux usability affordance feedback information architecture
+User interface design concerns the controls and presentation people interact with; user experience includes the broader experience before, during and after use. Usability depends on learnability, efficiency, error prevention, feedback and accessibility. Clear information architecture and consistent interaction patterns help users understand what actions are possible and what happened after an action.
+
+@topic The basics of project budgeting
+@kw budget estimate contingency capital operating cost
+A project budget estimates resources needed to complete defined work. Capital costs create or improve long-lived assets; operating costs support ongoing activity. Estimates should state assumptions, include contingency for uncertainty and account for maintenance and lifecycle costs. A low purchase price can be misleading if energy, labour, downtime or disposal costs are high.
+

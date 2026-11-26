@@ -1,0 +1,119 @@
+@topic The Catcher in the Rye Overview
+@cat arts
+@kw catcher in the rye salinger holden caulfield novel
+@ph catcher in the rye|holden caulfield|salinger
+J.D. Salinger’s 1951 novel follows Holden Caulfield, a sixteen-year-old who has just been expelled from Pencey Prep, over a few days in New York City. Written in first-person vernacular, it is famous for its portrait of adolescent alienation, its critique of adult “phoniness,” and its enduring popularity (and controversy) with young readers. The title comes from Holden’s misremembered vision of himself as a catcher in a field of rye who saves children from falling off a cliff.
+
+@topic Holden Caulfield
+@cat arts
+@kw holden caulfield protagonist catcher rye
+@ph holden caulfield|who is holden|catcher protagonist
+Holden Caulfield is the narrator and protagonist of The Catcher in the Rye. Intelligent but deeply unreliable, he is depressed, lonely, and contemptuous of almost everyone he labels “phony.” He constantly seeks connection yet sabotages relationships, idealises childhood innocence, and is haunted by the death of his younger brother Allie. His red hunting hat and repeated use of “goddam” and “phony” are signature traits.
+
+@topic Phoebe Caulfield
+@cat arts
+@kw phoebe caulfield sister holden
+@ph phoebe caulfield|holden's sister|who is phoebe
+Phoebe Caulfield is Holden’s younger sister, about ten years old, and one of the few people he genuinely loves and respects. She is intelligent, independent, and emotionally perceptive; she challenges Holden’s self-destructive behaviour and ultimately helps pull him back from complete isolation. Their relationship is one of the emotional cores of the novel; the carousel scene with Phoebe is among its most famous moments.
+
+@topic Allie Caulfield
+@cat arts
+@kw allie caulfield dead brother baseball glove
+@ph allie caulfield|holden's brother|allie's glove
+Allie Caulfield is Holden’s younger brother who died of leukemia. Holden idealises him as pure, intelligent, and kind. Allie’s left-handed baseball glove, covered in poems written in green ink so he would have something to read in the outfield, is a powerful symbol of lost innocence. Holden’s unresolved grief over Allie drives much of his emotional instability.
+
+@topic Catcher in the Rye Major Themes
+@cat arts
+@kw catcher rye themes alienation phoniness innocence
+@ph catcher themes|themes of catcher in the rye|phoniness
+Dominant themes include alienation and loneliness, the phoniness of the adult world, the protection of childhood innocence, grief and trauma (especially over Allie’s death), and the difficulty of authentic connection. Holden wants to be the “catcher in the rye” who saves children from falling into adulthood, yet he himself is already falling. The novel also explores mental health, sexuality, and the performance of identity.
+
+@topic Catcher in the Rye Key Symbols
+@cat arts
+@kw catcher rye symbols red hunting hat carousel ducks
+@ph catcher symbols|red hunting hat|carousel|ducks in the lagoon
+Important symbols include Holden’s red hunting hat (individuality, protection, and sometimes isolation), the carousel (the cyclical, bittersweet nature of growing up), the ducks in the Central Park lagoon (Holden’s anxiety about change and disappearance), Allie’s baseball glove (lost innocence and memory), and the Museum of Natural History (Holden’s desire for a world that stays frozen and unchanging).
+
+@topic Catcher in the Rye Plot Structure
+@cat arts
+@kw catcher rye plot chapters summary structure
+@ph catcher plot|catcher in the rye summary|catcher chapters
+The novel is framed by Holden’s stay in a rest home or psychiatric facility; he narrates the events of the previous December. After leaving Pencey Prep early, he wanders New York: hotels, nightclubs, a date with Sally Hayes, a meeting with a former teacher (Mr. Antolini), and finally a reunion with Phoebe. The structure is episodic and digressive, reflecting Holden’s restless mental state. There are 26 chapters.
+
+@topic Catcher in the Rye Chapter Highlights
+@cat arts
+@kw catcher rye chapters important scenes
+@ph catcher chapters|important scenes catcher|mr antolini
+Key sequences include the fight with Stradlater over Jane Gallagher, the encounter with the prostitute Sunny and her pimp Maurice, the disastrous date with Sally Hayes, the visit to Mr. Antolini (who may or may not make a pass at Holden), and the final carousel scene in Central Park with Phoebe. The novel ends without full resolution; Holden simply stops narrating.
+
+@topic Catcher in the Rye Reception and Controversy
+@cat arts
+@kw catcher rye banned controversy reception
+@ph catcher banned|catcher controversy|why is catcher banned
+Since publication the novel has been both widely taught and frequently challenged or banned for its language, sexual content, and perceived promotion of rebellion. It has sold tens of millions of copies and remains a touchstone of American coming-of-age literature. Critical debate continues over whether Holden is a reliable truth-teller, a pathological liar, or a traumatised adolescent whose voice still resonates.
+
+@topic To Kill a Mockingbird Overview
+@cat arts
+@kw to kill a mockingbird harper lee scout finch
+@ph to kill a mockingbird|harper lee|scout finch
+Harper Lee’s 1960 novel is set in the fictional town of Maycomb, Alabama, during the Great Depression. It is narrated by Scout Finch and centres on her father Atticus’s defence of Tom Robinson, a Black man falsely accused of rape. Major themes include racial injustice, moral growth, empathy (“you never really understand a person until you consider things from his point of view”), and the destruction of innocence.
+
+@topic 1984 Overview
+@cat arts
+@kw 1984 orwell big brother thoughtcrime
+@ph 1984|george orwell|big brother
+George Orwell’s 1949 dystopian novel depicts a totalitarian state in which the Party, led by the figure of Big Brother, controls every aspect of life through surveillance, propaganda, and the rewriting of history. Winston Smith’s attempt to rebel and love Julia ends in betrayal and re-education. Key concepts include Newspeak, doublethink, thoughtcrime, and the idea that “who controls the past controls the future.”
+
+@topic The Great Gatsby Overview
+@cat arts
+@kw great gatsby fitzgerald gatsby daisy buchanan
+@ph the great gatsby|jay gatsby|fitzgerald
+F. Scott Fitzgerald’s 1925 novel is narrated by Nick Carraway and centres on the mysterious millionaire Jay Gatsby and his obsessive love for Daisy Buchanan. Set among the wealthy of Long Island during the Jazz Age, it explores the American Dream, class, illusion versus reality, and the moral emptiness beneath glittering surfaces. The green light at the end of Daisy’s dock is its most famous symbol.
+
+@topic Of Mice and Men Overview
+@cat arts
+@kw of mice and men steinbeck george lennie
+@ph of mice and men|steinbeck|george and lennie
+John Steinbeck’s 1937 novella follows two migrant workers, George Milton and the mentally disabled Lennie Small, as they chase a dream of owning their own farm during the Great Depression. Themes include friendship, loneliness, the impossibility of the American Dream for the marginalised, and the tragic consequences of Lennie’s strength combined with his inability to control it.
+
+@topic Lord of the Flies Overview
+@cat arts
+@kw lord of the flies golding ralph jack piggy
+@ph lord of the flies|william golding|ralph and jack
+William Golding’s 1954 novel depicts a group of British schoolboys stranded on an uninhabited island who attempt to govern themselves and gradually descend into savagery. Ralph represents order and civilisation; Jack represents the pull of violence and power; Piggy embodies reason and science. The “beast” and the Lord of the Flies (a pig’s head on a stick) symbolise the darkness within human nature.
+
+@topic Pride and Prejudice Overview
+@cat arts
+@kw pride and prejudice austen elizabeth darcy
+@ph pride and prejudice|jane austen|elizabeth bennet
+Jane Austen’s 1813 novel follows Elizabeth Bennet as she navigates issues of marriage, class, and first impressions (originally titled First Impressions). The slow-burning relationship between Elizabeth and the proud Mr. Darcy is driven by mutual misunderstanding and eventual self-knowledge. Themes include the economic pressure on women to marry, the difference between superficial charm and genuine character, and the possibility of personal growth.
+
+@topic Hamlet Overview
+@cat arts
+@kw hamlet shakespeare tragedy revenge
+@ph hamlet|shakespeare hamlet|to be or not to be
+Shakespeare’s tragedy follows Prince Hamlet of Denmark as he seeks to avenge his father’s murder by his uncle Claudius, who has married Hamlet’s mother Gertrude. Famous for its soliloquies (especially “To be, or not to be”), its exploration of action versus inaction, appearance versus reality, and the corruption of the Danish court. Key characters include Ophelia, Polonius, Horatio, and the ghost of Hamlet’s father.
+
+@topic The Odyssey Overview
+@cat arts
+@kw odyssey homer odysseus penelope telemachus
+@ph the odyssey|homer|odysseus
+Homer’s epic poem recounts Odysseus’s ten-year journey home to Ithaca after the Trojan War, and the parallel story of his wife Penelope and son Telemachus resisting the suitors who have overrun their house. Themes include cunning versus force, hospitality (xenia), loyalty, the relationship between gods and humans, and the longing for home (nostos). Famous episodes include the Cyclops, Circe, the Sirens, and the journey to the underworld.
+
+@topic Frankenstein Overview
+@cat arts
+@kw frankenstein mary shelley victor creature
+@ph frankenstein|mary shelley|frankenstein's monster
+Mary Shelley’s 1818 novel tells of Victor Frankenstein, a scientist who creates a living being from dead body parts and then abandons it. The Creature, intelligent and initially benevolent, becomes vengeful after repeated rejection. Themes include the dangers of unchecked ambition, the ethics of creation, isolation, and what makes someone “human.” It is a foundational text of both science fiction and the Gothic.
+
+@topic Brave New World Overview
+@cat arts
+@kw brave new world huxley soma caste
+@ph brave new world|aldous huxley|soma
+Aldous Huxley’s 1932 dystopia depicts a World State that maintains stability through genetic engineering, conditioning, the pleasure drug soma, and the suppression of deep emotion and individuality. Bernard Marx and John the Savage confront this society from different angles. Themes include the cost of happiness purchased through conformity, the role of art and suffering, and technological control of human nature.
+
+@topic The Handmaid's Tale Overview
+@cat arts
+@kw handmaid's tale atwood gilead offred
+@ph the handmaid's tale|margaret atwood|offred
+Margaret Atwood’s 1985 novel is set in the Republic of Gilead, a theocratic dictatorship that has reduced fertile women to reproductive instruments called Handmaids. Narrated by Offred, it explores patriarchal control, religious extremism, the politics of the body, and resistance. The historical notes at the end frame the story as a future academic document, adding layers of irony and uncertainty.

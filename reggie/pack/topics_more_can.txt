@@ -1,0 +1,59 @@
+@topic Canadian Charter cases
+@cat can
+@kw charter oakes ford morgentaler
+@ph oakes test|charter litigation
+Major Charter cases shaped Canadian law. R v Oakes set the test for justified limits under section 1. Cases on expression, equality, criminal procedure and reproductive rights redefined the balance between legislatures and courts. Section 33 remains a political counterweight. Studying leading cases is the best way to see the Charter in practice rather than only on paper.
+
+@topic Federalism in Canada
+@cat can
+@kw federalism provinces division of powers
+@ph canadian federalism|division of powers
+Canada divides powers between federal and provincial governments under the Constitution Act, 1867. Federal heads include trade, criminal law, defence and banking; provinces include property, civil rights, hospitals and education. Disputes go to the courts; shared-cost programs and transfers blur lines in practice. Federalism allows regional diversity but complicates national policy.
+
+@topic Quebec nationalism
+@cat can
+@kw quebec sovereignty quiet revolution referendum
+@ph quiet revolution|quebec referendum
+Modern Quebec nationalism grew through the Quiet Revolution of the 1960s, secularisation and state-led modernisation. Sovereignty referendums in 1980 and 1995 were defeated; the Clarity Act set conditions for any future vote. Language policy (Bill 101 and successors) protects French. Federalism, distinct society debates and intercultural models continue to structure politics.
+
+@topic Canadian Indigenous law
+@cat can
+@kw indigenous treaty aboriginal title duty to consult
+@ph aboriginal title|duty to consult
+Canadian law recognises Aboriginal rights and title, treaty rights and a Crown duty to consult Indigenous peoples on decisions that may affect rights. Key Supreme Court cases redefined title and consultation. Implementation on the ground—consent, impact benefit agreements, self-government—remains contested and evolving. UNDRIP legislation adds an international human-rights frame.
+
+@topic Canadian economy deep
+@cat can
+@kw resources energy housing productivity
+@ph canadian productivity|housing affordability canada
+Canada’s economy combines resources (energy, minerals, forestry, agriculture), services and advanced manufacturing. Trade with the United States dominates. Housing affordability in major cities is a major political and social issue. Productivity growth has lagged some peers; immigration, investment and regulation all feature in the debate. Regional differences between energy provinces, manufacturing Ontario/Quebec and the Atlantic are large.
+
+@topic Canadian healthcare deep
+@cat can
+@kw medicare canada health act wait times
+@ph canada health act|medicare principles
+The Canada Health Act sets principles for provincial insurance: public administration, comprehensiveness, universality, portability and accessibility. Provinces deliver care; Ottawa contributes transfers. Physician and hospital services are largely publicly funded; drugs, dental and vision often are not. Wait times, primary-care access and ageing demographics drive reform debates.
+
+@topic RCMP and policing
+@cat can
+@kw rcmp policing canada law enforcement
+@ph rcmp|canadian policing
+The Royal Canadian Mounted Police is the federal police force and provides contract policing in many provinces and territories. Municipal forces serve large cities. Debates over oversight, use of force, Indigenous relations and organised crime are ongoing. Policing is provincial jurisdiction except for federal RCMP roles.
+
+@topic Canadian Arctic policy
+@cat can
+@kw arctic sovereignty climate north
+@ph canadian arctic policy|northwest passage claim
+Canada asserts sovereignty over its Arctic lands and waters, including internal-waters claims over the Northwest Passage that other states may treat as an international strait. Melting ice raises commercial and strategic interest. Inuit rights, infrastructure, surveillance and diplomacy are core tools. Climate change is reshaping the region faster than institutions.
+
+@topic Multiculturalism policy
+@cat can
+@kw multiculturalism immigration integration
+@ph canadian multiculturalism policy
+Official multiculturalism recognises cultural diversity within a framework of shared laws and bilingual federal institutions. Immigration levels are high by international standards; settlement is concentrated in large cities. Debates continue over integration, secularism, housing pressure and the relationship between multiculturalism and Indigenous nationhood.
+
+@topic Canadian literature deep
+@cat can
+@kw atwood munro ondatje canadian canon
+@ph canadian literary canon|margaret atwood
+Canadian literature in English and French includes global figures such as Margaret Atwood, Alice Munro and Michael Ondaatje, alongside many others exploring landscape, identity, immigration and Indigenous experience. Prizes, small presses and university courses shape a living canon. Reading widely across regions and languages gives a truer picture than any short list.

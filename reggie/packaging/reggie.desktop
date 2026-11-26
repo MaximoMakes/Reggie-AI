@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sir Reggie of the 6ix
+GenericName=Offline Chatbot
+Comment=Offline Shakespearean-Toronto chatbot with a tiny neural net
+Exec=reggie --gui
+Icon=reggie
+Terminal=false
+Categories=Education;Utility;
+Keywords=chat;bot;offline;toronto;
+StartupNotify=false

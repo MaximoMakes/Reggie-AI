@@ -1,0 +1,119 @@
+@topic Solar System
+@cat sci
+@kw solar system planet sun asteroid comet
+@ph solar system|planetary system
+The Solar System consists of the Sun and the objects bound to it by gravity: eight planets, dwarf planets, moons, asteroids, comets and dust. The inner planets are rocky; the outer ones are gas and ice giants. The Kuiper Belt and Oort Cloud hold many small icy bodies. Formation from a collapsing cloud of gas and dust about 4.6 billion years ago is the standard model.
+
+@topic The Sun
+@cat sci
+@kw sun star fusion solar wind
+@ph the sun|solar fusion
+The Sun is a medium-sized star powered by nuclear fusion of hydrogen into helium in its core. Energy takes a long time to reach the surface, then radiates as sunlight. The solar wind is a stream of charged particles. Sunspots, flares and coronal mass ejections affect space weather and can disturb satellites and power grids on Earth.
+
+@topic Planets
+@cat sci
+@kw planet mercury venus earth mars jupiter
+@ph terrestrial planet|gas giant
+Planets orbit stars and are massive enough to be rounded by their own gravity. In our system, Mercury, Venus, Earth and Mars are terrestrial; Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Exoplanets around other stars are now known in the thousands and show a wide variety of sizes and orbits.
+
+@topic Moon
+@cat sci
+@kw moon lunar tide phase
+@ph the moon|lunar surface
+Earth’s Moon is a rocky body about a quarter the diameter of Earth. Its gravity raises tides. Phases result from the changing angle of sunlight as it orbits. The surface is cratered and has dark basaltic plains called maria. Apollo missions returned samples and left instruments; robots continue to explore.
+
+@topic Mars
+@cat sci
+@kw mars red planet rover water
+@ph planet mars|martian
+Mars is a cold desert world with a thin carbon-dioxide atmosphere, polar ice caps, and evidence of past liquid water. Robotic orbiters, landers and rovers have mapped its surface and searched for signs of past habitability. Human missions are a long-term goal of several space agencies and private companies.
+
+@topic Outer planets
+@cat sci
+@kw jupiter saturn uranus neptune ring
+@ph gas giant|ice giant
+Jupiter is the largest planet and has a strong magnetic field and many moons. Saturn is famous for its bright rings of ice and rock. Uranus and Neptune are colder ice giants with methane-tinted atmospheres. All four have extensive moon systems; some moons (Europa, Enceladus, Titan) are of high interest for possible subsurface oceans or organic chemistry.
+
+@topic Stars
+@cat sci
+@kw star stellar fusion main sequence
+@ph stellar evolution|main sequence star
+Stars form from collapsing clouds of gas and dust. They spend most of their lives on the main sequence fusing hydrogen. Mass determines lifetime and fate: low-mass stars become white dwarfs; high-mass stars may explode as supernovae and leave neutron stars or black holes. Star clusters and the colour-magnitude diagram reveal evolutionary stages.
+
+@topic Galaxies
+@cat sci
+@kw galaxy milky way spiral elliptical
+@ph galaxy|milky way galaxy
+A galaxy is a vast system of stars, gas, dust and dark matter bound by gravity. The Milky Way is a barred spiral containing the Solar System. Elliptical, spiral and irregular galaxies are common types. Galaxies collide and merge over cosmic time. Supermassive black holes sit at the centres of most large galaxies.
+
+@topic Big Bang cosmology
+@cat sci
+@kw big bang universe expansion cmb
+@ph big bang theory|cosmic expansion
+The Big Bang model describes the universe as expanding from a hot, dense early state about 13.8 billion years ago. Evidence includes the cosmic microwave background, the abundance of light elements, and the redshift of distant galaxies. Inflation is a proposed rapid early expansion that helps explain uniformity and flatness.
+
+@topic Dark matter and dark energy
+@cat sci
+@kw dark matter dark energy cosmology
+@ph dark matter|dark energy
+Observations of galaxy rotation, cluster dynamics and cosmic expansion indicate that most of the universe’s mass-energy is not ordinary matter. Dark matter interacts gravitationally but not electromagnetically. Dark energy drives accelerated expansion. Their nature is one of the central open questions in physics and cosmology.
+
+@topic Exoplanets
+@cat sci
+@kw exoplanet transit radial velocity habitability
+@ph exoplanet|extrasolar planet
+Exoplanets are planets orbiting stars other than the Sun. Detection methods include transits (dimming of starlight) and radial-velocity shifts. Thousands are known. Some lie in the habitable zone where liquid water could exist on a rocky surface. Characterising atmospheres is a major goal of current and future telescopes.
+
+@topic Space exploration
+@cat sci
+@kw space exploration satellite probe astronaut
+@ph space exploration|space probe
+Space exploration uses robotic probes and human missions to study the Solar System and beyond. Orbiters, landers and rovers have visited every planet. Human spaceflight began in 1961; the International Space Station supports continuous presence in low Earth orbit. Challenges include radiation, microgravity effects, propulsion and life support.
+
+@topic Rockets and propulsion
+@cat sci
+@kw rocket propulsion thrust specific impulse
+@ph rocket equation|chemical rocket
+Rockets work by expelling mass at high speed (Newton’s third law). Chemical rockets burn fuel and oxidiser; specific impulse measures efficiency. The rocket equation links mass ratio, exhaust velocity and achievable speed change. Electric propulsion offers high efficiency but low thrust. Launch to orbit remains energetically demanding.
+
+@topic Orbits
+@cat sci
+@kw orbit kepler gravity satellite
+@ph orbital mechanics|kepler law
+Orbits are paths of bodies under gravity. Kepler’s laws describe planetary motion; Newton’s law of gravitation explains them. Circular, elliptical, parabolic and hyperbolic trajectories are possible. Orbital altitude and inclination determine coverage for satellites. Hohmann transfers are fuel-efficient ways to move between circular orbits.
+
+@topic Telescopes
+@cat sci
+@kw telescope optical radio space observatory
+@ph astronomical telescope|space telescope
+Telescopes collect and focus electromagnetic radiation to study distant objects. Optical telescopes use mirrors or lenses; radio telescopes detect longer wavelengths. Space telescopes avoid atmospheric distortion and absorb wavelengths blocked by air. Adaptive optics and interferometry improve resolution. Large surveys map the sky systematically.
+
+@topic Black holes in space
+@cat sci
+@kw black hole accretion event horizon
+@ph astrophysical black hole|accretion disk
+Astrophysical black holes range from stellar-mass to supermassive. Matter falling in forms hot accretion disks that emit X-rays. Mergers of black holes produce gravitational waves detected by LIGO and Virgo. The Event Horizon Telescope imaged the shadow of the black hole in M87 and in the Milky Way’s centre.
+
+@topic Gravitational waves
+@cat sci
+@kw gravitational wave ligo spacetime
+@ph gravitational wave|ligo detection
+Gravitational waves are ripples in spacetime predicted by general relativity and produced by accelerating massive objects, especially merging black holes and neutron stars. LIGO and Virgo detect tiny strains using laser interferometry. Observations open a new window on the universe and test gravity in strong-field regimes.
+
+@topic Habitability
+@cat sci
+@kw habitability liquid water atmosphere biosignature
+@ph planetary habitability|habitable zone
+Habitability refers to conditions that could support life as we know it, especially liquid water, suitable temperature, and a stable environment. The habitable zone is the orbital range where a rocky planet might sustain surface water. Biosignatures are chemical or physical signs that could indicate life. Defining and detecting them is an active research area.
+
+@topic Space weather
+@cat sci
+@kw space weather solar flare geomagnetic
+@ph space weather|solar storm
+Space weather is the varying conditions in the space environment driven mainly by the Sun. Solar flares and coronal mass ejections can produce geomagnetic storms that disrupt radio, GPS, satellites and power grids. Forecasting space weather is increasingly important as society relies more on space-based systems.
+
+@topic Future of spaceflight
+@cat sci
+@kw spaceflight mars mission commercial space
+@ph future spaceflight|human mars mission
+Near-term goals include sustained lunar presence, more capable robotic exploration of Mars and the outer Solar System, and growth of commercial launch and satellite services. Human missions to Mars face major challenges in propulsion, radiation protection, life support and cost. International and commercial partnerships shape the roadmap.

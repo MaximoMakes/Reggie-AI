@@ -1,0 +1,59 @@
+@topic Special relativity deep
+@cat sci
+@kw special relativity time dilation length contraction simultaneity
+@ph time dilation|length contraction|lorentz
+Special relativity says the laws of physics are the same in all inertial frames and that the speed of light in vacuum is constant for all observers. From those postulates follow time dilation (moving clocks run slow), length contraction (moving rods shrink along the motion), and the relativity of simultaneity. The Lorentz transformation relates coordinates between frames. E=mc² links mass and energy. GPS satellites must correct for both special and general relativistic effects.
+
+@topic General relativity deep
+@cat sci
+@kw general relativity curvature geodesic equivalence
+@ph equivalence principle|spacetime curvature
+General relativity describes gravity as curvature of spacetime caused by mass-energy. Free-falling objects follow geodesics. The equivalence principle equates gravity and acceleration locally. Predictions include gravitational redshift, light bending, Shapiro delay, frame dragging and gravitational waves. Black holes and cosmology are built on this framework. Extremely precise tests with pulsars, clocks and interferometers continue to confirm it in tested regimes.
+
+@topic Quantum entanglement
+@cat sci
+@kw entanglement bell inequality superposition measurement
+@ph quantum entanglement|bell test
+Entanglement is a correlation between quantum systems stronger than any classical shared randomness. Measuring one part of an entangled pair instantly constrains the other, though no usable signal travels faster than light. Bell tests rule out large classes of local hidden-variable theories. Entanglement is a resource for quantum cryptography, teleportation protocols and some quantum computing algorithms.
+
+@topic Uncertainty principle
+@cat sci
+@kw uncertainty heisenberg position momentum
+@ph heisenberg uncertainty|uncertainty principle
+Heisenberg’s uncertainty principle states that certain pairs of properties, such as position and momentum, cannot both be known with arbitrary precision at once. The product of the uncertainties has a minimum set by Planck’s constant. It is not merely measurement disturbance; it reflects the wave nature of quantum states. Energy and time have a related trade-off important for short-lived states and virtual processes in perturbation theory.
+
+@topic Standard Model deep
+@cat sci
+@kw standard model quark lepton boson higgs
+@ph standard model of particle physics|higgs field
+The Standard Model is the quantum field theory of electromagnetic, weak and strong interactions. Matter is quarks and leptons; forces are carried by gauge bosons (photon, W, Z, gluons). The Higgs field gives mass to elementary particles via spontaneous symmetry breaking; the Higgs boson was observed at the LHC in 2012. The model does not include gravity, dark matter or neutrino mass in a complete way and has many free parameters.
+
+@topic Nuclear fission deep
+@cat sci
+@kw fission chain reaction uranium reactor
+@ph nuclear fission|chain reaction
+Nuclear fission splits heavy nuclei such as uranium-235 or plutonium-239 into lighter fragments, releasing energy and neutrons. A chain reaction occurs when neutrons induce further fissions. Reactors moderate and control the reaction to produce heat for electricity; weapons use supercritical prompt assembly. Radioactive waste and proliferation risk are central policy issues. Breeder reactors can extend fuel supply but raise further concerns.
+
+@topic Nuclear fusion deep
+@cat sci
+@kw fusion tokamak inertial confinement deuterium tritium
+@ph nuclear fusion energy|tokamak
+Fusion joins light nuclei, such as deuterium and tritium, into heavier ones and releases energy—the process that powers stars. Achieving net energy gain on Earth requires extreme temperature and pressure. Magnetic confinement (tokamaks, stellarators) and inertial confinement (lasers) are the main approaches. Progress continues but commercial power remains an engineering and materials challenge.
+
+@topic Periodic motion and resonance
+@cat sci
+@kw oscillation frequency resonance harmonic
+@ph simple harmonic motion|resonance
+Many systems oscillate: springs, pendulums, circuits, molecules. Simple harmonic motion occurs when the restoring force is proportional to displacement. Natural frequency depends on inertia and stiffness. Driving a system at its natural frequency produces resonance and large amplitude—useful in clocks and instruments, dangerous in bridges and turbines if uncontrolled.
+
+@topic Thermodynamics second law
+@cat sci
+@kw second law entropy heat engine carnot
+@ph second law of thermodynamics|carnot efficiency
+The second law of thermodynamics says that the entropy of an isolated system does not decrease. Heat does not spontaneously flow from cold to hot. No heat engine can convert heat entirely into work while returning to its start state; the Carnot efficiency sets an upper bound depending only on the two temperatures. The law underpins chemistry, biology and information theory’s thermodynamic costs.
+
+@topic Electromagnetic spectrum
+@cat sci
+@kw spectrum radio microwave infrared ultraviolet xray
+@ph electromagnetic spectrum|radio waves
+The electromagnetic spectrum ranges from long-wavelength radio waves through microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. All travel at c in vacuum and differ in frequency and photon energy. Atmosphere, detectors and biological effects vary by band. Communication, cooking, thermal imaging, medicine and astronomy each use different parts of the spectrum.

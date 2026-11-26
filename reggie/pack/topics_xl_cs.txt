@@ -1,0 +1,179 @@
+@topic Rust Ownership and Borrowing
+@cat tech
+@kw rust ownership borrowing lifetimes borrow checker
+@ph rust ownership|borrow checker|rust lifetimes
+Rust’s ownership system ensures memory safety without a garbage collector. Each value has a single owner; when the owner goes out of scope the value is dropped. Borrowing lets other code temporarily use a value under strict aliasing rules enforced at compile time by the borrow checker. This eliminates entire classes of bugs (use-after-free, data races) while still allowing high performance.
+
+@topic Zig Programming Language
+@cat tech
+@kw zig language comptime manual memory no hidden allocations
+@ph zig language|zig programming|comptime
+Zig is a systems language emphasising simplicity and explicitness. It offers manual memory management, powerful compile-time execution (comptime), no hidden allocations, and first-class cross-compilation. Many projects use it as a modern C alternative or as a build system that can compile C/C++ code.
+
+@topic WebAssembly Component Model
+@cat tech
+@kw webassembly wasm component model wit interface types
+@ph webassembly components|wasm component model|wit
+The WebAssembly Component Model standardises how Wasm modules written in different languages interoperate through high-level interface types (WIT). It moves beyond the original linear-memory ABI toward a portable, language-agnostic module system usable in browsers, servers and edge devices.
+
+@topic eBPF
+@cat tech
+@kw ebpf bpf kernel observability networking security
+@ph ebpf|extended berkeley packet filter|kernel bpf
+eBPF lets user-space programs run sandboxed bytecode inside the Linux kernel. It powers high-performance networking, security monitoring, tracing and observability tools without loading traditional kernel modules. A verifier enforces safety properties before the code is admitted.
+
+@topic io_uring
+@cat tech
+@kw io_uring asynchronous io linux high performance
+@ph io_uring|linux async io|high performance io
+io_uring is a modern Linux asynchronous I/O interface that uses shared ring buffers between user space and the kernel. It dramatically reduces system-call overhead for high-throughput networking and storage applications compared with older epoll or aio interfaces.
+
+@topic CRDTs and Local-First Software
+@cat tech
+@kw crdt conflict free replicated data type local first
+@ph crdt|conflict-free replicated|local-first software
+Conflict-free Replicated Data Types (CRDTs) allow multiple users to edit shared data offline and later merge changes automatically without central coordination. They underpin local-first software architectures in which the user’s device is the primary store and the network is optional.
+
+@topic Probabilistic Data Structures
+@cat tech
+@kw bloom filter hyperloglog count min sketch approximate
+@ph bloom filter|hyperloglog|count-min sketch|probabilistic structures
+Bloom filters, HyperLogLog, Count-Min sketches and related structures give approximate answers (membership, cardinality, frequency) using far less memory than exact solutions. They are essential in databases, networking and large-scale analytics where perfect accuracy is unnecessary.
+
+@topic Database Isolation Levels
+@cat tech
+@kw isolation levels serializable snapshot isolation read committed
+@ph isolation levels|serializable|snapshot isolation|acid isolation
+Isolation levels (Read Uncommitted, Read Committed, Repeatable Read, Snapshot Isolation, Serializable) trade consistency for performance. Serializable provides the strongest guarantees; weaker levels allow more concurrency but can produce anomalies such as dirty reads, non-repeatable reads or write skew.
+
+@topic Consensus Algorithms
+@cat tech
+@kw consensus raft paxos viewstamped replication
+@ph raft consensus|paxos|distributed consensus
+Consensus protocols such as Raft and Paxos let a set of machines agree on a sequence of values even in the presence of failures. They form the core of distributed databases, coordination services and fault-tolerant systems. Raft is generally considered more understandable than classical Paxos.
+
+@topic Formal Verification
+@cat tech
+@kw formal verification model checking theorem proving tla
+@ph formal verification|model checking|tla+|theorem proving
+Formal verification uses mathematical methods to prove that a system satisfies its specification. Techniques include model checking, interactive theorem proving and refinement. Tools such as TLA+, Coq, Lean and Isabelle have verified critical protocols, compilers and hardware.
+
+@topic Type Systems Advanced
+@cat tech
+@kw dependent types linear types effect systems ownership types
+@ph dependent types|linear types|effect systems|advanced type systems
+Modern type systems go far beyond simple static typing. Dependent types let types depend on values; linear and affine types control resource usage; effect systems track side effects; ownership types (as in Rust) enforce aliasing discipline. These features move many runtime errors to compile time.
+
+@topic Garbage Collection Algorithms
+@cat tech
+@kw garbage collection generational concurrent marking sweeping
+@ph garbage collection|generational gc|concurrent gc|mark and sweep
+Garbage collectors automatically reclaim unused memory. Generational collectors exploit the observation that most objects die young. Concurrent and incremental collectors reduce pause times. Different languages choose different points on the throughput-versus-latency spectrum.
+
+@topic SIMD and Vectorisation
+@cat tech
+@kw simd vectorisation avx neon auto vectorization
+@ph simd|avx|vectorisation|neon instructions
+Single-Instruction Multiple-Data (SIMD) instructions apply the same operation to multiple data elements at once. Explicit SIMD intrinsics or auto-vectorising compilers can yield large speed-ups on numerical, multimedia and parsing workloads when data layout and algorithms cooperate.
+
+@topic Lock-Free Programming
+@cat tech
+@kw lock free wait free atomic operations compare and swap
+@ph lock-free|wait-free|compare-and-swap|atomic programming
+Lock-free data structures use atomic operations (especially compare-and-swap) so that the system as a whole makes progress even if some threads are delayed. They avoid many problems of traditional locking but are notoriously hard to design and verify correctly.
+
+@topic Capability-Based Security
+@cat tech
+@kw capability security object capabilities ambient authority
+@ph capability based security|object capabilities|capability systems
+Capability systems grant authority through unforgeable tokens rather than ambient identity. Possessing a capability is both necessary and sufficient to perform an action. This model underpins some research operating systems, language runtimes and secure distributed systems.
+
+@topic Persistent Data Structures
+@cat tech
+@kw persistent data structures immutable structural sharing
+@ph persistent data structures|immutable data|structural sharing
+Persistent data structures preserve previous versions when updated. Structural sharing keeps the cost of updates low by reusing unchanged parts. They are fundamental to functional programming and make concurrent and historical state easier to reason about.
+
+@topic Query Optimisers
+@cat tech
+@kw query optimizer cost based relational algebra join order
+@ph query optimiser|cost-based optimizer|join ordering
+Database query optimisers rewrite relational algebra expressions and choose join orders, access methods and physical operators. Cost-based optimisers use statistics about data distribution; rule-based systems apply heuristic transformations. Optimiser quality is a major determinant of database performance.
+
+@topic Distributed Tracing
+@cat tech
+@kw distributed tracing opentelemetry spans context propagation
+@ph distributed tracing|opentelemetry|trace context
+Distributed tracing follows a request across multiple services by propagating a trace context and recording timed spans. Standards such as OpenTelemetry make it possible to visualise latency, find bottlenecks and understand failure modes in microservice architectures.
+
+@topic Service Meshes
+@cat tech
+@kw service mesh istio linkerd sidecar proxy
+@ph service mesh|istio|linkerd|sidecar proxy
+A service mesh inserts lightweight proxies (usually as sidecars) next to each service instance. The mesh handles service discovery, load balancing, encryption, retries, observability and access control so that application code can stay simpler.
+
+@topic Edge Computing
+@cat tech
+@kw edge computing cdn edge functions serverless edge
+@ph edge computing|edge functions|cdn compute
+Edge computing places computation close to users or devices to reduce latency and bandwidth. Modern platforms run serverless functions at CDN points of presence, enabling personalisation, authentication and light data processing without round-trips to a central data centre.
+
+@topic Binary Serialization Formats
+@cat tech
+@kw protobuf flatbuffers capn proto messagepack cbor
+@ph protobuf|flatbuffers|cap'n proto|binary serialization
+Binary formats such as Protocol Buffers, FlatBuffers, Cap’n Proto, MessagePack and CBOR offer compact, fast serialisation compared with JSON or XML. They differ in schema evolution rules, zero-copy support, code generation and language coverage.
+
+@topic Build Systems and Reproducibility
+@cat tech
+@kw build systems bazel nix reproducible builds hermetic
+@ph bazel|nix|reproducible builds|hermetic builds
+Modern build systems (Bazel, Nix, Buck2, etc.) emphasise hermeticity and reproducibility: the same sources and toolchain should produce bit-identical outputs. This improves caching, auditing and supply-chain security.
+
+@topic Fuzzing and Property-Based Testing
+@cat tech
+@kw fuzzing property based testing coverage guided afl
+@ph fuzzing|property-based testing|coverage-guided fuzzing
+Fuzzers automatically generate large numbers of inputs to find crashes and assertion failures. Coverage-guided fuzzers evolve inputs that reach new code paths. Property-based testing checks that universal properties hold for randomly generated data, often revealing edge cases humans miss.
+
+@topic Static Analysis
+@cat tech
+@kw static analysis abstract interpretation symbolic execution
+@ph static analysis|abstract interpretation|symbolic execution
+Static analysers examine code without executing it. Techniques range from simple pattern matching to abstract interpretation and symbolic execution. They catch bugs, enforce style and security rules, and can prove absence of certain classes of error.
+
+@topic Container Security
+@cat tech
+@kw container security seccomp apparmor gvisor kata
+@ph container security|seccomp|gvisor|kata containers
+Containers share the host kernel, so isolation is weaker than full virtual machines. Hardening techniques include seccomp profiles, AppArmor/SELinux, user namespaces, read-only roots, and stronger isolation runtimes such as gVisor or Kata Containers.
+
+@topic Time Series Databases
+@cat tech
+@kw time series database influxdb timescaledb prometheus
+@ph time series database|tsdb|prometheus|influxdb
+Time-series databases are optimised for high write rates of timestamped measurements and for queries that aggregate over time ranges. They use specialised compression, indexing and retention policies. Prometheus, InfluxDB and TimescaleDB are widely used examples.
+
+@topic Graph Databases and Query Languages
+@cat tech
+@kw graph database cypher gremlin sparql property graph
+@ph graph database|cypher|gremlin|property graphs
+Graph databases store nodes and relationships as first-class citizens. Query languages such as Cypher, Gremlin and SPARQL make path traversal and pattern matching natural. They excel at connected data problems that are awkward in relational models.
+
+@topic Event Sourcing and CQRS
+@cat tech
+@kw event sourcing cqrs command query responsibility segregation
+@ph event sourcing|cqrs|event sourced
+Event sourcing stores every state change as an immutable event. The current state is derived by replaying events. CQRS separates the write model from read models optimised for queries. Together they enable auditability, temporal queries and flexible scaling.
+
+@topic Memory Models and Concurrency
+@cat tech
+@kw memory model sequential consistency acquire release
+@ph memory model|sequential consistency|acquire-release
+A memory model defines what values a read may return in the presence of concurrent writes. Sequential consistency is the most intuitive but expensive; weaker models (acquire-release, relaxed) enable higher performance on modern hardware at the cost of harder reasoning.
+
+@topic Just-In-Time Compilation
+@cat tech
+@kw jit compilation tracing jit method jit deoptimization
+@ph jit compilation|tracing jit|just in time compiler
+JIT compilers translate bytecode or intermediate representation to native machine code at runtime, using profiling information to optimise hot paths. Deoptimisation allows the runtime to fall back when optimistic assumptions are violated. Most high-performance dynamic language implementations rely on JITs.

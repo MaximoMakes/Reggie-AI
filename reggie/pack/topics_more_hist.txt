@@ -1,0 +1,59 @@
+@topic Byzantine Empire
+@cat hist
+@kw byzantine constantinople justinian orthodox
+@ph byzantine empire|eastern roman empire
+The Byzantine Empire was the eastern continuation of the Roman Empire, centred on Constantinople, lasting until 1453. It preserved Roman law and Greek learning, developed Orthodox Christianity, and fought Persians, Arabs, Slavs and Turks. Justinian’s code influenced later legal systems. The fall of Constantinople to the Ottomans marked a conventional end of the medieval Eastern Roman world.
+
+@topic Mongol Empire deep
+@cat hist
+@kw mongol genghis khan silk road pax mongolica
+@ph genghis khan|pax mongolica
+Under Genghis Khan and his heirs the Mongols built the largest contiguous land empire in history across Eurasia. Conquest was often extremely violent; afterward, the so-called Pax Mongolica secured trade routes including the Silk Road. The empire fragmented into khanates. Its legacy includes demographic shocks, cultural exchange and political models in successor states.
+
+@topic Ottoman Empire deep
+@cat hist
+@kw ottoman istanbul millet suleiman
+@ph ottoman empire|fall of constantinople 1453
+The Ottoman Empire expanded from Anatolia to control much of the eastern Mediterranean, Balkans and Middle East. The 1453 capture of Constantinople was a turning point. The millet system organised religious communities; Suleiman’s era marked a high point of power and law. Decline relative to industrial Europe, nationalism and World War I ended the empire; modern Turkey emerged under Atatürk.
+
+@topic Meiji Restoration
+@cat hist
+@kw meiji japan modernisation restoration
+@ph meiji restoration|meiji japan
+The Meiji Restoration of 1868 overthrew the Tokugawa shogunate and restored imperial rule in form while building a modern centralised state. Japan industrialised, reformed the army and legal system, and avoided colonisation. Victory in wars with China and Russia announced it as a great power. Rapid change also created social tension and set paths toward later militarism.
+
+@topic Russian Revolution
+@cat hist
+@kw russian revolution bolshevik lenin 1917
+@ph bolshevik revolution|october revolution
+In 1917 the Russian monarchy fell and, after a provisional government, the Bolsheviks seized power under Lenin. Civil war followed; the Soviet Union was formed. The revolution inspired communist movements worldwide and led to a one-party state, planned economy and later Stalin’s terror and industrialisation. Its global impact defined much of the twentieth century.
+
+@topic Chinese Revolution 1949
+@cat hist
+@kw chinese communist revolution mao 1949
+@ph chinese communist revolution|people's republic 1949
+After decades of warlordism, Japanese invasion and civil war, the Chinese Communist Party under Mao Zedong proclaimed the People’s Republic in 1949. The Nationalists retreated to Taiwan. Land reform, mass campaigns, the Great Leap Forward and the Cultural Revolution reshaped society at enormous human cost. Later reform under Deng opened the economy while the Party retained political control.
+
+@topic Partition of India
+@cat hist
+@kw partition india pakistan 1947 independence
+@ph partition of india|1947 independence
+British India was partitioned in 1947 into independent India and Pakistan (later also Bangladesh). Mass migration and communal violence killed large numbers and displaced millions. Borders drawn under pressure left disputes, notably Kashmir. Partition remains central to South Asian politics, memory and literature.
+
+@topic End of apartheid
+@cat hist
+@kw apartheid mandela south africa 1994
+@ph end of apartheid|nelson mandela
+Apartheid was South Africa’s system of racial segregation and white minority rule. Resistance, including the ANC, combined with international sanctions and internal crisis. Negotiations led to democratic elections in 1994 and Nelson Mandela’s presidency. Truth and reconciliation processes addressed some past crimes; economic inequality remains a major challenge.
+
+@topic European Union
+@cat hist
+@kw european union eu brussels euro
+@ph european union|eu integration
+The European Union grew from post-war economic cooperation (ECSC, EEC) into a political and economic union with free movement, common policies and, for many members, a shared currency. Enlargement after the Cold War brought in eastern members. Tensions over sovereignty, migration, fiscal rules and Brexit show both the depth and the limits of integration.
+
+@topic Indigenous rights movements
+@cat hist
+@kw indigenous rights land claims self determination
+@ph indigenous rights|land back
+Indigenous peoples worldwide have organised for land rights, self-determination, language revival and justice for historical wrongs. Legal cases, treaties, protests and international declarations (such as UNDRIP) shape the struggle. In Canada, Truth and Reconciliation and ongoing land claims are part of this wider movement. Outcomes vary by country and community.

@@ -1,0 +1,106 @@
+# math topics (converted from the web version)
+
+@topic The Pythagorean theorem
+@kw pythagorean pythagoras theorem triangle hypotenuse
+In a right triangle, the square of the longest side (the hypotenuse) equals the sum of the squares of the other two: a² + b² = c². Sides 3 and 4 give 9 + 16 = 25, so the hypotenuse is 5. Handy for checkin’ if a corner is square. Try typin’ “sqrt(3^2+4^2)” and I shall confirm.
+
+@topic Prime numbers
+@kw composite factor factorization divisible
+@ph primes|prime number|prime numbers
+A prime is a whole number above 1 that divides evenly only by 1 and itself: 2, 3, 5, 7, 11, 13… Two is the only even prime. Other numbers above 1 are composite and break into primes in exactly one way, like 12 = 2 × 2 × 3. Primes also help protect thy online data, since multiplyin’ big primes is easy but factorin’ the result is hard.
+
+@topic Percentages
+@kw percent percentage
+A percent is a number out of 100. To find 15% of 80, turn 15% into 0.15 and multiply: 0.15 × 80 = 12. The other way round, percent = part ÷ whole × 100. Just say “15% of 80” and mine calculator will do it. For a tip: take 10% by movin’ the decimal, then add half of that for 15%.
+
+@topic Probability
+@kw probability odds likelihood
+Probability measures how likely a thing is, from 0 (never) to 1 (certain). When outcomes are equally likely: probability = favourable outcomes ÷ total outcomes. A fair die showin’ a 4 is 1/6, about 17%. For independent events, multiply: two heads in a row is 1/2 × 1/2 = 1/4. Past flips do not change the next one. Ask me to “flip a coin” or “roll a die”.
+
+@topic Calculus: derivatives
+@kw calculus derivative differentiation slope rate change tangent of
+@ph derivative|differentiate|instantaneous rate|tangent line
+The derivative measures instantaneous rate of change and is the slope of the tangent line to a graph. It is defined as the limit of the difference quotient when that limit exists. Derivatives help analyze velocity, optimization, growth and sensitivity. Common rules include the power, product, quotient and chain rules; units are output-units per input-unit.
+
+@topic Calculus: integrals
+@kw calculus integral integration antiderivative area accumulation riemann sum
+@ph integral|integrals|antiderivative|integration
+A definite integral accumulates a quantity over an interval and can be understood as a limit of sums. For a nonnegative function it often represents area under the curve. An indefinite integral describes antiderivatives and includes a constant of integration. The fundamental theorem of calculus connects differentiation and integration.
+
+@topic Algebra: functions and domain
+@kw function domain range input output mapping
+@ph domain and range|what is a function
+A function assigns exactly one output to each allowed input. Its domain is the set of permitted inputs; its range is the set of outputs it actually produces. For f(x) = √(x−2), the real domain is x ≥ 2 and the range is y ≥ 0. A graph, formula or table can represent a function, provided each input has only one output.
+
+@topic Trigonometry
+@kw trigonometry sine cosine tangent soh cah toa radians unit circle
+@ph trigonometry|unit circle|sohcahtoa|soh cahtoa
+Trigonometry relates angles and side lengths. In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent. On the unit circle, cosine and sine give x and y coordinates. Radians connect angles to arc length and are especially useful in calculus and physics.
+
+@topic Logarithms and exponentials
+@kw logarithm logarithmic exponential exponent ln growth decay function natural log e
+@ph logarithm|logarithms|exponential growth|natural logarithm
+An exponential expression aˣ describes repeated multiplication; a logarithm asks which exponent is needed: log_b(x) = y means bʸ = x. The laws include log(ab) = log a + log b and log(aᵏ) = k log a, for valid positive arguments and a consistent base. Exponential models describe compound growth and decay; logarithms help solve for time or exponent.
+
+@topic Statistics: mean, median and mode
+@kw statistics mean median mode average distribution
+@ph mean median mode|measures of central tendency
+Mean, median and mode describe different kinds of centre. The mean is the sum divided by the number of observations and is sensitive to outliers. The median is the middle value after sorting (or the mean of the two middle values) and is more resistant to extreme values. The mode is the most frequent value; a data set can have multiple modes or none.
+
+@topic Standard deviation and variance
+@kw standard deviation variance normal distribution bell curve z score statistics spread
+@ph standard deviation|normal distribution|bell curve
+Variance measures average squared spread around the mean; standard deviation is its square root and uses the data’s original units. A normal distribution is a symmetric bell-shaped model. In an ideal normal distribution, about 68% of values lie within one standard deviation of the mean, 95% within two, and 99.7% within three. Real data are not always normally distributed.
+
+@topic Correlation and causation
+@kw correlation causation confounding variable statistics
+Correlation describes how variables vary together; it does not by itself show that one causes the other. A third variable may influence both, reverse causation may be possible, or the association may be coincidental. Randomized experiments can help identify causal effects; observational studies require careful design and assumptions. Always consider mechanisms, confounders, selection effects and uncertainty.
+
+@topic Normal distribution
+@kw normal distribution gaussian bell curve z score
+The normal distribution is a symmetric bell-shaped probability distribution described by a mean and standard deviation. About 68%, 95% and 99.7% of values lie within one, two and three standard deviations of the mean in an ideal normal distribution. A z-score expresses how many standard deviations a value is from the mean. Real datasets are not automatically normal.
+
+@topic Bayes' theorem
+@kw bayes theorem conditional probability prior likelihood posterior
+Bayes’ theorem updates a probability using evidence: P(A|B) = P(B|A)P(A)/P(B). The prior P(A) represents belief before the evidence; the likelihood P(B|A) describes how expected the evidence is if A is true; the posterior P(A|B) is the updated probability. Base rates matter: a positive test can still have a modest probability of indicating a condition when the condition is rare.
+
+@topic Calculus: limits and continuity
+@kw calculus limit continuity function epsilon delta
+A limit describes the value a function approaches as its input approaches a point. A function is continuous at a point when its value exists there and matches the two-sided limit. Limits let calculus define derivatives and integrals. A function can approach a finite limit even if it is undefined at the point, or if its actual value differs there.
+
+@topic Differential equations
+@kw differential equation ode initial value model rate
+A differential equation relates an unknown function to one or more of its derivatives. It models systems whose rates of change depend on their current state, such as cooling, population growth, circuits and motion. An initial condition selects a particular solution from a family. Some equations have exact solutions; others require numerical methods or qualitative analysis.
+
+@topic Linear algebra: vectors and matrices
+@kw linear algebra vector matrix transformation determinant
+A vector represents a quantity with components; a matrix represents a linear transformation or a system of coefficients. Matrix multiplication composes transformations, while a determinant indicates volume scaling and whether a square matrix is invertible. Eigenvectors keep their direction under a transformation and are scaled by eigenvalues. Linear algebra underlies graphics, engineering, statistics and machine learning.
+
+@topic Complex numbers
+@kw complex number imaginary unit i real plane
+A complex number has the form a + bi, where a and b are real and i² = −1. The real and imaginary parts can be plotted as coordinates in the complex plane. Complex numbers make polynomial equations more complete and are useful in AC circuit analysis, signal processing, waves and control systems. They are not merely a trick for square roots of negative numbers.
+
+@topic Optimization in mathematics
+@kw optimization maximum minimum derivative constraints objective function
+Optimization seeks the best value of an objective function subject to constraints. In single-variable calculus, interior extrema often occur where the derivative is zero or undefined, but endpoints must also be checked on a closed interval. In multiple dimensions, gradients and Hessians help classify stationary points. Real optimization also considers feasibility, uncertainty and trade-offs.
+
+@topic Statistics: sampling bias
+@kw sampling bias selection survey nonresponse
+Sampling bias occurs when the method of selecting observations systematically excludes or overrepresents parts of a population. A large sample does not fix a biased sampling process. Nonresponse, convenience sampling, survivorship and poorly worded questions can all distort results. A sound survey defines its population, sampling frame, selection method and uncertainty.
+
+@topic Probability: independent and dependent events
+@kw probability independent dependent conditional events multiplication
+Two events are independent when knowing that one occurred does not change the probability of the other. For independent events, P(A and B) = P(A)P(B). For dependent events, use conditional probability: P(A and B) = P(A)P(B|A). Confusing independence with mutual exclusivity is a common mistake; mutually exclusive events cannot both occur, while independent events can.
+
+@topic Risk and uncertainty
+@kw risk uncertainty probability impact decision making
+Risk combines the possibility of an event with its consequences, while uncertainty describes limits in what is known. A risk assessment identifies hazards, estimates likelihood and impact, and considers controls. Numbers can create false precision when evidence is weak. Good decisions state assumptions, compare scenarios and update as new information becomes available.
+
+@topic The basics of game theory
+@kw game theory strategy payoff equilibrium prisoner dilemma
+Game theory studies strategic situations where each participant’s outcome depends on the choices of others. A payoff represents an outcome’s value to a player. A Nash equilibrium is a set of strategies where no player can improve their payoff by changing strategy alone. Equilibrium does not necessarily mean the outcome is fair, efficient or best for everyone.
+
+@topic Decision-making under uncertainty
+@kw decision theory expected value utility sensitivity analysis
+Decision theory compares choices when outcomes are uncertain. Expected value weights possible outcomes by their probabilities, while expected utility accounts for how much an outcome matters to a decision-maker. Sensitivity analysis checks whether a recommendation changes under different assumptions. A good decision process distinguishes what is known, estimated and preferred.
+

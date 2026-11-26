@@ -1,0 +1,119 @@
+@topic Derivative
+@cat math
+@kw derivative differentiation slope rate
+@ph derivative|differentiate
+The derivative of a function measures how fast its output changes as the input changes—the instantaneous rate of change or slope of the tangent line. Notation includes f′(x), dy/dx, and df/dx. Basic rules: power rule, product rule, quotient rule, and chain rule. Derivatives are used in optimisation, physics (velocity, acceleration), and anywhere rates matter.
+
+@topic Integral
+@cat math
+@kw integral integration antiderivative area
+@ph integral|integrate
+An integral accumulates a quantity. A definite integral of a rate over an interval gives net change; geometrically it relates to area under a curve. An indefinite integral is an antiderivative. The fundamental theorem of calculus links differentiation and integration. Techniques include substitution, integration by parts, and partial fractions.
+
+@topic Limits
+@cat math
+@kw limit continuity approach infinity
+@ph limit of a function|continuity
+A limit describes the value a function approaches as the input approaches some point (or infinity). Continuity means the limit equals the function value. Limits underwrite the definitions of derivative and integral. One-sided limits and infinite limits appear at jumps, holes and asymptotes.
+
+@topic Chain rule
+@cat math
+@kw chain rule composition derivative
+@ph chain rule
+The chain rule differentiates a composition of functions: if y = f(g(x)), then dy/dx = f′(g(x)) · g′(x). It is essential for related rates and for differentiating nested expressions. In Leibniz notation it looks like a cancellation of intermediate differentials, which is a useful memory aid though not a rigorous proof by itself.
+
+@topic Product and quotient rules
+@cat math
+@kw product rule quotient rule derivative
+@ph product rule|quotient rule
+The product rule: (uv)′ = u′v + uv′. The quotient rule: (u/v)′ = (u′v − uv′)/v². Both follow from the definition of the derivative or from the chain rule and exponential representation. They appear constantly when differentiating formulas in science and engineering.
+
+@topic Fundamental theorem of calculus
+@cat math
+@kw fundamental theorem calculus antiderivative
+@ph fundamental theorem of calculus
+The fundamental theorem of calculus has two main parts. One says that the derivative of an integral from a fixed point to x recovers the integrand (under mild conditions). The other says that a definite integral equals the difference of an antiderivative at the endpoints. Together they justify computing areas and net change via antiderivatives.
+
+@topic Applications of derivatives
+@cat math
+@kw optimisation related rates max min
+@ph optimisation calculus|related rates
+Derivatives find maxima and minima by locating critical points where the derivative is zero or undefined, then testing with the first or second derivative. Related rates problems link changing quantities through an equation and differentiate with respect to time. Linear approximation uses the tangent line as a local model of the function.
+
+@topic Applications of integrals
+@cat math
+@kw area volume average value work
+@ph applications of integration
+Definite integrals compute area between curves, volumes of solids (disk, washer, shell methods), average values of functions, arc length, and work in physics. In probability, integrals of density functions give probabilities. Setting up the integral—choosing the variable and limits—is often the hard step.
+
+@topic Differential equations intro
+@cat math
+@kw differential equation separable slope field
+@ph differential equation|separable equation
+A differential equation relates a function to its derivatives. Separable first-order equations can be rearranged and integrated on each side. Slope fields visualise the direction of solutions. Simple models include exponential growth and decay, mixing problems, and Newton’s law of cooling. Existence and uniqueness theorems describe when solutions are well-behaved.
+
+@topic Series and sequences
+@cat math
+@kw series sequence convergence taylor
+@ph infinite series|taylor series
+A sequence is an ordered list of numbers; a series is a sum of terms. Convergence means the partial sums approach a finite limit. Taylor and Maclaurin series represent functions as infinite polynomials built from derivatives at a point. Power series are central in analysis and in approximating functions on computers.
+
+@topic Multivariable calculus basics
+@cat math
+@kw partial derivative gradient multiple integral
+@ph multivariable calculus|partial derivative
+Multivariable calculus extends derivatives and integrals to functions of several variables. Partial derivatives hold other variables fixed. The gradient points in the direction of steepest increase. Multiple integrals accumulate over regions in the plane or space. These tools describe surfaces, optimisation with constraints, and vector fields.
+
+@topic How to differentiate common functions
+@cat math
+@kw derivative rules power exponential trig
+@ph derivative rules|common derivatives
+Power rule: d/dx [xⁿ] = n xⁿ⁻¹. Exponential: d/dx [eˣ] = eˣ; d/dx [aˣ] = aˣ ln a. Logarithm: d/dx [ln x] = 1/x. Trigonometric: d/dx [sin x] = cos x, d/dx [cos x] = −sin x, d/dx [tan x] = sec² x. Combine these with product, quotient and chain rules for composite expressions.
+
+@topic How to integrate common functions
+@cat math
+@kw integral rules antiderivative power
+@ph integration rules|common integrals
+Power rule for integrals: ∫ xⁿ dx = xⁿ⁺¹/(n+1) + C for n ≠ −1. ∫ 1/x dx = ln|x| + C. ∫ eˣ dx = eˣ + C. ∫ sin x dx = −cos x + C; ∫ cos x dx = sin x + C. Always add the constant of integration for indefinite integrals. Substitution reverses the chain rule.
+
+@topic Slope and tangent lines
+@cat math
+@kw slope tangent secant linear approximation
+@ph tangent line|slope of a curve
+The slope of a secant line between two points on a curve is the average rate of change. The slope of the tangent line is the limit of secant slopes—the derivative. The tangent line equation at x = a is y = f(a) + f′(a)(x − a) and is the best linear approximation near a.
+
+@topic Continuity and differentiability
+@cat math
+@kw continuous differentiable smooth cusp
+@ph differentiability|continuous function
+A function continuous at a point has no jump or hole there. Differentiability is stronger: the derivative exists, so the graph has a well-defined non-vertical tangent. A cusp or corner can be continuous but not differentiable. Differentiability on an interval implies continuity there, but not the reverse.
+
+@topic Related rates problems
+@cat math
+@kw related rates ladder balloon shadow
+@ph related rates
+Related rates problems involve two or more quantities changing with time and linked by an equation. Differentiate both sides with respect to time, substitute known values, and solve for the unknown rate. Draw a diagram, assign variables, and write the geometric or physical relation before differentiating.
+
+@topic Optimisation problems
+@cat math
+@kw optimisation maximum minimum constraint
+@ph calculus optimisation|max min problem
+To optimise with calculus: express the objective as a function of one variable, find critical points, and test endpoints or use the second derivative test. Classic problems include maximising area for a fixed perimeter, minimising material for a container, and maximising revenue. Units and domain restrictions matter.
+
+@topic Area between curves
+@cat math
+@kw area between curves integral
+@ph area between curves
+The area between two curves y = f(x) and y = g(x) from x = a to x = b is ∫_a^b |f(x) − g(x)| dx. Integrate with respect to y when that is simpler. Sketching the region and finding intersection points are the first steps. Absolute value (or splitting at intersections) keeps area positive.
+
+@topic Volume of revolution
+@cat math
+@kw volume disk washer shell method
+@ph solid of revolution|disk method
+Rotating a region about an axis generates a solid. The disk method integrates π r²; the washer method subtracts a hole: π(R² − r²). The shell method integrates circumference times height times thickness: 2π x f(x). Choice of method depends on the axis and how the region is described.
+
+@topic L'Hôpital's rule
+@cat math
+@kw lhopital indeterminate limit
+@ph lhopital rule|indeterminate form
+L'Hôpital's rule helps evaluate limits that give indeterminate forms such as 0/0 or ∞/∞: under suitable conditions, the limit of f/g equals the limit of f′/g′. It can be applied repeatedly. Other indeterminate forms (1^∞, 0·∞, etc.) are rewritten into quotient form first.

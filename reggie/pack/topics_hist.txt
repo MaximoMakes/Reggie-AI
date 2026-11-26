@@ -1,0 +1,74 @@
+# hist topics (converted from the web version)
+
+@topic World War I
+@kw world war one first 1914 1918 trenches armistice
+@ph world war i|first world war
+World War I lasted from 1914 to the armistice of 11 November 1918. It involved the Allied and Central Powers and was shaped by militarism, alliances, imperial competition, nationalism and the crisis after the assassination of Archduke Franz Ferdinand. Trench warfare became notorious on the Western Front. The war ended with major political upheaval and peace settlements, including the Treaty of Versailles in 1919.
+
+@topic World War II
+@kw world war two second 1939 1945 axis allies holocaust
+@ph world war ii|second world war
+World War II began in Europe in 1939 after Nazi Germany invaded Poland and ended in 1945. The Axis powers included Germany, Italy and Japan; the Allies included Britain, the Soviet Union, China, the United States and others. The war included the Holocaust, mass civilian suffering, genocide, strategic bombing and the use of atomic bombs against Hiroshima and Nagasaki. It reshaped global power and led to the United Nations.
+
+@topic The French Revolution
+@kw french revolution france 1789 monarchy republic bastille
+@ph french revolution
+The French Revolution began in 1789 amid fiscal crisis, inequality, food shortages and challenges to absolute monarchy. The fall of the Bastille became a symbol of the uprising. The revolution abolished feudal privileges, transformed political institutions and eventually entered the Reign of Terror. Napoleon Bonaparte seized power in 1799. Its ideals and contradictions influenced modern politics, citizenship and nationalism.
+
+@topic The Industrial Revolution
+@kw industrial revolution factories steam engine urbanization mechanization
+@ph industrial revolution
+The Industrial Revolution began in Britain in the late 18th century and spread elsewhere. Mechanized production, steam power, factories, railways and new energy sources transformed work and transport. It increased productive capacity and helped urbanize societies, but also brought dangerous working conditions, child labour, pollution and major social inequality. It was a long process, not one single invention or date.
+
+@topic The rule of law
+@kw rule of law constitution legal equality due process
+The rule of law means public power should be exercised under publicly known laws, applied consistently and subject to independent legal processes. It includes ideas such as legal accountability, equality before the law, due process and limits on arbitrary government. A written constitution can help establish these limits, but institutions and enforcement determine how well they work.
+
+@topic The United Nations
+@kw united nations un security council general assembly international law
+The United Nations was founded in 1945 after World War II to support international peace, cooperation and human rights. Its main bodies include the General Assembly, Security Council, International Court of Justice and Secretariat. The Security Council has five permanent members with veto power. The UN is not a world government; its effectiveness depends on member states and the authority of its institutions.
+
+@topic The history of ancient Greece
+@kw ancient greece athens sparta democracy philosophy
+Ancient Greece was not one unified state but a world of independent poleis and communities. Athens developed a form of direct democracy for a limited group of male citizens, while Sparta had a distinct militarized political system. Greek thinkers shaped philosophy, mathematics and science; Greek art, literature and political ideas influenced later societies. Enslaved people, women and non-citizens were excluded from many civic rights.
+
+@topic The Roman Empire
+@kw roman empire republic augustus caesar roads law
+Rome developed from a city-state into a republic and then an empire. Augustus became the first Roman emperor after the civil wars of the late Republic. Roman institutions, law, roads, engineering, language and urban design influenced Europe and the Mediterranean. The western imperial government ended in the fifth century CE, while the eastern Roman Empire continued for nearly another thousand years.
+
+@topic The Renaissance
+@kw renaissance humanism art science europe 14th 16th century
+The Renaissance was a series of cultural and intellectual movements beginning in parts of Italy and spreading through Europe from roughly the 14th to 16th centuries. Humanism renewed interest in classical texts; artists developed techniques such as linear perspective; printing helped ideas circulate. It was not a sudden end to the Middle Ages, and its timing and effects differed by region.
+
+@topic The Enlightenment
+@kw enlightenment reason science political philosophy rights
+The Enlightenment was a diverse set of 17th- and 18th-century intellectual movements emphasizing reason, criticism, scientific inquiry and debates about political authority. Thinkers discussed natural rights, religious tolerance, constitutional government and the social contract. Enlightenment ideals influenced revolutions and modern institutions, while many societies applying them continued to exclude women, enslaved people and colonized populations.
+
+@topic Open-source software
+@kw open source software license code copyleft permissive
+Open-source software makes source code available under a license that grants defined rights to use, inspect, modify and redistribute it. Licenses differ: permissive licenses generally impose fewer redistribution conditions, while copyleft licenses require certain derivative distributions to preserve licensing freedoms. Open source does not automatically mean free of cost, secure, maintained or free of copyright obligations.
+
+@topic The history of the internet
+@kw internet history arpanet tcp ip world wide web berners lee
+The internet grew from research networks and packet-switching ideas, with ARPANET among its early predecessors. The adoption of TCP/IP in 1983 helped unify networks. Tim Berners-Lee proposed the World Wide Web at CERN in 1989, combining URLs, HTTP and HTML. The internet is the underlying network infrastructure; the web is one service that runs on it.
+
+@topic The history of computing
+@kw computing history abacus transistor integrated circuit microprocessor
+Computing developed from manual calculation devices and mechanical machines to electronic computers. Vacuum tubes enabled early electronic systems; transistors made computers smaller and more reliable; integrated circuits placed many components on chips; microprocessors put a CPU on a chip. Software, networking and semiconductor manufacturing have continually reshaped computing capabilities.
+
+@topic The history of aviation
+@kw aviation history wright brothers jet engine flight
+Powered flight began in the early 20th century, with the Wright brothers’ 1903 flights a landmark. Aviation advanced through improved aerodynamics, engines, materials, navigation and pressurization. Jet engines transformed commercial and military aviation after World War II. Modern aircraft design balances lift, drag, weight, thrust, efficiency, safety, noise and environmental impact.
+
+@topic The history of spaceflight
+@kw spaceflight history sputnik apollo space station satellite
+The Space Age began with Sputnik 1 in 1957. Human spaceflight followed, and the Apollo program landed astronauts on the Moon in 1969. Satellites now support communications, navigation, weather forecasting and Earth observation. Space stations enable long-duration research, while robotic missions explore planets, moons, asteroids and the outer Solar System.
+
+@topic APIs and software interfaces
+@kw api application programming interface endpoint request response schema
+An API defines how software components communicate. A web API commonly exposes endpoints that accept requests and return structured responses, often JSON. Good APIs specify authentication, input validation, error handling, rate limits, versioning and data formats. An API contract helps clients use a service without depending on its internal implementation.
+
+@topic Testing software
+@kw software testing unit integration system regression test case
+Software testing checks whether a program behaves as intended. Unit tests examine small components; integration tests check interactions; system tests examine the whole application; regression tests guard against previously fixed bugs returning. Tests should cover normal cases, boundaries, invalid input and failure modes. Testing reduces risk but cannot prove the absence of all defects.
+

@@ -1,0 +1,119 @@
+@topic United Nations
+@cat hist
+@kw united nations un security council general assembly
+@ph united nations|un security council
+The United Nations was founded in 1945 after the Second World War to promote peace, security, and cooperation among states. Its main organs include the General Assembly, the Security Council, the Secretariat, the International Court of Justice, and specialised agencies. The Security Council can authorise sanctions or peacekeeping; five permanent members hold veto power. The UN does not replace national sovereignty but provides a forum and tools for collective action. Criticisms include slow decision-making, unequal power, and uneven enforcement.
+
+@topic European Union
+@cat hist
+@kw european union eu euro brussels
+@ph european union|eu membership
+The European Union is a political and economic union of member states, evolved from postwar European integration. It has a single market, many members share the euro, and institutions in Brussels, Strasbourg and Luxembourg make and enforce common rules. Citizens of member states have free movement rights within the union. Brexit showed that membership is reversible. The EU is neither a classic federation nor a pure international organisation.
+
+@topic Cold War crises
+@cat hist
+@kw cold war cuba berlin missile crisis
+@ph cuban missile crisis|berlin wall
+Cold War crises brought the superpowers close to direct conflict. The Berlin Blockade (1948–49), the building of the Berlin Wall (1961), the Cuban Missile Crisis (1962), and proxy wars in Korea, Vietnam and Afghanistan defined the era. Nuclear deterrence and diplomacy prevented full-scale war between the US and USSR. Archives later showed how close some confrontations came to escalation.
+
+@topic Industrialisation in Asia
+@cat hist
+@kw japan china korea industrialisation development
+@ph asian tigers|meiji restoration
+Japan’s Meiji-era industrialisation, the postwar growth of South Korea, Taiwan, Hong Kong and Singapore, and China’s reforms after 1978 transformed global manufacturing and trade. State direction, export orientation, education and investment interacted differently in each case. These histories are central to debates about development strategy and the shifting balance of economic power.
+
+@topic Climate policy
+@cat life
+@kw climate policy paris agreement carbon emissions
+@ph paris agreement|climate policy
+Climate policy aims to limit greenhouse-gas emissions and adapt to warming already underway. The Paris Agreement (2015) asks countries to submit nationally determined contributions and to pursue efforts to limit warming well below 2°C. Instruments include carbon pricing, regulation, clean-energy investment and land-use rules. Effectiveness depends on implementation, technology and international cooperation.
+
+@topic Supply chains
+@cat life
+@kw supply chain logistics global trade
+@ph supply chain|global supply chain
+A supply chain is the network that moves goods from raw materials to customers. Globalisation stretched chains across borders for cost and specialisation; shocks (pandemics, wars, disasters) exposed fragility. Firms and governments now discuss resilience, nearshoring and inventory buffers alongside efficiency. Logistics, standards and digital tracking are practical levers.
+
+@topic Inflation causes
+@cat life
+@kw inflation demand supply money policy
+@ph causes of inflation|why inflation
+Inflation is a sustained rise in the general price level. Demand-pull inflation occurs when spending outpaces productive capacity; cost-push inflation arises from higher input costs. Monetary expansion can accommodate or amplify price rises. Expectations matter: if people expect higher inflation, wage and price setting can embed it. Central banks often target low stable inflation with interest-rate policy.
+
+@topic Central banks
+@cat life
+@kw central bank interest rate monetary policy
+@ph central bank|monetary policy
+Central banks issue currency, oversee payment systems and conduct monetary policy. Many target inflation and support employment or financial stability. Policy rates influence borrowing costs across the economy. Independence from day-to-day politics is intended to protect long-term credibility. Tools include open-market operations, reserve requirements and, in crises, large-scale asset purchases.
+
+@topic Trade policy
+@cat life
+@kw tariff trade free protectionism wto
+@ph free trade|tariff policy
+Trade policy sets the rules for cross-border exchange of goods and services. Tariffs tax imports; quotas limit quantities; subsidies and standards also shape trade. Comparative advantage argues that specialisation and trade can raise overall welfare, while adjustment costs fall unevenly. The WTO and regional agreements provide dispute and rule frameworks. Political coalitions often decide openness more than pure theory.
+
+@topic Urbanisation
+@cat life
+@kw urbanisation city megacity housing
+@ph urbanisation|city growth
+Urbanisation is the shift of population into cities. More than half the world’s people now live in urban areas. Cities concentrate jobs, culture and innovation but also congestion, housing pressure and pollution. Planning, transport and land policy strongly affect livability. Megacities in Asia, Africa and Latin America are central to twenty-first-century demography.
+
+@topic Demographic transition
+@cat life
+@kw demography fertility mortality age structure
+@ph demographic transition|population ageing
+The demographic transition describes the shift from high birth and death rates to low ones as societies develop. Population ageing follows when fertility falls and longevity rises. Age structure affects labour supply, pensions, health care and politics. Migration can alter trends but does not fully offset very low fertility in some countries.
+
+@topic Food systems
+@cat life
+@kw food system agriculture nutrition security
+@ph food system|food security
+Food systems include production, processing, distribution, consumption and waste. The Green Revolution raised yields; industrial agriculture brought efficiency and environmental costs. Food security means reliable access to sufficient nutritious food. Climate change, conflict and price shocks remain major risks. Diet shifts affect both health and land use.
+
+@topic Antimicrobial resistance
+@cat sci
+@kw antibiotic resistance amr superbug
+@ph antimicrobial resistance|antibiotic resistance
+Antimicrobial resistance occurs when microbes evolve to survive drugs designed to kill them. Overuse in humans and animals accelerates selection. Resistant infections are harder and costlier to treat. Stewardship, new drug development, diagnostics and infection control are complementary responses. WHO lists AMR among major global health threats.
+
+@topic Vaccines history
+@cat sci
+@kw vaccine history smallpox polio jenner
+@ph history of vaccines|smallpox vaccine
+Vaccination as a deliberate practice is often traced to Jenner’s use of cowpox against smallpox in the late eighteenth century. Pasteur and others developed further vaccines; mass campaigns reduced or eliminated diseases such as smallpox and constrained polio. Modern platforms include inactivated, live-attenuated, subunit, viral-vector and mRNA designs. Public trust and delivery systems matter as much as laboratory science.
+
+@topic Mental health treatment
+@cat sci
+@kw therapy cbt medication psychiatry
+@ph mental health treatment|cognitive behavioural therapy
+Evidence-based mental health care includes psychotherapy (such as cognitive behavioural therapy), medication when indicated, social support and addressing sleep, substance use and stressors. Access barriers include cost, stigma and workforce shortages. Severe conditions may need specialist or crisis care. Self-help is not a substitute for professional treatment when symptoms are significant.
+
+@topic Sleep disorders
+@cat sci
+@kw insomnia apnea sleep disorder
+@ph sleep apnea|insomnia
+Insomnia is difficulty initiating or maintaining sleep. Obstructive sleep apnea involves repeated airway collapse with oxygen drops and fragmented sleep. Restless legs, narcolepsy and circadian rhythm disorders are other categories. Diagnosis may use history, sleep diaries or polysomnography. Treatment ranges from cognitive behavioural therapy for insomnia to CPAP for apnea.
+
+@topic Addiction
+@cat sci
+@kw addiction substance dependence dopamine
+@ph substance addiction|drug dependence
+Addiction involves compulsive use despite harm, with changes in brain circuits for reward, stress and self-control. Substances and some behaviours can fit this pattern. Risk reflects genetics, environment, trauma and drug properties. Treatment may combine behavioural therapies, medication, peer support and harm reduction. Relapse is common and does not mean treatment failed permanently.
+
+@topic Pain
+@cat sci
+@kw pain nociception chronic opioid
+@ph chronic pain|pain management
+Pain is a protective sensory and emotional experience. Acute pain signals injury; chronic pain persists beyond normal healing and may involve central sensitisation. Management can include physical therapy, psychological approaches, non-opioid drugs and, carefully, opioids. The opioid crisis showed harms of over-prescription. Multidisciplinary care often works better than a single modality.
+
+@topic Cancer screening
+@cat sci
+@kw screening mammography colonoscopy pap
+@ph cancer screening|early detection
+Screening aims to detect cancer or precursors in asymptomatic people. Benefits depend on the cancer’s biology, the test’s accuracy and the ability to treat early disease. Harms include false positives, overdiagnosis and procedure risks. Guidelines vary by age, sex and risk factors. Shared decision-making helps match tests to individual values.
+
+@topic Public health history
+@cat hist
+@kw public health sanitation john snow epidemic
+@ph history of public health|sanitation reform
+Public health grew from sanitation, quarantine and vital statistics. John Snow’s cholera work in nineteenth-century London is a classic of epidemiology. Clean water, sewage, vaccination and food safety drove large mortality declines. Modern public health adds tobacco control, injury prevention, environmental health and pandemic preparedness.

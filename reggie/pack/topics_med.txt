@@ -1,0 +1,119 @@
+@topic Human body systems
+@cat sci
+@kw body system circulatory respiratory nervous
+@ph organ system|human body
+The human body is organised into systems that work together. The circulatory system transports blood; the respiratory system exchanges gases; the nervous system coordinates activity; the digestive system processes food; the endocrine system uses hormones; the musculoskeletal system supports movement. Homeostasis keeps internal conditions stable.
+
+@topic Heart and circulation
+@cat sci
+@kw heart blood artery vein capillary
+@ph cardiovascular system|blood circulation
+The heart pumps blood through a closed circuit of arteries, capillaries and veins. Arteries carry blood away from the heart; veins return it. Capillaries allow exchange of oxygen, nutrients and waste with tissues. Blood pressure and heart rate adjust to demand. Cardiovascular disease is a leading cause of death worldwide.
+
+@topic Lungs and breathing
+@cat sci
+@kw lung breath alveoli oxygen carbon dioxide
+@ph respiratory system|gas exchange
+Lungs bring air close to blood so oxygen can enter and carbon dioxide can leave. Alveoli are tiny air sacs where gas exchange occurs. Breathing is driven by the diaphragm and intercostal muscles. Respiratory rate and depth respond to blood gas levels. Smoking, pollution and infection damage lung tissue.
+
+@topic Brain and nerves
+@cat sci
+@kw brain neuron nerve spinal cord
+@ph nervous system|central nervous system
+The brain and spinal cord form the central nervous system; peripheral nerves connect to the rest of the body. Neurons transmit electrical and chemical signals. Different brain regions specialise in sensation, movement, language, memory and emotion. Damage from stroke, trauma or disease can have profound effects.
+
+@topic Immune defence
+@cat sci
+@kw immune white blood cell antibody inflammation
+@ph immune defence|inflammatory response
+The immune system detects and responds to pathogens and damaged cells. Innate defences act quickly and broadly; adaptive defences learn specific targets and remember them. Inflammation brings immune cells to sites of injury or infection. Overactive or misdirected immunity causes allergy and autoimmune disease.
+
+@topic Digestion
+@cat sci
+@kw digestion stomach intestine enzyme nutrient
+@ph digestive system|nutrient absorption
+Digestion breaks food into molecules the body can absorb. Mechanical and chemical processes begin in the mouth and continue in the stomach and small intestine. Enzymes and bile aid breakdown. The large intestine recovers water and hosts beneficial microbes. The liver processes absorbed nutrients and detoxifies many substances.
+
+@topic Hormones and endocrine
+@cat sci
+@kw hormone endocrine gland insulin thyroid
+@ph endocrine system|hormone regulation
+Endocrine glands release hormones into the blood to regulate growth, metabolism, stress response, reproduction and more. The pituitary is a master gland controlled by the hypothalamus. Insulin regulates blood glucose; thyroid hormones control metabolic rate. Feedback loops keep hormone levels in range.
+
+@topic Bones and muscles
+@cat sci
+@kw bone muscle joint skeleton
+@ph musculoskeletal system|skeletal muscle
+Bones provide support, protect organs and store minerals. Joints allow movement; cartilage reduces friction. Skeletal muscles pull on bones via tendons to produce voluntary movement. Muscle contraction is powered by ATP and controlled by nerves. Weight-bearing activity and adequate calcium and vitamin D support bone health.
+
+@topic Kidneys and fluid balance
+@cat sci
+@kw kidney urine filtration electrolyte
+@ph renal system|fluid balance
+Kidneys filter blood, remove waste, and regulate fluid and electrolyte balance. They also help control blood pressure and red blood cell production. Urine concentrates waste for excretion. Kidney disease can progress silently until function is severely reduced. Dialysis and transplant are treatments for kidney failure.
+
+@topic Skin
+@cat sci
+@kw skin epidermis dermis barrier
+@ph integumentary system|skin barrier
+Skin is the body’s largest organ and primary barrier against infection, water loss and injury. The epidermis is the outer layer; the dermis contains blood vessels, nerves and glands. Melanin protects against ultraviolet light. Skin also helps regulate temperature through sweating and blood flow.
+
+@topic Infectious disease
+@cat sci
+@kw infection bacteria virus pathogen antibiotic
+@ph infectious disease|pathogen
+Infectious diseases are caused by pathogens: bacteria, viruses, fungi, parasites. Transmission can be airborne, droplet, contact, foodborne or vector-borne. Vaccination, sanitation, antibiotics and antivirals have greatly reduced burden, but resistance and new pathogens remain threats. Public health measures limit spread.
+
+@topic Vaccines
+@cat sci
+@kw vaccine immunisation antibody memory
+@ph vaccination|immunization
+Vaccines train the immune system to recognise a pathogen without causing the full disease. They may use weakened or killed microbes, pieces of them, or genetic instructions. Herd immunity protects those who cannot be vaccinated when coverage is high. Vaccine safety is monitored continuously; serious side effects are rare.
+
+@topic Cancer overview
+@cat sci
+@kw cancer tumour metastasis screening
+@ph cancer biology|tumour
+Cancer is uncontrolled cell growth that can invade and spread. Mutations in genes that control the cell cycle drive the process. Screening aims to find disease early; treatment may include surgery, radiation, drugs and immunotherapy. Risk factors include tobacco, certain infections, radiation and some inherited mutations.
+
+@topic Mental health basics
+@cat sci
+@kw mental health depression anxiety stress
+@ph mental health|psychological wellbeing
+Mental health includes emotional, psychological and social wellbeing. Depression, anxiety disorders and other conditions are common and treatable. Stress, sleep, social connection and physical health all influence mental state. Professional help, therapy, medication and lifestyle measures can all play roles. Stigma remains a barrier to care.
+
+@topic Nutrition and health
+@cat sci
+@kw nutrition diet vitamin mineral
+@ph nutrition health|balanced diet
+Good nutrition supports growth, repair, immune function and energy. A varied diet with adequate protein, healthy fats, complex carbohydrates, fibre, vitamins and minerals is generally recommended. Excess energy intake contributes to obesity and related disease. Individual needs vary; extreme restriction can be harmful.
+
+@topic Exercise physiology
+@cat sci
+@kw exercise fitness cardiovascular muscle
+@ph exercise physiology|physical fitness
+Exercise stresses the body in ways that, with recovery, improve fitness. Aerobic activity strengthens the heart and lungs; resistance training builds muscle and bone. Flexibility and balance reduce injury risk. Regular activity lowers risk of many chronic diseases. Overtraining without recovery can impair health.
+
+@topic Sleep and health
+@cat sci
+@kw sleep health circadian insomnia
+@ph sleep health|sleep hygiene
+Sleep is required for memory consolidation, immune function, metabolic regulation and emotional balance. Most adults need roughly seven to nine hours. Chronic short sleep is linked to higher risk of obesity, diabetes, heart disease and accidents. Consistent schedules and a dark, cool environment support better sleep.
+
+@topic Public health
+@cat sci
+@kw public health epidemiology prevention
+@ph public health|disease prevention
+Public health focuses on preventing disease and promoting health at the population level. Epidemiology studies patterns of disease. Vaccination, clean water, sanitation, tobacco control and injury prevention have saved vast numbers of lives. Health equity aims to reduce avoidable differences in outcomes between groups.
+
+@topic Antibiotics and resistance
+@cat sci
+@kw antibiotic resistance bacteria infection
+@ph antibiotic resistance|antimicrobial
+Antibiotics kill or stop bacteria and have transformed medicine. Overuse and misuse select for resistant strains. Resistant infections are harder and sometimes impossible to treat. Stewardship—using antibiotics only when needed, at the right dose and duration—preserves their usefulness. New antibiotics and alternatives are urgently needed.
+
+@topic Medical imaging
+@cat sci
+@kw imaging xray mri ultrasound ct
+@ph medical imaging|diagnostic imaging
+Medical imaging visualises internal structures without surgery. X-rays use ionising radiation; CT combines many X-ray views. MRI uses magnetic fields and radio waves; ultrasound uses sound. Each modality has strengths for different tissues and questions. Radiologists interpret images; doses of ionising radiation are kept as low as reasonably achievable.

@@ -1,0 +1,45 @@
+@topic Black holes deep
+@cat sci
+@kw black hole event horizon schwarzschild hawking singularity accretion
+@ph what is a black hole|event horizon|schwarzschild radius
+A black hole is a region of spacetime where gravity is so strong that nothing, including light, can escape from inside a boundary called the event horizon. In the simplest non-rotating, uncharged case, the Schwarzschild radius is r_s = 2GM/c², where M is mass, G is Newton’s constant, and c is the speed of light. For the Sun this radius would be only a few kilometres; the Sun is not a black hole because its actual radius is much larger.
+
+At the classical level, general relativity predicts a singularity at the centre where curvature becomes infinite and the theory breaks down. Quantum effects are expected to change that picture, but a complete theory of quantum gravity is not yet established. Stephen Hawking argued that black holes emit thermal radiation (Hawking radiation) due to quantum fields near the horizon, so they can slowly lose mass. For stellar-mass black holes the temperature is extremely low and the evaporation time is far longer than the age of the universe.
+
+Observational evidence includes stars orbiting unseen massive objects (for example at the centre of the Milky Way), accretion disks of hot gas emitting X-rays, and gravitational waves from mergers detected by LIGO and Virgo. The Event Horizon Telescope produced images of the shadow of the black hole in M87 and of Sagittarius A* in our galaxy. Stellar-mass black holes form from the collapse of massive stars; supermassive black holes of millions to billions of solar masses sit in galactic centres. Their detailed formation history is an active research area.
+
+@topic Photosynthesis deep
+@cat sci
+@kw photosynthesis chlorophyll light reaction calvin cycle glucose oxygen
+@ph how does photosynthesis work|light dependent reaction
+Photosynthesis converts light energy into chemical energy stored in sugars. In plants, algae and cyanobacteria the overall simplified equation is: 6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂. The process occurs mainly in chloroplasts. Chlorophyll and other pigments absorb photons, with peak absorption in blue and red wavelengths; green is reflected, which is why leaves look green.
+
+The light-dependent reactions take place in the thylakoid membranes. Water is split (photolysis), releasing oxygen, protons and electrons. Electron transport builds a proton gradient used by ATP synthase to make ATP; NADP⁺ is reduced to NADPH. The Calvin cycle (light-independent reactions) in the stroma uses ATP and NADPH to fix CO₂ into carbohydrates via the enzyme RuBisCO. The first stable product in C3 plants is a three-carbon compound; C4 and CAM plants use additional steps to reduce photorespiration in hot or dry environments.
+
+Photosynthesis is the primary source of organic carbon and of atmospheric oxygen for most ecosystems. Factors that limit rate include light intensity, CO₂ concentration, temperature and water availability. Understanding the pathway has applications in agriculture, climate science and artificial photosynthetic systems.
+
+@topic Gravity deep
+@cat sci
+@kw gravity newton einstein spacetime equivalence principle
+@ph how does gravity work|newton gravity|einstein gravity
+Newton’s law of universal gravitation states that two point masses attract with force F = G m1 m2 / r², directed along the line joining them. Near Earth’s surface this produces a roughly constant acceleration g ≈ 9.8 m/s². Newton’s law explains orbits, tides and ballistic trajectories to high accuracy for ordinary speeds and weak fields.
+
+Einstein’s general relativity replaces the force picture with geometry: mass-energy curves spacetime, and free-falling objects follow geodesics (straightest possible paths) in that curved spacetime. The equivalence principle links acceleration and gravity: locally, a free-falling frame is equivalent to an inertial frame without gravity. Predictions that differ from Newton include the precession of Mercury’s perihelion, the bending of light by the Sun, gravitational redshift, and gravitational waves. GPS satellites must correct for both special and general relativistic time dilation or navigation errors would grow quickly.
+
+Gravity is extremely weak compared with the other fundamental forces, yet it dominates at large scales because it is always attractive and long-range. Open problems include the quantum nature of gravity, the nature of dark matter and dark energy, and the behaviour of spacetime at singularities.
+
+@topic DNA deep
+@cat sci
+@kw dna double helix base pair gene replication transcription
+@ph what is dna|dna structure|base pairs
+DNA (deoxyribonucleic acid) is the hereditary material in almost all living organisms. It is a polymer of nucleotides, each with a sugar (deoxyribose), a phosphate group, and one of four bases: adenine (A), thymine (T), cytosine (C) or guanine (G). Two strands form a double helix; bases pair specifically A with T and C with G via hydrogen bonds. The sequence of bases encodes genetic information.
+
+Replication copies DNA before cell division: the helix unwinds and each strand templates a new complementary strand. Transcription copies a gene’s sequence into RNA; translation (on ribosomes) uses mRNA to build proteins. Mutations are changes in sequence; they can be neutral, harmful or occasionally beneficial. The human genome has about 3 billion base pairs and roughly 20,000 protein-coding genes, plus extensive non-coding and regulatory sequence. Sequencing technologies and CRISPR-based editing have made reading and modifying DNA far more practical, raising scientific and ethical questions.
+
+@topic Canadian Charter deep
+@cat can
+@kw charter rights freedoms section 1 section 33 notwithstanding
+@ph charter of rights and freedoms|section 33|notwithstanding clause
+The Canadian Charter of Rights and Freedoms is Part I of the Constitution Act, 1982. It protects fundamental freedoms (expression, religion, association, peaceful assembly), democratic rights, mobility rights, legal rights (including life, liberty and security of the person under section 7, and rights on arrest and detention), equality rights under section 15, and language rights. It applies to government action, not purely private disputes.
+
+Section 1 allows reasonable limits prescribed by law that can be demonstrably justified in a free and democratic society. Courts use the Oakes test to assess justification. Section 33, the notwithstanding clause, lets Parliament or a provincial legislature declare that a law operates notwithstanding certain Charter sections (mainly fundamental freedoms, legal rights and equality rights) for up to five years, renewable. Use of section 33 is politically controversial and relatively rare. Charter litigation has reshaped criminal procedure, equality law, and the relationship between courts and legislatures in Canada. Remedies include striking down laws, reading in language, and damages in some cases under section 24.

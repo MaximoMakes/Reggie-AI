@@ -1,0 +1,143 @@
+@topic The Axial Age
+@cat hist
+@kw axial age jaspers confucius buddha socrates zoroaster
+@ph axial age|karl jaspers|axial period
+Karl Jaspers used the term “Axial Age” (roughly 800–200 BCE) for a period of parallel intellectual and spiritual transformations in China, India, Iran, Israel and Greece. Figures such as Confucius, the Buddha, the Hebrew prophets and the Greek philosophers reshaped ethics, politics and metaphysics. Many later traditions still draw on ideas first articulated in this era.
+
+@topic The Islamic Golden Age
+@cat hist
+@kw islamic golden age baghdad house of wisdom algebra optics
+@ph islamic golden age|house of wisdom|medieval islamic science
+From the 8th to the 13th centuries, scholars in the Abbasid Caliphate and beyond preserved, translated and extended Greek, Persian and Indian knowledge. Advances in algebra, optics, medicine, astronomy and philosophy later travelled into Europe and influenced the Renaissance. Institutions such as the House of Wisdom in Baghdad symbolised this flourishing.
+
+@topic The Mongol Empire
+@cat hist
+@kw mongol empire genghis khan pax mongolica silk road
+@ph mongol empire|genghis khan|pax mongolica
+Under Genghis Khan and his successors the Mongols created the largest contiguous land empire in history. The “Pax Mongolica” temporarily stabilised vast stretches of Eurasia, facilitating trade and cultural exchange along the Silk Road even while the conquests themselves were extremely destructive.
+
+@topic The Scientific Revolution
+@cat hist
+@kw scientific revolution copernicus galileo newton bacon
+@ph scientific revolution|copernicus|galileo|newton
+Between roughly 1500 and 1700 a new approach to nature took shape in Europe: mathematical description, systematic experiment, and institutional support for inquiry. Copernicus, Galileo, Kepler, Newton, Bacon and many others transformed astronomy, mechanics and the very idea of scientific knowledge.
+
+@topic The Haitian Revolution
+@cat hist
+@kw haitian revolution toussaint louverture slavery independence
+@ph haitian revolution|toussaint louverture|saint-domingue
+The only successful large-scale slave revolt in modern history (1791–1804) created the independent state of Haiti. It permanently altered the politics of slavery and empire in the Atlantic world and was fought against French, Spanish and British forces under leaders including Toussaint Louverture.
+
+@topic Meiji Restoration
+@cat hist
+@kw meiji restoration japan modernization industrialization
+@ph meiji restoration|meiji era|japanese modernization
+In 1868 Japan’s feudal order was replaced by a centralising, modernising regime that rapidly industrialised, built a modern army and navy, and renegotiated unequal treaties. Within a few decades Japan itself became an imperial power.
+
+@topic The Partition of India
+@cat hist
+@kw partition of india 1947 pakistan independence violence
+@ph partition of india|1947 partition|india pakistan independence
+The 1947 division of British India into India and Pakistan produced one of the largest and most violent mass migrations in history. Estimates of deaths range from several hundred thousand to over a million; the political and human consequences continue to shape South Asia.
+
+@topic Decolonisation in Africa
+@cat hist
+@kw decolonisation africa independence movements 1960
+@ph decolonisation of africa|african independence|year of africa
+Most African colonies gained independence between the 1950s and 1970s. The process ranged from negotiated transfers to protracted wars. New states faced the challenges of nation-building, Cold War pressures, and economic structures inherited from colonialism.
+
+@topic The Digital Revolution
+@cat hist
+@kw digital revolution personal computer internet smartphone
+@ph digital revolution|personal computing|internet history
+The late-20th-century shift from analogue and mechanical systems to digital electronics, personal computers, packet-switched networks and later mobile devices transformed economies, media, science and everyday life on a scale comparable to earlier industrial revolutions.
+
+@topic Stoicism Core Ideas
+@cat arts
+@kw stoicism epictetus marcus aurelius seneca dichotomy of control
+@ph stoicism|stoic philosophy|dichotomy of control
+Stoicism teaches that virtue is the only true good and that we should focus on what is up to us (our judgements and actions) while accepting what is not. Practices include negative visualisation, journaling, and viewing obstacles as opportunities to exercise character. Key figures include Epictetus, Seneca and Marcus Aurelius.
+
+@topic Existentialism Core Ideas
+@cat arts
+@kw existentialism sartre camus kierkegaard authenticity absurd
+@ph existentialism|sartre|camus|authenticity
+Existentialist thinkers emphasise individual existence, freedom and responsibility in a world without predetermined meaning. Key themes include authenticity, angst, the absurd, and the necessity of creating values through action. Major figures include Kierkegaard, Nietzsche, Sartre, de Beauvoir and Camus.
+
+@topic Utilitarianism
+@cat arts
+@kw utilitarianism bentham mill greatest happiness principle
+@ph utilitarianism|bentham|john stuart mill|greatest happiness
+Utilitarianism holds that the right action is the one that maximises overall happiness or well-being. Classical versions (Bentham, Mill) differ on how to measure pleasure and whether rules or individual acts should be the focus. It remains influential in economics, policy and effective altruism.
+
+@topic Virtue Ethics
+@cat arts
+@kw virtue ethics aristotle eudaimonia character phronesis
+@ph virtue ethics|aristotle|eudaimonia|phronesis
+Virtue ethics centres moral evaluation on character traits rather than rules or consequences. Aristotle’s version aims at eudaimonia (flourishing) achieved through the cultivated habits of virtue and practical wisdom (phronesis). Modern revivals apply the framework to professional and everyday ethics.
+
+@topic Confucian Ethics
+@cat arts
+@kw confucianism ren li xiao filial piety junzi
+@ph confucianism|ren|filial piety|confucian ethics
+Classical Confucianism emphasises relational virtues: ren (humaneness), li (ritual propriety), xiao (filial piety) and the ideal of the junzi (exemplary person). Moral cultivation occurs inside family and social roles rather than through abstract individual rights.
+
+@topic Buddhist Philosophy Core
+@cat arts
+@kw buddhism four noble truths eightfold path anatta sunyata
+@ph buddhism|four noble truths|anatta|emptiness
+Core Buddhist teachings include the Four Noble Truths, the Eightfold Path, the doctrines of non-self (anatta) and dependent origination, and later notions of emptiness (sunyata). Different schools develop these ideas in distinct metaphysical and practical directions.
+
+@topic Effective Altruism
+@cat arts
+@kw effective altruism cause prioritisation expected value
+@ph effective altruism|ea|cause prioritisation
+Effective altruism applies evidence and reason to determine how to do the most good with limited resources. It emphasises cause prioritisation, expected-value reasoning, and career or donation choices that maximise positive impact, often focusing on global health, animal welfare and existential risk.
+
+@topic Decision Theory
+@cat arts
+@kw decision theory expected utility causal evidential newcomb
+@ph decision theory|expected utility|newcomb's problem
+Decision theory studies rational choice under uncertainty. Standard expected-utility theory is challenged by problems such as Newcomb’s paradox, leading to alternative frameworks (causal vs evidential decision theory, functional decision theory) that differ on how to treat correlations and counterfactuals.
+
+@topic Philosophy of Mind
+@cat arts
+@kw philosophy of mind consciousness dualism physicalism qualia
+@ph philosophy of mind|consciousness|qualia|physicalism
+Central questions include the relationship between mind and body, the nature of consciousness and subjective experience (qualia), and whether mental states can be fully explained by physical processes. Positions range from dualism through various forms of physicalism and functionalism.
+
+@topic Epistemology Basics
+@cat arts
+@kw epistemology knowledge justified true belief skepticism
+@ph epistemology|theory of knowledge|justified true belief
+Epistemology asks what knowledge is, how we acquire it, and how we can respond to skepticism. The traditional analysis of knowledge as justified true belief has been refined and challenged (notably by Gettier cases); contemporary work also examines testimony, disagreement and social dimensions of knowledge.
+
+@topic Political Philosophy Liberalism
+@cat arts
+@kw liberalism individual rights limited government mill locke
+@ph liberalism|classical liberalism|individual rights
+Liberal political philosophy prioritises individual rights, personal autonomy, and usually some form of limited government and rule of law. Classical liberals emphasise negative liberty and free markets; modern liberals often accept a larger role for the state in securing positive conditions for autonomy.
+
+@topic Political Philosophy Republicanism
+@cat arts
+@kw republicanism non domination civic virtue mixed government
+@ph republicanism|neo-republicanism|non-domination
+Republican thought (ancient and modern) centres on freedom as non-domination rather than mere non-interference, civic virtue, and institutional designs (mixed government, checks and balances) that prevent arbitrary power. Contemporary neo-republicans apply these ideas to labour, gender and global justice.
+
+@topic The Enlightenment
+@cat hist
+@kw enlightenment kant voltaire hume reason progress
+@ph the enlightenment|age of enlightenment|enlightenment thinkers
+The 18th-century Enlightenment elevated reason, empirical science, individual rights and (often) progress. Figures such as Voltaire, Hume, Kant, Diderot and many others criticised traditional authority in religion, politics and knowledge, laying intellectual groundwork for modern democracies and secular societies.
+
+@topic The Cold War Structure
+@cat hist
+@kw cold war bipolarity containment nuclear deterrence
+@ph cold war|containment|nuclear deterrence|bipolar world
+The Cold War (roughly 1947–1991) was a global contest between the United States and the Soviet Union and their respective allies. It combined ideological rivalry, nuclear deterrence, proxy wars, espionage and competition for influence in the decolonising world without direct large-scale fighting between the superpowers themselves.
+
+@topic Post-Cold War Order
+@cat hist
+@kw post cold war unipolar moment globalization rise of china
+@ph post-cold war|unipolar moment|rise of china
+After 1991 the United States enjoyed a period of unmatched power. Globalisation deepened economic interdependence. By the 2010s the rise of China, renewed Russian assertiveness, and domestic political strains in many democracies had produced a more multipolar and contested international order.

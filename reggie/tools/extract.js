@@ -1,0 +1,10 @@
+const fs=require('fs');const L=fs.readFileSync('tools/reggie_web.html','utf8').split('\n');
+const grab=(a,b)=>L.slice(a-1,b).join('\n');
+let end=430;
+const code=grab(57,74)+'\n'+grab(111,128)+'\n'+grab(134,end+1).split("\n").filter(l=>!/^const KT=/.test(l)).join("\n")+'\n;globalThis.OUT={DATA,REP,KB};';
+const vm=require('vm');const ctx={globalThis:null};ctx.globalThis=ctx;vm.createContext(ctx);
+vm.runInContext(code.replace(/const (DATA|REP|KB)/g,'var $1'),ctx);
+const {DATA,REP,KB}=ctx.OUT;
+fs.writeFileSync('kb.json',JSON.stringify({DATA,REP,KB:KB.map(e=>({t:e.t,k:e.k,a:e.a,r:e.r?e.r.source:null}))},null,1));
+console.log(Object.keys(DATA).length,'intents',KB.length,'topics', KB.filter(e=>e.r).length,'with regex');
+console.log(KB.filter(e=>e.r).map(e=>e.r.source).slice(0,60).join('\n'));

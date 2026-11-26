@@ -1,0 +1,47 @@
+@topic Derivative deep
+@cat math
+@kw derivative differentiation slope tangent rate limit definition
+@ph what is a derivative|define derivative|derivative of
+The derivative of a function f at a point a is the limit as h approaches 0 of [f(a+h) − f(a)] / h, when that limit exists. Geometrically it is the slope of the tangent line to y = f(x) at x = a. Physically, if f is position as a function of time, f′ is velocity; if f is velocity, f′ is acceleration. Notation includes f′(a), dy/dx evaluated at a, and Df(a).
+
+A function is differentiable at a if the derivative exists there. Differentiability implies continuity, but a continuous function need not be differentiable (for example a corner or cusp). On an open interval, if f′ exists everywhere, f is differentiable on that interval.
+
+Common rules: the derivative of a constant is 0; the power rule says d/dx [x^n] = n x^{n−1} for real n (with care at x = 0 when n < 1); (u+v)′ = u′ + v′; (cu)′ = c u′; product rule (uv)′ = u′v + uv′; quotient rule (u/v)′ = (u′v − uv′)/v²; chain rule (f(g(x)))′ = f′(g(x)) g′(x). Derivatives of sin, cos, exp, and ln are standard and should be memorised for fluency.
+
+To find maxima and minima on a closed interval, evaluate f at critical points (where f′ = 0 or f′ is undefined) and at endpoints. The first derivative test and second derivative test help classify critical points on open domains. Linear approximation uses the tangent: f(x) ≈ f(a) + f′(a)(x − a) near a.
+
+@topic Integral deep
+@cat math
+@kw integral antiderivative definite indefinite area fundamental theorem
+@ph what is an integral|define integral|integrate
+An antiderivative of f is a function F such that F′ = f. Indefinite integration writes ∫ f(x) dx = F(x) + C, where C is an arbitrary constant. A definite integral ∫_a^b f(x) dx is defined as a limit of Riemann sums and equals the net signed area between the graph and the x-axis from a to b when f is continuous.
+
+The fundamental theorem of calculus has two parts. If F is an antiderivative of continuous f, then ∫_a^b f(x) dx = F(b) − F(a). Conversely, if G(x) = ∫_a^x f(t) dt, then G′(x) = f(x) at points of continuity of f. This is why antiderivatives compute areas and net change.
+
+Basic antiderivatives: ∫ x^n dx = x^{n+1}/(n+1) + C for n ≠ −1; ∫ 1/x dx = ln|x| + C; ∫ e^x dx = e^x + C; ∫ sin x dx = −cos x + C; ∫ cos x dx = sin x + C. Substitution reverses the chain rule. Integration by parts reverses the product rule: ∫ u dv = uv − ∫ v du. Partial fractions decompose rational functions. Numerical methods (trapezoid, Simpson) approximate definite integrals when antiderivatives are unavailable.
+
+@topic Chain rule deep
+@cat math
+@kw chain rule composition outer inner derivative
+@ph explain chain rule|chain rule example
+If y = f(u) and u = g(x), then dy/dx = (dy/du)(du/dx). In function notation, (f ∘ g)′(x) = f′(g(x)) g′(x). The outer function’s derivative is evaluated at the inner function, then multiplied by the inner function’s derivative.
+
+Example: y = sin(x²). Outer is sin, inner is x². dy/dx = cos(x²) · 2x. Example: y = e^{3x}. dy/dx = e^{3x} · 3. Example: y = (5x − 1)^4. dy/dx = 4(5x − 1)^3 · 5. Failure to multiply by the inner derivative is a common error. Related rates problems are chain rule with respect to time: differentiate both sides of a relation linking quantities, then substitute known rates.
+
+@topic Limits and continuity deep
+@cat math
+@kw limit epsilon delta continuity asymptote
+@ph what is a limit|limit definition
+Intuitively, lim_{x→a} f(x) = L means that f(x) can be made arbitrarily close to L by taking x sufficiently close to a (but not necessarily equal to a). One-sided limits use x → a⁺ or x → a⁻. Infinite limits describe vertical asymptotes; limits at infinity describe horizontal asymptotes and end behaviour.
+
+A function is continuous at a if lim_{x→a} f(x) = f(a). Continuity on an interval means continuity at every point of the interval. Polynomials and rational functions are continuous on their domains. Intermediate value theorem: a continuous function on [a,b] hits every value between f(a) and f(b). Extreme value theorem: a continuous function on [a,b] attains a maximum and minimum.
+
+Indeterminate forms such as 0/0 or ∞/∞ may be resolved by algebraic simplification, conjugates, trig identities, or L'Hôpital's rule (when hypotheses hold): lim f/g = lim f′/g′ if the latter limit exists.
+
+@topic Related rates and optimisation deep
+@cat math
+@kw related rates optimisation critical point max min
+@ph related rates problem|optimisation calculus
+Related rates: identify the quantities, write an equation linking them, differentiate with respect to time, substitute known values, solve for the unknown rate. Units must be consistent. Classic setups include ladders sliding away from walls, inflating balloons, and shadows lengthening.
+
+Optimisation: express the objective in one variable using constraints, find the domain, take the derivative, find critical points, and compare values at critical points and endpoints (for closed domains). Second derivative test: if f′(c) = 0 and f″(c) > 0, local minimum; if f″(c) < 0, local maximum. Word problems in geometry, business, and physics all reduce to this pattern once the function is written correctly.

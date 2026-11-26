@@ -1,0 +1,119 @@
+@topic Plate tectonics
+@cat sci
+@kw plate tectonics earthquake volcano continental
+@ph plate tectonics|continental drift
+Earth’s outer shell is broken into rigid plates that move over the mantle. Plate boundaries produce earthquakes, volcanoes and mountain ranges. Divergent boundaries create new crust; convergent boundaries recycle it or build mountains; transform boundaries slide past each other. The theory unifies geology and explains the distribution of continents, oceans and seismic activity.
+
+@topic Climate
+@cat sci
+@kw climate weather atmosphere greenhouse
+@ph climate system|climate change
+Climate is the long-term pattern of weather in a region. It is driven by solar radiation, the atmosphere, oceans, ice, land surfaces and life. Greenhouse gases trap heat and warm the surface. Natural factors and human emissions of carbon dioxide, methane and other gases are changing the climate. Impacts include rising temperatures, shifting precipitation, sea-level rise and more extreme events.
+
+@topic Oceans
+@cat sci
+@kw ocean current salinity marine
+@ph ocean circulation|sea level
+Oceans cover most of Earth’s surface and store vast amounts of heat and carbon. Currents redistribute heat and influence climate. Salinity and temperature drive density differences that power deep circulation. Marine ecosystems range from coral reefs to the deep abyss. Sea level rises when ice melts and when seawater warms and expands.
+
+@topic Atmosphere
+@cat sci
+@kw atmosphere weather pressure wind
+@ph earth atmosphere|troposphere
+Earth’s atmosphere is a thin layer of gas held by gravity. The troposphere is where weather occurs. Pressure decreases with altitude; temperature profiles define the layers. Winds are driven by pressure differences and modified by Earth’s rotation (Coriolis effect). The atmosphere protects life from harmful radiation and moderates temperature.
+
+@topic Rivers and watersheds
+@cat sci
+@kw river watershed drainage erosion
+@ph river system|drainage basin
+Rivers collect water from watersheds and carry it to lakes or oceans. They erode, transport and deposit sediment, shaping landscapes. Floodplains are fertile but hazardous. Human use of rivers for water supply, transport and power has large environmental consequences. Managing rivers requires understanding hydrology and ecology.
+
+@topic Mountains
+@cat sci
+@kw mountain orogeny alpine tectonic
+@ph mountain range|orogeny
+Mountains form mainly through tectonic processes: collision of plates, volcanic activity, or faulting. The Himalayas rose from the collision of India with Asia. Mountains affect climate by forcing air to rise and cool (orographic precipitation) and by creating rain shadows. They host distinctive ecosystems and are sources of rivers.
+
+@topic Deserts
+@cat sci
+@kw desert arid rainfall dune
+@ph desert climate|arid region
+Deserts receive very little precipitation. They can be hot or cold. Lack of moisture limits vegetation and shapes distinctive landforms such as dunes and desert pavement. Organisms that live there have adaptations for water conservation. Many deserts are expanding under climate change and human pressure.
+
+@topic Forests
+@cat sci
+@kw forest rainforest boreal canopy
+@ph forest ecosystem|rainforest
+Forests are ecosystems dominated by trees. Tropical rainforests have high biodiversity and rapid nutrient cycling. Boreal forests form a vast northern belt. Temperate forests experience distinct seasons. Forests store carbon, regulate water, and provide timber and habitat. Deforestation is a major driver of biodiversity loss and carbon emissions.
+
+@topic Glaciers and ice
+@cat sci
+@kw glacier ice sheet polar ice
+@ph glacial|ice sheet
+Glaciers and ice sheets store most of the world’s freshwater. They form where snow accumulates faster than it melts. Flow under gravity carves valleys and deposits moraines. Melting contributes to sea-level rise. Polar ice also influences climate by reflecting sunlight and by affecting ocean circulation.
+
+@topic Natural disasters
+@cat sci
+@kw disaster earthquake tsunami hurricane
+@ph natural hazard|disaster risk
+Earthquakes, volcanic eruptions, tsunamis, hurricanes, floods, wildfires and landslides are natural hazards that become disasters when they harm people and infrastructure. Risk depends on hazard frequency and intensity, exposure of people and assets, and vulnerability. Preparedness, building codes and early warning reduce losses.
+
+@topic Canada geography
+@cat can
+@kw canada geography provinces territories
+@ph geography of canada|canadian shield
+Canada is the world’s second-largest country by area. It stretches from the Atlantic to the Pacific and Arctic oceans. The Canadian Shield is an ancient rocky core. The Prairies, the Cordillera, the Great Lakes–St. Lawrence Lowlands and the Arctic Archipelago are major regions. Climate ranges from temperate to polar. Most of the population lives within a few hundred kilometres of the southern border.
+
+@topic Great Lakes
+@cat can
+@kw great lakes superior michigan huron erie ontario
+@ph great lakes|lake superior
+The Great Lakes hold about one-fifth of the world’s surface freshwater. Lakes Superior, Michigan, Huron, Erie and Ontario form a connected system draining to the Atlantic via the St. Lawrence River. They support shipping, fisheries, recreation and millions of people. Pollution, invasive species and climate change are ongoing management challenges.
+
+@topic Canadian Arctic
+@cat can
+@kw arctic inuit northwest passage
+@ph canadian arctic|arctic archipelago
+Canada’s Arctic includes the mainland territories and a vast archipelago. Sea ice, permafrost and extreme seasonal light define the environment. Inuit and other Indigenous peoples have lived there for millennia. Climate warming is reducing ice cover, opening navigation routes and affecting communities and ecosystems. Sovereignty, resources and environmental protection are key issues.
+
+@topic Cordillera
+@cat can
+@kw rockies cordillera british columbia
+@ph canadian rockies|cordillera
+The Western Cordillera is a complex of mountain ranges, plateaus and valleys running through British Columbia, Yukon and Alberta. The Rocky Mountains form a dramatic eastern edge. Tectonic forces and glaciation shaped the landscape. The region is rich in minerals, forests and hydroelectric potential, and is a major tourist destination.
+
+@topic Canadian Shield
+@cat can
+@kw canadian shield precambrian bedrock
+@ph canadian shield|laurentian plateau
+The Canadian Shield is a vast area of ancient Precambrian rock covering much of central and eastern Canada. It is rich in minerals and dotted with lakes left by glaciation. Soils are generally thin. The Shield’s hard rock and sparse population shaped transportation and settlement patterns. It is a defining feature of Canadian geography.
+
+@topic Continents
+@cat sci
+@kw continent africa asia europe america
+@ph continental|seven continents
+Continents are large continuous landmasses. The conventional seven are Africa, Antarctica, Asia, Europe, North America, Oceania (or Australia) and South America. Continents sit on tectonic plates and have moved over geological time (continental drift). Their shapes, climates and resources have profoundly influenced human history.
+
+@topic Map projections
+@cat sci
+@kw map projection mercator equal area
+@ph map projection|mercator projection
+Representing the curved Earth on a flat map always introduces distortion. Different projections preserve different properties: area, shape, distance or direction. The Mercator projection preserves angles and was useful for navigation but greatly exaggerates areas at high latitudes. Equal-area projections keep relative sizes accurate. Choosing a projection depends on the purpose of the map.
+
+@topic Time zones
+@cat sci
+@kw time zone utc longitude
+@ph time zone|coordinated universal time
+Earth is divided into time zones roughly aligned with lines of longitude so that local noon is near the middle of the day. Coordinated Universal Time (UTC) is the global standard. Political borders and convenience cause deviations from pure longitudinal zones. Daylight saving time shifts clocks seasonally in many places.
+
+@topic Population geography
+@cat sci
+@kw population density urbanisation migration
+@ph population distribution|urbanization
+Human population is unevenly distributed. Dense concentrations occur in parts of Asia, Europe and elsewhere; vast areas remain sparsely inhabited. Urbanisation has concentrated people in cities. Migration, fertility and mortality shape population change. Understanding distribution is essential for planning infrastructure, services and environmental management.
+
+@topic Natural resources
+@cat sci
+@kw resource mineral fossil fuel renewable
+@ph natural resource|resource management
+Natural resources include minerals, fossil fuels, timber, water, soil and biodiversity. Renewable resources can regenerate if managed carefully; non-renewable ones are finite on human timescales. Extraction and use have environmental and social costs. Sustainable management aims to meet present needs without compromising future options.

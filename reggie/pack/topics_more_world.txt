@@ -1,0 +1,59 @@
+@topic United Nations
+@cat hist
+@kw united nations un security council general assembly
+@ph united nations|un security council
+The United Nations was founded in 1945 to maintain international peace and cooperate on global problems. The General Assembly includes all member states. The Security Council has fifteen members; five permanent members (China, France, Russia, the United Kingdom, the United States) hold veto power. Specialized agencies address health, refugees, culture and development. The UN can authorize peacekeeping and sanctions but depends on member political will and funding.
+
+@topic World War II Pacific
+@cat hist
+@kw pacific war pearl harbor midway hiroshima
+@ph pacific war|pearl harbor
+The Pacific theatre of World War II began with Japan’s wider war in Asia and the 1941 attack on Pearl Harbor. Major battles included Midway, Guadalcanal, and the island campaigns toward Japan. The war in Asia and the Pacific ended after the atomic bombings of Hiroshima and Nagasaki and the Soviet entry against Japan in August 1945. The conflict reshaped Asia and led to U.S. occupation of Japan and new alliances.
+
+@topic Cold War deep
+@cat hist
+@kw cold war nato warsaw pact cuban missile
+@ph cuban missile crisis|iron curtain
+The Cold War was a geopolitical and ideological struggle between the United States-led West and the Soviet-led East from roughly 1947 to 1991. NATO and the Warsaw Pact organized military blocs. Proxy wars occurred in Korea, Vietnam, Afghanistan and elsewhere. The Cuban Missile Crisis of 1962 brought the powers close to nuclear war. The Berlin Wall fell in 1989; the Soviet Union dissolved in 1991.
+
+@topic Industrial Revolution deep
+@cat hist
+@kw industrial revolution steam factory urbanization
+@ph industrial revolution causes|factory system
+The Industrial Revolution began in Britain in the late 18th century with mechanised textiles, coal, iron and the steam engine. Factories concentrated labour; cities grew rapidly. Productivity and eventually living standards rose, but early industrial life often meant long hours, child labour and pollution. The pattern spread to Europe, North America and later the world, transforming economies and social structure.
+
+@topic Renaissance deep
+@cat hist
+@kw renaissance humanism florence printing press
+@ph italian renaissance|humanism renaissance
+The Renaissance was a cultural movement beginning in Italian city-states and spreading across Europe. Humanism revived classical learning and emphasised human potential. Artists developed linear perspective and studied anatomy; scientists questioned inherited authorities. The printing press accelerated the spread of ideas. The period bridged medieval and early modern Europe and set up the Scientific Revolution and Reformation.
+
+@topic Ancient Egypt
+@cat hist
+@kw egypt pharaoh nile pyramid hieroglyph
+@ph ancient egypt|egyptian pyramids
+Ancient Egyptian civilisation flourished along the Nile for millennia. Pharaohs ruled as divine kings; pyramids and temples expressed religion and state power. Hieroglyphic writing, a solar calendar and advanced surveying supported administration and agriculture dependent on the Nile flood. The Old, Middle and New Kingdoms mark major periods before successive foreign conquests.
+
+@topic Roman Republic
+@cat hist
+@kw roman republic senate consul punic wars
+@ph roman republic|punic wars
+Before the Empire, Rome was a republic with consuls, a senate and popular assemblies. Conflict with Carthage in the Punic Wars made Rome dominant in the western Mediterranean. Social tension between patricians and plebeians, and later between rich and poor, strained the system. Civil wars ended the republic and brought Augustus and imperial rule.
+
+@topic French Revolution deep
+@cat hist
+@kw french revolution bastille terror napoleon
+@ph reign of terror|estates general
+The French Revolution began in 1789 amid fiscal crisis and inequality. The Estates-General and National Assembly challenged royal absolutism; the Bastille became a symbol of popular force. The monarchy was abolished; the Reign of Terror executed perceived enemies. Napoleon later channelled revolutionary energy into authoritarian rule and European war. The revolution’s ideals of citizenship and rights spread widely even as its violence divided opinion.
+
+@topic Decolonisation deep
+@cat hist
+@kw decolonisation independence africa asia india
+@ph decolonization africa|indian independence
+After World War II, European colonial empires largely dissolved. India and Pakistan gained independence in 1947; many African and Asian colonies followed in the 1950s–1970s. Causes included nationalist movements, war weakness of empires, and new international norms. New states faced border disputes, economic dependence and Cold War pressures. The process redrew the world map and remains central to modern politics.
+
+@topic Canadian Confederation deep
+@cat can
+@kw confederation 1867 macdonald cartier bna act
+@ph british north america act|fathers of confederation
+Confederation in 1867 united Ontario, Quebec, Nova Scotia and New Brunswick into the Dominion of Canada under the British North America Act. Motives included defence, trade, railway building and resolving political deadlock in the Province of Canada. John A. Macdonald became first prime minister. Other provinces joined later. Canada remained tied to Britain constitutionally until the Constitution Act, 1982.

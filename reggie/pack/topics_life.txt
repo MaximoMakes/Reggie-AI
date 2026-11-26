@@ -1,0 +1,195 @@
+# life topics (converted from the web version)
+
+@topic Compound interest
+@kw compound interest compounding savings debt rate principal repayment
+Compound interest means interest is added to the balance and future interest is calculated on the larger amount. This helps savings grow, but it can make unpaid debt expensive. Compare the annual percentage rate, fees, compounding and repayment terms. Paying more than the minimum on high-interest debt generally reduces total interest, while maintaining essential cash reserves matters too.
+
+@topic Inflation
+@kw inflation deflation purchasing
+Inflation is a general rise in prices over time, so the same dollar buys less. A little is normal; many central banks aim for around 2% a year. At 3% inflation, somethin’ costin’ $100 costs about $103 next year. If wages and savings interest do not keep up, thy buyin’ power shrinks.
+
+@topic Credit scores
+@kw credit equifax transunion
+@ph credit score|credit scores
+A credit score is a number lenders use to guess how reliably thou repayest. It comes from thy credit report: payin’ on time, how much of thy limits thou usest, how long thy accounts have existed, how often thou applyest for new credit, and thy mix of accounts. Pay on time and keep card balances low. Rules and ranges differ by country; check thy credit bureau for thine own.
+
+@topic Supply and demand
+@kw supply demand economics
+Supply is how much of a thing is for sale; demand is how much people want it. When demand rises and supply doth not, prices climb; when supply floods in, prices fall. Where the two meet is the market price. That is why a Raptors playoff ticket costs more than a Tuesday game, fam.
+
+@topic Stocks and bonds
+@kw stock bond etf dividend fund
+@ph stock market|stocks|stock exchange|what is a stock|what is a bond|shares
+A stock is a small slice of ownership in a company: if the firm grows thy share may rise, some pay dividends, and prices can fall too. A bond is a loan thou givest to a government or company for interest and thy money back later; usually calmer, with lower returns. An ETF or index fund holds many at once to spread the risk. General info only, not advice; a licensed advisor can help with thy case.
+
+@topic Mortgages
+@kw mortgage amortization loan
+A mortgage is a loan to buy property, with the property as security. Thou payest a down payment, then repay principal plus interest in regular instalments over a long period called the amortization. Early payments are mostly interest, later ones mostly principal. In Canada the term, like 5 years, is how long thy rate is set before thou renewest. A bank or broker can give real numbers.
+
+@topic Sleep
+@kw sleep insomnia nap circadian rhythm rem nonrem melatonin
+Sleep cycles through non-REM and REM stages across the night. Non-REM includes lighter and deeper sleep; REM is associated with vivid dreaming and distinctive brain activity. Circadian rhythms coordinate sleep timing with the day-night cycle, influenced by light and other cues. Sleep needs vary by age and individual, and persistent sleep problems are worth discussing with a health professional.
+
+@topic Ecology and food webs
+@kw ecology ecosystem food chain web producer consumer decomposer trophic level biodiversity
+@ph food web|food chain|ecosystem|ecology
+Ecology studies interactions among organisms and their environments. Energy usually enters ecosystems through photosynthesis and moves through food webs, with energy lost as heat at each trophic transfer. Nutrients such as carbon, nitrogen and phosphorus cycle through organisms and the environment. Biodiversity includes genetic, species and ecosystem diversity and can support resilience.
+
+@topic Espresso extraction basics
+@kw espresso coffee extraction grind dose yield ratio pressure temperature channeling flow profiling puck resistance
+@ph espresso extraction|how does espresso work|espresso ratio
+Espresso is made by forcing hot water through a compacted bed of finely ground coffee under pressure. Dose is the dry coffee mass; yield is the beverage mass; brew ratio compares them (for example, 18 g in and 36 g out is 1:2). Grind size, distribution, puck preparation, water temperature, pressure and time all influence extraction. A shot time is a diagnostic, not a universal target; taste and repeatable measurements matter more.
+
+@topic Coffee roasting and the Maillard reaction
+@kw coffee roasting maillard caramelization development roast chemistry
+@ph coffee roasting|maillard reaction|roast development|roasting coffee|coffee roast|roast level
+Coffee roasting heats green beans, driving water loss and complex chemical reactions. The Maillard reaction between amino compounds and reducing sugars contributes to brown colour and many roasted aromas; caramelization and other thermal reactions also matter. Roast development changes acidity, sweetness, bitterness, solubility and aroma. Roast labels such as light or dark are broad descriptions, not precise measures of flavour or quality.
+
+@topic Nutrition: carbohydrates, fats and proteins
+@kw nutrition carbohydrate protein fat macronutrient calories
+@ph carbohydrates fats and proteins|macronutrients|nutrition basics
+Carbohydrates, fats and proteins are the main energy-yielding macronutrients. Carbohydrates and protein provide about 4 kcal per gram on average; fat provides about 9 kcal per gram. Carbohydrates are a major energy source, fats store energy and support cell membranes and hormone production, and proteins provide amino acids for tissues and enzymes. Individual needs vary; no single macronutrient ratio suits everyone.
+
+@topic The scientific method
+@kw scientific method hypothesis experiment variable control evidence reproducibility test observation confounder
+@ph scientific method|independent variable|dependent variable
+Science builds and tests explanations using evidence. A hypothesis is a testable proposed explanation; an experiment or observation gathers data that could support or challenge it. A controlled experiment changes an independent variable and measures a dependent variable while keeping relevant conditions consistent. Results should be reproducible, uncertainty should be reported, and conclusions should not claim more than the evidence supports.
+
+@topic How to evaluate sources and misinformation
+@kw media literacy misinformation source bias evidence fact check
+@ph misinformation|evaluate sources|credible source|factcheck|fact check
+To evaluate a claim, trace it to its original source, check the author’s expertise and evidence, look for dates and context, and compare independent reputable sources. Distinguish primary evidence from commentary. Watch for misleading graphs, cherry-picked statistics, emotional framing and claims that cannot be checked. A source can be reliable on one topic and weak on another; confidence should match the quality of evidence.
+
+@topic Map projections
+@kw map projection mercator distortion cartography latitude longitude
+A map projection transforms Earth’s curved surface onto a flat map, and every such projection distorts some combination of area, shape, distance or direction. Mercator preserves local angles and is useful for navigation but greatly enlarges high-latitude areas. Equal-area projections preserve relative area but distort shapes. The best projection depends on the map’s purpose.
+
+@topic Economics: opportunity cost
+@kw economics opportunity cost scarcity trade off
+@ph opportunity cost|trade off|tradeoff
+Opportunity cost is the value of the next-best alternative forgone when a choice is made. Because time, money and resources are scarce, choosing one option means giving up another. It is not necessarily the amount of money spent; it may be time, lost income or another benefit. Opportunity cost helps compare decisions that appear free or have no explicit price.
+
+@topic Economics: GDP
+@kw gross domestic product gdp nominal real economy output
+Gross domestic product measures the market value of final goods and services produced within a country over a period. Nominal GDP uses current prices; real GDP adjusts for price changes to track output volume. GDP per person divides output by population but does not show how income is distributed or capture all unpaid work, environmental costs or quality of life.
+
+@topic Economics: fiscal policy
+@kw fiscal policy government spending taxation deficit debt
+Fiscal policy uses government spending and taxation to influence the economy and provide public services. A deficit occurs when spending exceeds revenue over a period; public debt is accumulated borrowing. Fiscal policy can support demand during downturns or restrain it when the economy is overheating, but effects depend on timing, design, financing and economic conditions.
+
+@topic International trade and comparative advantage
+@kw international trade comparative advantage tariffs exports imports
+Comparative advantage means producing a good or service at a lower opportunity cost than another producer. Specialization and trade can allow both sides to consume beyond what they could produce alone, though gains are not automatically shared equally. Tariffs, quotas, transport costs, exchange rates, supply-chain risks and strategic concerns all influence real-world trade policy.
+
+@topic Cooking: the Maillard reaction
+@kw cooking maillard browning protein sugar sear
+@ph maillard|maillard reaction|browning food|searing
+The Maillard reaction is a group of chemical reactions between amino compounds and reducing sugars that create brown colour and complex aromas in cooked foods. It is promoted by suitable temperatures and relatively dry surfaces. It differs from caramelization, which involves sugars reacting without requiring amino compounds. Drying food surfaces and avoiding overcrowding can help browning.
+
+@topic Cooking: gluten
+@kw gluten wheat protein dough elasticity bread
+Gluten is a network formed mainly by wheat proteins gliadin and glutenin when flour is hydrated and mixed. It gives dough elasticity and helps trap gas during fermentation, supporting bread structure. Kneading, hydration, flour type, fermentation and handling affect gluten development. Some people must avoid gluten for medical reasons; gluten-free baking uses different structural ingredients.
+
+@topic Cooking: fermentation
+@kw food fermentation yeast bacteria lactic acid sourdough
+Fermentation is microbial metabolism that transforms food components and produces compounds such as acids, alcohols and gases. Yeast produces carbon dioxide in bread dough; lactic-acid bacteria acidify yogurt, sauerkraut and many sourdoughs. Fermentation can improve flavour, texture and preservation, but safe processes depend on ingredients, salt, temperature, acidity, sanitation and validated methods.
+
+@topic Water chemistry and hardness
+@kw water chemistry hardness calcium magnesium alkalinity scale
+Water hardness mainly reflects dissolved calcium and magnesium ions. Hard water can form mineral scale when heated and can affect soap performance and coffee extraction. Alkalinity measures the water’s capacity to neutralize acid, often due to bicarbonate. Hardness and alkalinity are different properties; water treatment should be chosen based on actual measurements and intended use.
+
+@topic Coffee: grinder particle distribution
+@kw coffee grinder burr particle size distribution fines boulders
+Grinding coffee creates a distribution of particle sizes rather than one uniform size. Finer particles generally extract faster and contribute more surface area; larger particles extract more slowly. A broad distribution can produce uneven extraction, while fines can affect flow and clarity. Burr geometry, alignment, feed rate, bean properties and grinder design all influence the distribution.
+
+@topic Coffee: water temperature and extraction
+@kw coffee brew temperature solubility extraction water chemistry
+Brew temperature influences solubility and extraction kinetics, but it interacts with grind, contact time, agitation, water composition and coffee roast. Higher temperatures often increase extraction rate, though flavour effects are not simply “hotter is better.” Water alkalinity buffers acidity and mineral content can influence extraction and taste. Repeatable recipes help isolate variables.
+
+@topic Skiing: edges and carving
+@kw skiing carving edge angle sidecut turn radius pressure
+A carved ski turn occurs when the ski bends and follows an arc with limited sideways skidding. Edge angle, ski sidecut, pressure distribution, speed, snow conditions and ski stiffness all influence the turn. A ski’s sidecut radius is a geometric reference, not a guaranteed turn radius. Effective carving requires balance, progressive edging and managing forces through the turn.
+
+@topic Skiing: friction and snow
+@kw ski friction snow temperature base wax
+Ski glide depends on friction between the ski base and snow, which varies with snow temperature, crystal structure, moisture, pressure, speed and base condition. A thin water film can reduce friction in some conditions, but too much moisture can create suction. Wax selection and base structure are tuned to snow conditions; there is no single wax that is fastest everywhere.
+
+@topic Ski bindings and release
+@kw ski bindings release setting boot sole length forward pressure safety
+Ski bindings are designed to retain a boot during skiing and release under selected loads, but no binding can guarantee injury prevention. Release settings depend on factors including skier characteristics, boot sole length and binding system; adjustment and testing should be performed by a qualified technician using manufacturer procedures. A number alone is not a substitute for a proper inspection.
+
+@topic Ethics: consequentialism and deontology
+@kw ethics consequentialism utilitarianism deontology moral philosophy
+Consequentialist ethics evaluates actions by their outcomes; utilitarianism is a consequentialist view that emphasizes overall well-being. Deontological approaches emphasize duties, rules or constraints that can apply regardless of outcomes. Virtue ethics focuses on character and practical wisdom. These frameworks illuminate different aspects of moral problems and can disagree about difficult cases.
+
+@topic Philosophy: epistemology
+@kw epistemology knowledge belief justification skepticism philosophy
+Epistemology studies knowledge, belief, justification and evidence. A classic account describes knowledge as justified true belief, though Gettier cases challenge whether those three conditions are sufficient. Philosophers examine perception, memory, testimony, reason and scientific methods as sources of knowledge. Skepticism asks how much we can know and what would justify our confidence.
+
+@topic Critical thinking and logical fallacies
+@kw critical thinking logic fallacy argument premise conclusion
+@ph logical fallacy|fallacies|common fallacies|ad hominem|straw man|critical thinking
+Critical thinking evaluates claims by examining premises, evidence, inference and alternative explanations. A fallacy is a pattern of reasoning that weakens an argument, such as attacking a person instead of their claim, treating correlation as causation, or presenting a false dilemma. Naming a fallacy is not enough; explain exactly why the inference fails in context.
+
+@topic How memory works
+@kw memory working long term encoding retrieval hippocampus
+Memory involves encoding, storage and retrieval, supported by interacting brain systems. Working memory temporarily maintains and manipulates information; long-term memory includes episodic, semantic and procedural forms. The hippocampus is important for forming many new declarative memories, while skills rely on broader circuits. Recall is reconstructive and can be influenced by context, suggestion and later information.
+
+@topic Learning and spaced repetition
+@kw learning spaced repetition retrieval practice interleaving
+@ph spaced repetition|study for exams|study tips|how to study|studying|exam revision|memorize|memorise|flashcards
+Learning improves when practice requires retrieving information rather than only rereading it. Spaced repetition distributes reviews over time, while interleaving mixes related problem types to improve discrimination and transfer. Feedback helps correct errors. The best schedule depends on difficulty, prior knowledge and the time until the information must be recalled.
+
+@topic Personal finance: budgeting
+@kw personal finance budget income expenses savings emergency fund
+@ph make a budget|budgeting|household budget|monthly budget|50 30 20
+A budget compares income with spending and savings goals. Tracking expenses reveals fixed costs, variable costs and irregular bills. An emergency fund can help cover unexpected expenses without relying on high-interest debt. A useful budget is realistic and reviewed regularly; it should reflect actual priorities rather than assume every month is identical.
+
+@topic Project management
+@kw project management scope schedule risk stakeholder milestone
+Project management coordinates scope, time, cost, quality, people and risk to deliver an outcome. A project plan identifies objectives, deliverables, dependencies, owners and milestones. Risks should be tracked with likelihood, impact and mitigation. Clear communication and change control help prevent scope creep and make trade-offs visible.
+
+@topic How to read a research paper
+@kw research paper abstract methods results discussion limitations peer review
+A research paper can be read efficiently by starting with the abstract, then examining the research question, methods, results, figures and limitations. Check sample size, controls, measurements, statistical methods and whether conclusions match the data. The discussion interprets findings but may include speculation. Peer review is useful quality control, not a guarantee that every result is correct.
+
+@topic The scientific meaning of a theory
+@kw scientific theory hypothesis law evidence model
+In science, a theory is a well-supported explanatory framework that integrates evidence and makes testable predictions; it does not mean a casual guess. A hypothesis is a specific testable proposal. A scientific law describes a regular relationship, often mathematically, while a theory explains patterns and mechanisms. Theories can be refined when new evidence appears.
+
+@topic The basics of law and contracts
+@kw law contract offer acceptance consideration capacity terms
+A contract is an agreement that the law may enforce. In many common-law contexts, formation involves offer, acceptance, consideration and an intention to create legal relations, along with capacity and sufficiently certain terms. Contract rules vary by jurisdiction and subject. For an actual dispute, the written agreement and local law matter more than a general summary.
+
+@topic The Canadian dollar and exchange rates
+@kw canadian dollar exchange rate currency floating
+The Canadian dollar is a floating currency whose exchange rate is influenced by interest rates, trade, commodity prices, investment flows and expectations. A stronger dollar makes imports cheaper in Canadian-dollar terms but can make exports more expensive for foreign buyers. Exchange rates change continuously, so an offline chatbot cannot provide a current quote.
+
+@topic How insurance works
+@kw insurance premium deductible risk pooling coverage claim
+Insurance transfers specified financial risks from an individual or organization to an insurer in exchange for a premium. A deductible is the amount paid by the insured before coverage applies in many policies. Coverage limits, exclusions, conditions and claims procedures matter as much as the premium. Insurance reduces some financial uncertainty but does not eliminate the underlying risk.
+
+@topic How auctions work
+@kw auction bidding reserve price english dutch sealed bid
+An auction allocates an item or contract through bids under defined rules. In an English auction, bids rise until no one bids higher; a Dutch auction starts high and lowers the price; sealed-bid auctions keep bids private until opening. A reserve price is a minimum acceptable sale price. Auction outcomes depend on rules, bidder information and competition.
+
+@topic Food safety basics
+@kw food safety temperature cross contamination hygiene allergens
+Food safety relies on clean handling, preventing cross-contamination, controlling time and temperature, cooking foods appropriately and storing them safely. Raw and ready-to-eat foods should be kept separate, and hands and surfaces cleaned. Allergens require careful ingredient control and communication. Exact safe temperatures and storage limits depend on food type and local public-health guidance.
+
+@topic The science of emulsions
+@kw emulsion oil water surfactant mayonnaise sauce
+An emulsion is a mixture of liquids that normally do not mix, such as oil and water, where one is dispersed as droplets in the other. Emulsifiers help stabilize droplets by reducing interfacial tension or creating protective layers. Mayonnaise is an oil-in-water emulsion stabilized largely by compounds in egg yolk. Droplet size, mixing, temperature and ingredients affect stability.
+
+@topic The science of taste and flavour
+@kw taste smell aroma umami bitter sour sweet salty retronasal
+Taste detects basic qualities such as sweet, sour, salty, bitter and umami through receptors in the mouth. Much of what people call flavour comes from smell, including retronasal aroma released while chewing. Texture, temperature, trigeminal sensations and expectation also shape flavour perception. Smell loss can therefore make food seem dramatically less flavourful.
+
+@topic The basics of wine-free food pairing
+@kw food pairing aroma acidity sweetness bitterness texture
+Food pairing can consider shared aromas, contrasting textures, acidity, sweetness, bitterness, salt and intensity. Acidity can refresh the palate; sweetness can soften perceived bitterness or heat; fat can carry aromas and change mouthfeel. Pairing is partly subjective and cultural, so principles are starting points rather than rigid laws. Balance and personal preference matter.
+
+@topic The basics of first aid
+@kw first aid emergency scene safety call services
+First aid begins with scene safety and checking responsiveness and normal breathing. Activate emergency services when needed and follow dispatcher instructions. For an unresponsive person who is not breathing normally, CPR and an AED may be needed; training helps people act effectively. First aid guidance varies by situation, and this short overview does not replace certified training.
+

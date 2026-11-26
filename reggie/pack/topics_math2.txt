@@ -1,0 +1,119 @@
+@topic Calculus intuition
+@cat math
+@kw calculus derivative integral limit
+@ph calculus|derivative integral
+Calculus studies continuous change. Derivatives measure instantaneous rates of change (slopes of curves). Integrals accumulate quantities (areas under curves). The fundamental theorem links them. Limits formalise the idea of approaching a value. Calculus underpins physics, engineering, economics and any field that models continuous processes.
+
+@topic Linear algebra intuition
+@cat math
+@kw linear algebra vector matrix eigenvalue
+@ph linear algebra|matrix
+Linear algebra deals with vectors, matrices and linear transformations. Matrices encode systems of linear equations and geometric operations (rotation, scaling, projection). Eigenvalues and eigenvectors reveal special directions of transformations. The subject is foundational for computer graphics, machine learning, quantum mechanics and data analysis.
+
+@topic Probability distributions
+@cat math
+@kw probability distribution normal binomial
+@ph probability distribution|normal distribution
+A probability distribution assigns probabilities to outcomes of a random variable. The normal (Gaussian) distribution is common for sums of many small effects. Binomial distributions model counts of successes in independent trials. Understanding distributions lets you quantify uncertainty and make calibrated predictions.
+
+@topic Statistical inference
+@cat math
+@kw inference confidence hypothesis p-value
+@ph statistical inference|hypothesis test
+Statistical inference draws conclusions about populations from samples. Confidence intervals express a range of plausible values. Hypothesis tests assess whether data are compatible with a claim. P-values are widely misinterpreted; they are not the probability that a hypothesis is true. Study design and assumptions matter as much as the numbers.
+
+@topic Graph theory
+@cat math
+@kw graph network node edge path
+@ph graph theory|network theory
+Graph theory studies networks of nodes connected by edges. Paths, cycles, connectivity and centrality are basic concepts. Applications include social networks, transportation, the internet, molecular structures and dependency analysis in software. Algorithms for shortest paths, spanning trees and matching are widely used.
+
+@topic Number theory basics
+@cat math
+@kw number theory prime modular cryptography
+@ph number theory|prime number
+Number theory studies integers and their properties. Primes are the building blocks of integers under multiplication. Modular arithmetic underpins much of modern cryptography. Fermat’s little theorem and the Chinese remainder theorem are classical results with practical applications. The distribution of primes remains a deep research area.
+
+@topic Geometry and trigonometry
+@cat math
+@kw geometry trigonometry angle triangle
+@ph trigonometry|euclidean geometry
+Geometry studies shape, size and relative position. Euclidean geometry is the familiar plane and space geometry of parallel lines and rigid motions. Trigonometry relates angles and side lengths of triangles and extends to periodic functions. These tools are essential in navigation, engineering, physics and computer graphics.
+
+@topic Differential equations
+@cat math
+@kw differential equation modelling rate
+@ph differential equation|ode
+Differential equations relate functions to their derivatives and model systems that change continuously. Ordinary differential equations involve one independent variable; partial differential equations involve several. Population growth, radioactive decay, heat flow and mechanical oscillators are classic examples. Analytical solutions exist for some; numerical methods handle many more.
+
+@topic Optimisation
+@cat math
+@kw optimisation minimum maximum constraint
+@ph mathematical optimisation|linear programming
+Optimisation finds the best value of an objective under constraints. Linear programming handles linear objectives and constraints efficiently. Nonlinear and combinatorial optimisation are harder. Gradient methods, simplex algorithms and modern convex optimisation are widely used in engineering, machine learning and operations research.
+
+@topic Information theory
+@cat math
+@kw information entropy bit channel
+@ph information theory|shannon entropy
+Information theory quantifies information and its transmission. Shannon entropy measures uncertainty or average information content. Channel capacity sets limits on reliable communication. Coding theory designs ways to protect messages against noise. The field connects probability, communication engineering and statistical inference.
+
+@topic Logic and proof
+@cat math
+@kw logic proof theorem axiom
+@ph mathematical proof|formal logic
+Mathematics advances by proving theorems from axioms and definitions using logical deduction. Direct proof, contradiction, induction and construction are common methods. Formal logic studies valid inference. Rigour distinguishes mathematics from empirical science, though both seek reliable knowledge.
+
+@topic Set theory basics
+@cat math
+@kw set union intersection cardinality
+@ph set theory|cardinality
+Set theory provides a foundation for much of modern mathematics. Sets are collections of objects; operations include union, intersection and complement. Cardinality compares sizes of sets, including infinite ones. Paradoxes in naive set theory led to axiomatic systems such as ZFC.
+
+@topic Fourier analysis
+@cat math
+@kw fourier frequency spectrum transform
+@ph fourier analysis|fourier transform
+Fourier analysis decomposes functions into frequency components. The Fourier transform converts between time (or space) and frequency domains. Applications include signal processing, image compression, solving differential equations and quantum mechanics. Discrete and fast Fourier transforms make the idea practical on computers.
+
+@topic Numerical methods
+@cat math
+@kw numerical approximation error algorithm
+@ph numerical method|numerical analysis
+Numerical methods approximate solutions to mathematical problems that lack closed forms or are too large for exact computation. Root-finding, interpolation, numerical integration and linear-system solvers are basic tools. Error analysis and stability determine whether results are trustworthy. Almost all scientific computing relies on these methods.
+
+@topic Game theory math
+@cat math
+@kw game theory payoff equilibrium strategy
+@ph mathematical game theory|nash equilibrium
+Mathematical game theory analyses strategic interaction using payoffs and strategy sets. Zero-sum games have a clear minimax value. Nash equilibrium generalises to non-zero-sum settings. Evolutionary game theory models strategy change over time. Applications range from economics and political science to biology and AI.
+
+@topic Combinatorics
+@cat math
+@kw combinatorics counting permutation combination
+@ph combinatorics|counting principle
+Combinatorics counts and structures discrete arrangements. Permutations and combinations are basic counting tools. Generating functions, recursion and graph enumeration appear in advanced work. Applications include probability, computer science (algorithm analysis, coding) and design of experiments.
+
+@topic Topology intuition
+@cat math
+@kw topology continuous deformation connectivity
+@ph topology|topological space
+Topology studies properties preserved under continuous deformation—stretching without tearing. Connectivity, holes and boundaries are topological ideas. It provides language for continuity and convergence in a general setting and has applications in data analysis, physics and computer graphics.
+
+@topic Complex numbers
+@cat math
+@kw complex number imaginary euler
+@ph complex number|imaginary unit
+Complex numbers extend the reals by including the imaginary unit i with i² = −1. They simplify many calculations in engineering and physics, especially oscillations and alternating current. Euler’s formula links exponentials and trigonometric functions. The complex plane provides a geometric view.
+
+@topic Mathematical modelling
+@cat math
+@kw modelling assumption validation prediction
+@ph mathematical model|modelling process
+Mathematical modelling translates real-world situations into equations or algorithms, analyses them, and interprets results. Assumptions must be explicit. Validation against data checks usefulness. Models are wrong in detail but can be useful; the art is choosing the right level of idealisation for the question.
+
+@topic History of mathematics
+@cat math
+@kw history mathematics euclid newton euler
+@ph history of mathematics|mathematical history
+Mathematics developed across cultures over millennia. Euclid organised geometry; the invention of zero and place-value systems transformed calculation; calculus emerged in the 17th century; modern abstraction and foundations reshaped the 19th and 20th centuries. Applications and pure inquiry have always interacted.

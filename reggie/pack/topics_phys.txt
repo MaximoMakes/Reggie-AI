@@ -1,0 +1,125 @@
+@topic Gravity
+@cat sci
+@kw gravity newton einstein spacetime mass weight
+@ph law of gravity|universal gravitation|general relativity
+Gravity is the force that pulls objects with mass toward each other. Newton described it as an inverse-square force: the strength falls with the square of the distance. Einstein later showed gravity is the curvature of spacetime caused by mass and energy. Near Earth it makes objects accelerate downward at about 9.8 m/s². The same force keeps the Moon in orbit and holds galaxies together. Weight is the force of gravity on an object; mass is the amount of matter and stays the same even in freefall or in space.
+
+@topic Relativity
+@cat sci
+@kw relativity einstein special general spacetime
+@ph special relativity|general relativity|speed of light
+Special relativity says the laws of physics are the same for all observers moving at constant velocity, and that the speed of light in vacuum is the same for everyone. This leads to time dilation, length contraction, and E=mc². General relativity extends the idea: mass and energy curve spacetime, and free-falling objects follow the straightest paths in that curved geometry. GPS satellites must correct for both special and general relativistic effects or their clocks would drift enough to ruin navigation.
+
+@topic Quantum mechanics
+@cat sci
+@kw quantum mechanics wave particle uncertainty superposition
+@ph quantum theory|wave function|heisenberg
+Quantum mechanics describes nature at atomic and subatomic scales. Particles can behave like waves and waves like particles. The wave function gives probabilities of measurement outcomes rather than definite values. Heisenberg’s uncertainty principle says you cannot know both position and momentum with arbitrary precision at the same time. Superposition means a system can be in multiple states until measured. Quantum theory underpins transistors, lasers, MRI, and chemistry itself.
+
+@topic Thermodynamics
+@cat sci
+@kw thermodynamics entropy heat energy laws
+@ph first law of thermodynamics|second law|entropy
+Thermodynamics studies heat, work, and energy. The first law is conservation of energy: energy can change form but the total is constant. The second law says the entropy of an isolated system never decreases; heat flows from hot to cold and useful energy tends to disperse. Absolute zero is the lowest possible temperature, approached but never reached in practice. These laws set hard limits on engines, refrigerators, and information processing.
+
+@topic Electromagnetism
+@cat sci
+@kw electromagnetism maxwell electric magnetic field
+@ph electromagnetic force|maxwell equations
+Electric and magnetic fields are two aspects of one electromagnetic force. Moving charges create magnetic fields; changing magnetic fields create electric fields. Maxwell’s equations unite these effects and predict electromagnetic waves that travel at the speed of light. Light, radio, microwaves, X-rays and gamma rays are all electromagnetic radiation at different frequencies. Electromagnetism is responsible for almost all everyday forces except gravity.
+
+@topic Nuclear physics
+@cat sci
+@kw nuclear fission fusion radioactivity isotope
+@ph nuclear force|atomic nucleus
+The nucleus of an atom is held together by the strong nuclear force, which is far stronger than electromagnetism at short range but falls off quickly. Unstable nuclei decay by emitting particles or radiation. Fission splits heavy nuclei and releases energy used in reactors and weapons. Fusion joins light nuclei and powers the Sun; controlled fusion for power is still an engineering challenge. Isotopes of an element have the same number of protons but different numbers of neutrons.
+
+@topic Particle physics
+@cat sci
+@kw particle physics quark lepton boson standard model
+@ph standard model|higgs boson
+The Standard Model classifies fundamental particles into quarks, leptons, and force-carrying bosons. Quarks combine to make protons and neutrons. The electron is a lepton. The Higgs boson is linked to the mechanism that gives particles mass. The model is extremely successful but does not include gravity, dark matter, or neutrino masses in a complete way. Particle accelerators like the LHC smash particles at high energy to test the theory and search for new physics.
+
+@topic Optics
+@cat sci
+@kw optics light reflection refraction lens diffraction
+@ph geometric optics|wave optics
+Optics studies the behaviour of light. Reflection and refraction are described by simple geometric rules that let us design mirrors and lenses. Diffraction and interference show light’s wave nature. Polarization describes the orientation of the electric field. Modern optics includes lasers, fibre optics, adaptive optics for telescopes, and the quantum behaviour of single photons.
+
+@topic Acoustics
+@cat sci
+@kw acoustics sound wave frequency pitch resonance
+@ph sound wave|speed of sound
+Sound is a pressure wave travelling through a medium such as air, water or solid material. Frequency determines pitch; amplitude determines loudness. The speed of sound in air is about 343 m/s at room temperature. Resonance occurs when a system is driven at its natural frequency and the amplitude grows. Acoustics covers hearing, musical instruments, architectural design, sonar and noise control.
+
+@topic Fluid dynamics
+@cat sci
+@kw fluid dynamics viscosity turbulence bernoulli
+@ph navier stokes|bernoulli principle
+Fluids (liquids and gases) flow according to the Navier–Stokes equations, which are hard to solve exactly. Viscosity measures internal friction. Laminar flow is smooth; turbulence is chaotic and common at high speeds. Bernoulli’s principle relates speed and pressure in a flowing fluid and helps explain lift on wings. Weather, blood flow, aircraft design and ocean currents all depend on fluid dynamics.
+
+@topic Astrophysics
+@cat sci
+@kw astrophysics star galaxy black hole cosmology
+@ph stellar evolution|big bang
+Astrophysics applies physics to stars, galaxies and the universe. Stars form from collapsing gas clouds, fuse hydrogen into helium, and later may become white dwarfs, neutron stars or black holes. Galaxies contain billions of stars and large amounts of dark matter. The expansion of the universe, the cosmic microwave background, and the abundance of light elements support the Big Bang model. Dark energy appears to be accelerating the expansion.
+
+@topic Black holes
+@cat sci
+@kw black hole event horizon singularity hawking
+@ph event horizon|schwarzschild radius
+A black hole is a region where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. The size of the horizon for a non-rotating black hole is set by the Schwarzschild radius. At the centre is a singularity where classical physics breaks down. Hawking radiation suggests black holes can slowly evaporate via quantum effects. Supermassive black holes sit at the centres of most large galaxies, including our own.
+
+@topic Cosmology
+@cat sci
+@kw cosmology universe expansion dark matter dark energy
+@ph big bang|cosmic microwave background
+Cosmology studies the origin, structure and fate of the universe. Observations show the universe is expanding and that this expansion is accelerating. The cosmic microwave background is leftover radiation from when the universe became transparent about 380,000 years after the Big Bang. Ordinary matter is only a small fraction of the total; dark matter and dark energy dominate the energy budget. The flatness and uniformity of the universe are explained in part by a period of rapid early inflation.
+
+@topic Atomic structure
+@cat sci
+@kw atom electron proton neutron orbital shell
+@ph atomic model|electron cloud
+An atom has a tiny dense nucleus of protons and neutrons surrounded by a cloud of electrons. The number of protons defines the element. Electrons occupy orbitals with discrete energies; chemistry is largely the behaviour of the outermost electrons. Quantum mechanics replaced the old planetary picture with probability clouds. The size of an atom is set by the electron cloud, roughly 0.1 nanometres across.
+
+@topic Spectroscopy
+@cat sci
+@kw spectroscopy spectrum wavelength absorption emission
+@ph spectral line|emission spectrum
+Spectroscopy analyses light (or other radiation) split into its component wavelengths. Atoms and molecules absorb and emit light at characteristic frequencies, producing unique spectral fingerprints. This lets astronomers determine the composition and motion of distant stars and galaxies, and lets chemists identify substances in a lab. Doppler shifts in spectral lines reveal radial velocities.
+
+@topic Magnetism
+@cat sci
+@kw magnetism magnet magnetic field ferromagnetism
+@ph magnetic field|permanent magnet
+Magnetism arises from the motion of electric charges and from the intrinsic magnetic moments of particles such as electrons. Ferromagnetic materials like iron can hold a permanent magnetization because of aligned electron spins. The Earth’s magnetic field is generated by currents in the liquid outer core and shields us from much of the solar wind. Magnetic fields are used in motors, generators, data storage and medical imaging.
+
+@topic Superconductivity
+@cat sci
+@kw superconductivity zero resistance meissner effect
+@ph superconducting|critical temperature
+A superconductor carries electric current with zero resistance below a critical temperature. It also expels magnetic fields (the Meissner effect). Conventional superconductors are explained by Cooper pairs of electrons. High-temperature superconductors work at higher (but still cryogenic) temperatures and are not fully understood. Applications include MRI magnets, particle accelerators and experimental power cables.
+
+@topic Plasma physics
+@cat sci
+@kw plasma ionize fusion tokamak
+@ph plasma state|ionized gas
+Plasma is a state of matter in which a significant fraction of atoms are ionized, producing free electrons and ions. It responds strongly to electromagnetic fields. Stars, lightning, neon signs and the ionosphere are plasmas. Controlled fusion research uses magnetic confinement (tokamaks and stellarators) or inertial confinement to heat plasma to the temperatures needed for fusion.
+
+@topic Waves and oscillations
+@cat sci
+@kw wave oscillation frequency amplitude wavelength
+@ph simple harmonic motion|standing wave
+Many physical systems oscillate: pendulums, springs, atoms in a solid, electromagnetic fields. Simple harmonic motion is the ideal case of a restoring force proportional to displacement. Waves transport energy without transporting matter permanently. Interference, diffraction and standing waves appear when waves overlap. Understanding waves is central to sound, light, quantum mechanics and signal processing.
+
+@topic Chaos theory
+@cat sci
+@kw chaos nonlinear deterministic butterfly effect
+@ph chaotic system|sensitive dependence
+Chaos theory studies systems that are deterministic yet highly sensitive to initial conditions. Tiny differences grow exponentially, making long-term prediction impossible even though the rules are fixed. Weather, some fluid flows, and certain electronic circuits show chaotic behaviour. The “butterfly effect” is a popular name for this sensitive dependence. Chaos is distinct from pure randomness.
+
+@topic Entropy and information
+@cat sci
+@kw entropy information shannon boltzmann
+@ph information theory|thermodynamic entropy
+Entropy in thermodynamics measures the number of microscopic configurations consistent with a macroscopic state; higher entropy means more disorder or more ways to arrange the parts. Shannon entropy measures uncertainty or information content in a message. The two ideas are deeply connected: information processing has thermodynamic costs, and the second law can be understood in terms of information.

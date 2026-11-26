@@ -1,0 +1,247 @@
+# New topics (plain modern English; the voice engine adds the Shakespearean-Toronto dress)
+
+@topic Dark matter and dark energy
+@cat sci
+@kw dark matter dark energy galaxies rotation expansion universe invisible
+@ph dark matter|dark energy
+Dark matter is an invisible kind of matter that we detect only through its gravity. Galaxies spin too fast for their visible stars and gas to hold them together, and light bends around galaxy clusters more than visible mass explains. Dark energy is the name for whatever is making the expansion of the universe speed up. Together they make up roughly 95 percent of the universe's energy content, and nobody yet knows what either one actually is.
+
+@topic The speed of light
+@cat sci
+@kw light speed vacuum relativity constant photon fastest
+@ph speed of light|how fast is light
+Light travels through empty space at about 299,792 kilometres per second, which is roughly 300,000 kilometres per second. Nothing with mass can reach that speed, and it is the same for every observer, which is a cornerstone of special relativity. Light from the Sun takes about eight minutes to reach Earth. In water or glass light slows down, but it is still extremely fast.
+
+@topic Radioactivity and half-life
+@cat sci
+@kw radioactive decay half-life isotope alpha beta gamma radiation carbon dating
+@ph half life|half-life|radioactive decay|carbon dating
+Some atomic nuclei are unstable and release energy or particles as they decay into more stable ones. The half-life is the time it takes for half of a sample of a radioactive isotope to decay. After two half-lives a quarter remains, after three an eighth, and so on. Carbon-14 has a half-life of about 5,730 years, which is why it can date organic material up to roughly fifty thousand years old.
+
+@topic Density and buoyancy
+@cat sci
+@kw density buoyancy float sink archimedes displacement ship boat
+@ph why do things float|why do ships float|why do boats float|float in water|sink or float|archimedes principle
+Density is mass divided by volume. An object floats when it is less dense than the fluid it sits in, and sinks when it is denser. Archimedes' principle says the upward buoyant force equals the weight of the fluid the object pushes aside. Steel ships float because their hollow shape displaces a lot of water for their weight.
+
+@topic How rainbows form
+@cat sci
+@kw rainbow refraction raindrop dispersion spectrum colours sunlight
+@ph how do rainbows form|why do rainbows
+A rainbow forms when sunlight enters raindrops, bends, reflects off the back of the drop, and bends again as it leaves. Different colours bend by slightly different amounts, so white light spreads into a spectrum with red on the outside and violet on the inside. You see one when the Sun is behind you and rain is in front of you. The arc is a circle, and from the ground we usually see only the top part of it.
+
+@topic The northern lights
+@cat sci
+@kw aurora borealis northern lights solar wind magnetic field charged particles
+@ph northern lights|aurora borealis|aurora
+The northern lights happen when charged particles from the Sun, carried by the solar wind, are funnelled by Earth's magnetic field toward the poles. They crash into oxygen and nitrogen high in the atmosphere and make them glow, mostly green and sometimes red or purple. The best viewing in Canada is under dark skies in the north, and activity rises and falls with the Sun's roughly eleven-year cycle.
+
+@topic Antibiotics and resistance
+@cat sci
+@kw antibiotic resistance bacteria penicillin infection superbug
+@ph antibiotic resistance|do antibiotics work|antibiotics
+Antibiotics are medicines that kill bacteria or stop them from multiplying. They do nothing against viruses, so they do not help with colds or flu. When antibiotics are overused or not finished as prescribed, bacteria that survive can pass on resistance, which makes infections harder to treat. That is why doctors prescribe them only when needed.
+
+@topic The gut microbiome
+@cat sci
+@kw microbiome gut bacteria probiotics digestion intestine microbes
+@ph microbiome|gut bacteria|gut health
+Your digestive system is home to trillions of microbes, mostly bacteria, collectively called the gut microbiome. They help break down fibre, make some vitamins, train the immune system and crowd out harmful germs. Diet affects which microbes thrive, and a varied diet with plenty of fibre tends to support a more diverse community. Research is active and many popular claims about it are still unproven.
+
+@topic CRISPR and gene editing
+@cat sci
+@kw crispr cas9 gene editing genome dna cut guide rna
+@ph crispr|gene editing|gene editing technology
+CRISPR is a tool borrowed from bacteria that lets scientists cut DNA at a chosen spot. A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a cut, and the cell's repair process can then disable a gene or insert a new piece. It is used in research and in some approved therapies, for example for sickle cell disease. Editing embryos raises serious ethical questions and is tightly restricted in Canada.
+
+@topic Fossils and the fossil record
+@cat sci
+@kw fossil sediment dinosaur paleontology rock layers strata extinct
+@ph fossils|fossil record|how do fossils form
+Fossils are the preserved remains or traces of ancient life, usually formed when a buried organism is slowly replaced or filled in by minerals. They are found mostly in sedimentary rock, where older layers lie beneath younger ones. Dinosaur fossils are famous in Alberta, at places like Dinosaur Provincial Park and the Royal Tyrrell Museum in Drumheller. The record is incomplete, since most creatures never fossilise.
+
+@topic Earthquake magnitude and tsunamis
+@cat sci
+@kw earthquake magnitude richter tsunami seismic fault wave subduction
+@ph tsunami|earthquake magnitude|richter scale|magnitude scale
+Earthquake magnitude is measured on a logarithmic scale, so each whole number is about 32 times more energy than the one before it. Modern seismologists use the moment magnitude scale, which replaced the Richter scale for large events. Tsunamis are huge waves caused when an undersea quake, landslide or eruption suddenly moves a lot of water. The west coast of Canada sits near the Cascadia subduction zone, which can produce both.
+
+@topic Ocean acidification
+@cat sci
+@kw ocean acidification carbon dioxide coral shellfish ph seawater
+@ph ocean acidification|acidifying oceans
+The ocean absorbs about a quarter of the carbon dioxide people release. In seawater that carbon dioxide forms carbonic acid, which lowers the water's pH a little and reduces the carbonate that shellfish and corals need to build their shells and skeletons. The ocean is still slightly basic, so acidification means less basic rather than acidic. It is one reason cutting carbon emissions matters for marine life.
+
+@topic Superconductors
+@cat sci
+@kw superconductor superconductivity zero resistance cold magnet maglev mri
+@ph superconductor|superconductors|superconductivity
+A superconductor is a material that carries electric current with zero resistance below a certain critical temperature. It also pushes magnetic fields out, which lets a magnet hover above it. Most known superconductors work only at extremely low temperatures, though some ceramics work at higher ones. They are used in MRI machines, particle accelerators and some experimental maglev trains.
+
+@topic Mass versus weight
+@cat sci
+@kw mass weight newton kilogram gravity scale difference
+@ph mass versus weight|difference between mass and weight|mass and weight
+Mass is how much matter an object contains and does not change from place to place. Weight is the force of gravity pulling on that mass, so it does change. A person with a mass of 70 kilograms weighs about 686 newtons on Earth but only about a sixth of that on the Moon. Bathroom scales measure weight but are marked in kilograms for convenience.
+
+@topic Blockchain basics
+@cat tech
+@kw blockchain bitcoin ledger cryptocurrency hash block distributed mining
+@ph blockchain|how does bitcoin work|cryptocurrency
+A blockchain is a shared ledger copied across many computers, where records are grouped into blocks and each block includes a hash of the one before it. Changing an old record would change every hash after it, which makes tampering obvious. Bitcoin uses one so people can agree on who owns what without a central bank. Blockchains are slow and energy-hungry compared with ordinary databases, so they suit only some problems.
+
+@topic Wi-Fi and radio waves
+@cat tech
+@kw wifi wi-fi radio waves router wireless bluetooth frequency antenna
+@ph wifi|wi-fi|how does wifi work|radio waves
+Wi-Fi sends data as radio waves between your device and a router, mainly in the 2.4, 5 and 6 gigahertz bands. The router connects to the wider internet by cable. Higher frequencies carry more data but travel less far and pass through walls worse. Many devices share the airwaves, so crowded buildings can feel slow, and encryption such as WPA3 keeps others from reading your traffic.
+
+@topic Compilers and interpreters
+@cat tech
+@kw compiler interpreter source code machine code bytecode python c language
+@ph compiler|compilers|interpreter|compiled language
+A compiler translates a whole program written in a language like C or Rust into machine code ahead of time, so it runs directly on the processor. An interpreter reads and executes code step by step, as Python usually does. Many languages mix both by compiling to bytecode and running it in a virtual machine. Compiled programs tend to be faster, while interpreted ones are often quicker to write and test.
+
+@topic Binary and hexadecimal
+@cat tech
+@kw binary hexadecimal hex bits bytes base two number system
+@ph binary numbers|hexadecimal|how does binary work|number bases
+Computers store everything as binary, using only 0 and 1, because transistors have two reliable states. Each binary digit is a bit, and eight bits make a byte. Hexadecimal uses sixteen symbols, 0 to 9 and A to F, and is handy because one hex digit stands for exactly four bits. For example the binary number 1111 is 15 in decimal and F in hex.
+
+@topic Logic gates and boolean logic
+@cat tech
+@kw logic gate boolean and or not nand xor truth table circuit
+@ph logic gates|boolean logic|truth table
+Boolean logic works with true and false values. An AND gate outputs true only if both inputs are true, OR if either is true, and NOT flips its input. NAND and NOR gates are special because any other gate can be built from just one of them. Chaining millions of gates built from transistors is how processors do arithmetic and make decisions.
+
+@topic Floating-point numbers
+@cat tech
+@kw floating point float double precision rounding ieee 754 decimal error
+@ph floating point|float precision|why is 0.1 plus 0.2|0.1 plus 0.2|0.1 and 0.2|binary fraction
+Computers store most non-whole numbers as floating-point values, a binary form of scientific notation with limited precision. Many decimal fractions, such as 0.1, cannot be written exactly in binary, so small rounding errors appear. That is why 0.1 plus 0.2 often prints as 0.30000000000000004. For money, programmers usually use whole cents or a decimal type instead.
+
+@topic Unicode and text encoding
+@cat tech
+@kw unicode utf-8 ascii encoding characters emoji text bytes
+@ph unicode|utf-8|text encoding|ascii
+Computers store text as numbers. ASCII covers 128 characters of basic English. Unicode assigns a number to over a hundred thousand characters from nearly every writing system, plus emoji. UTF-8 is the most common way to store Unicode, using one byte for ASCII characters and up to four bytes for others, which keeps old English text compatible.
+
+@topic Quantum computing
+@cat tech
+@kw quantum computer qubit superposition entanglement quantum computing
+@ph quantum computing|quantum computer|qubit
+A quantum computer uses qubits, which can exist in a blend of 0 and 1 called superposition, and can be linked by entanglement. For certain problems, such as factoring large numbers or simulating molecules, quantum algorithms can be far faster than known classical ones. Today's machines are small and error-prone, and they are not general replacements for ordinary computers.
+
+@topic How touchscreens work
+@cat tech
+@kw touchscreen capacitive touch screen finger sensor phone display
+@ph touchscreen|touch screen|how do touchscreens work
+Most phone screens are capacitive. A grid of tiny electrodes under the glass holds a weak electric field, and your finger, which conducts electricity, disturbs that field where it touches. The phone's chip finds the spot from the change. That is why ordinary gloves do not work but special conductive ones do.
+
+@topic Solid-state drives
+@cat tech
+@kw ssd solid state drive flash nand storage hard disk hdd
+@ph ssd|solid state drive|ssd versus hard drive
+A solid-state drive stores data in flash memory chips with no moving parts, while a hard disk drive uses spinning magnetic platters and a moving head. SSDs are much faster, quieter and more shock-resistant. Hard drives usually cost less per terabyte, so they are still used for bulk storage and backups.
+
+@topic Virtual machines and containers
+@cat tech
+@kw virtual machine container docker hypervisor vm isolation kubernetes
+@ph virtual machine|containers|docker
+A virtual machine imitates a whole computer, including its own operating system, running on top of a hypervisor. A container shares the host's kernel and packages only an app and its dependencies, so it starts faster and uses less memory. Tools like Docker make it easy to run the same software the same way on any machine.
+
+@topic Electric vehicles
+@cat tech
+@kw electric vehicle ev car battery charging range regenerative braking
+@ph electric vehicles|electric car|ev charging
+An electric vehicle uses a battery pack to power one or more electric motors instead of burning fuel. Motors deliver full torque instantly and are far more efficient than engines. Regenerative braking recovers some energy when slowing down. Cold weather reduces range noticeably because batteries are less efficient and the cabin needs heating, which matters in Canadian winters.
+
+@topic Solar panels
+@cat tech
+@kw solar panel photovoltaic cell sunlight silicon inverter renewable energy
+@ph solar panels|solar power|photovoltaic
+A solar panel is made of photovoltaic cells, usually silicon. When sunlight hits a cell it knocks electrons loose and creates a direct current. An inverter converts that to the alternating current used in homes. Panels still produce power in cold weather and can work very well in cold, sunny conditions, though snow cover and short winter days reduce output.
+
+@topic Wind turbines
+@cat tech
+@kw wind turbine blades generator nacelle renewable energy capacity farm
+@ph wind turbines|wind power|wind energy
+A wind turbine turns the motion of wind into electricity. Wind spins the blades, which turn a shaft connected to a generator, usually through a gearbox. Power rises with the cube of wind speed, so a small increase in wind makes a large difference. Southern Alberta and Ontario both have many wind farms.
+
+@topic How a refrigerator works
+@cat tech
+@kw refrigerator fridge refrigerant compressor condenser evaporator cooling heat pump
+@ph how does a refrigerator work|how do refrigerators work|fridge
+A refrigerator moves heat out of the box rather than creating cold. A compressor squeezes a refrigerant gas, which gets hot and releases heat through coils at the back. It then expands and cools sharply in the coils inside, soaking up heat from the food. The cycle repeats, and air conditioners and heat pumps work on the same principle.
+
+@topic The Fibonacci sequence and the golden ratio
+@cat math
+@kw fibonacci golden ratio sequence spiral phi nature
+@ph fibonacci|golden ratio|fibonacci sequence
+The Fibonacci sequence starts 0, 1, 1, 2, 3, 5, 8, 13, and each number is the sum of the two before it. The ratio of neighbouring terms approaches about 1.618, the golden ratio. Fibonacci numbers do show up in some plants, such as the spiral counts of sunflower seeds and pinecones, though many popular claims about the golden ratio in art are exaggerated.
+
+@topic Geometry: area and volume
+@cat math
+@kw geometry area volume perimeter circle triangle rectangle sphere cylinder pi
+@ph area and volume|area of a circle|volume of a sphere|geometry formulas
+Area measures flat space and volume measures 3D space. A rectangle has area length times width, a triangle half base times height, and a circle pi times radius squared. A box has volume length times width times height, a cylinder pi times radius squared times height, and a sphere four thirds times pi times radius cubed. Area is in square units and volume in cubic units.
+
+@topic Set theory basics
+@cat math
+@kw set theory union intersection subset venn diagram element empty set
+@ph set theory|venn diagram|union and intersection
+A set is a collection of distinct things. The union of two sets contains everything in either, the intersection contains only what is in both, and a subset is a set whose elements all belong to a larger one. Venn diagrams draw these relationships as overlapping circles. Set theory is a foundation for much of modern mathematics.
+
+@topic Graph theory
+@cat math
+@kw graph theory vertices edges nodes network shortest path bridges konigsberg
+@ph graph theory|shortest path|seven bridges
+In graph theory, a graph is a set of nodes joined by edges, and it can model road maps, social networks and computer networks. Euler founded the subject in 1736 by showing it was impossible to cross all seven bridges of Konigsberg exactly once. Algorithms like Dijkstra's find shortest routes, which is how mapping apps pick directions.
+
+@topic The Monty Hall problem
+@cat math
+@kw monty hall problem probability switch doors game show goat counterintuitive
+@ph monty hall|monty hall problem
+You pick one of three doors, one hiding a car and two hiding goats. The host, who knows where the car is, opens another door to reveal a goat and offers you a swap. Switching wins two thirds of the time, because your first pick was right only one third of the time and the host's choice carries information. Most people think it is fifty-fifty, which is why the puzzle is famous.
+
+@topic Zero and infinity
+@cat math
+@kw zero infinity infinite divide by zero limit countable uncountable cantor
+@ph divide by zero|what is infinity|zero and infinity
+Dividing by zero is undefined, because no number multiplied by zero gives a non-zero answer. Infinity is not an ordinary number but an idea of endlessness, and mathematicians show there are different sizes of it. The whole numbers and the even numbers are the same size of infinity, while the real numbers are provably a bigger one, as Georg Cantor showed.
+
+@topic The Cold War
+@cat hist
+@kw cold war soviet union usa nuclear arms race berlin wall iron curtain
+@ph cold war|the cold war
+The Cold War was a rivalry between the United States and the Soviet Union and their allies from about 1947 to 1991. It was fought through arms races, spying, proxy wars and propaganda rather than direct fighting between the superpowers. Moments like the Berlin Blockade, the Cuban Missile Crisis and the fall of the Berlin Wall in 1989 defined it. Canada was a member of NATO and watched the northern skies through NORAD.
+
+@topic The Black Death
+@cat hist
+@kw black death plague bubonic medieval europe fleas yersinia pandemic
+@ph black death|bubonic plague|the plague
+The Black Death was a plague pandemic that swept through Europe, Asia and North Africa in the 1340s and killed an estimated third or more of Europe's population. It was caused by the bacterium Yersinia pestis, spread by fleas on rats and also person to person. It transformed European society, with labour shortages that raised wages and weakened feudal ties.
+
+@topic The Silk Road
+@cat hist
+@kw silk road trade routes china rome merchants caravans central asia
+@ph silk road|the silk road
+The Silk Road was a network of overland and sea trade routes linking China with Central Asia, India, the Middle East and Europe for over a thousand years. Silk, spices, paper and ideas travelled along it, and so did diseases and religions. No single merchant travelled the whole route, as goods passed hand to hand through many traders.
+
+@topic The printing press
+@cat hist
+@kw printing press gutenberg movable type books literacy reformation
+@ph printing press|gutenberg
+Around 1450 Johannes Gutenberg developed a movable-type printing press in Germany. It made books far cheaper and faster to produce than hand copying, and helped spread literacy, scientific ideas and the Reformation. It is often counted among the most important inventions in history because it changed how information moves.
+
+@topic Ancient Egypt
+@cat hist
+@kw ancient egypt pharaoh pyramid nile hieroglyphs mummy giza
+@ph ancient egypt|pyramids|pharaohs
+Ancient Egyptian civilization grew along the Nile for about three thousand years, ruled by pharaohs. The Great Pyramid of Giza was built about 4,500 years ago as a tomb for Khufu. Egyptians developed hieroglyphic writing, a 365-day calendar and advanced medicine and masonry. The Nile's yearly flood made farming reliable and shaped their culture.
+
+@topic The Magna Carta
+@cat hist
+@kw magna carta 1215 king john england rights law barons
+@ph magna carta
+The Magna Carta was a charter that English barons forced King John to seal in 1215. It said that even the king was bound by law and promised protection from arbitrary punishment, ideas that echo through later legal traditions including Canada's. Most of its original clauses were soon changed or dropped, but it became a lasting symbol of limits on power.

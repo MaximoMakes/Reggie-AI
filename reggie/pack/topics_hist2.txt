@@ -1,0 +1,119 @@
+@topic Roman Empire
+@cat hist
+@kw rome roman empire caesar augustus
+@ph roman empire|fall of rome
+The Roman Empire grew from a city-state on the Italian peninsula into a Mediterranean superpower. The Republic gave way to imperial rule under Augustus. Romans built roads, aqueducts, cities and a legal system that influenced later Europe. Latin spread widely. The western empire fragmented in the 5th century CE under pressure from internal problems and external migrations; the eastern half continued as Byzantium for nearly a thousand years more.
+
+@topic Ancient Greece
+@cat hist
+@kw greece athens sparta democracy philosophy
+@ph classical greece|athenian democracy
+Ancient Greece produced city-states (poleis) with varied governments. Athens developed a form of direct democracy and became a centre of philosophy, drama and art. Sparta was a militaristic oligarchy. Greek thought, especially that of Socrates, Plato and Aristotle, shaped Western philosophy. The conquests of Alexander the Great spread Greek culture across a vast area (Hellenistic period).
+
+@topic Medieval Europe
+@cat hist
+@kw medieval middle ages feudalism crusades
+@ph middle ages|feudal system
+The Middle Ages in Europe stretched roughly from the fall of the western Roman Empire to the Renaissance. Feudalism organised land, military service and loyalty. The Catholic Church was a dominant institution. Crusades were military campaigns to the eastern Mediterranean. Cathedrals, universities and the gradual recovery of classical learning marked the later medieval period. The Black Death killed a large fraction of the population in the 14th century.
+
+@topic Renaissance
+@cat hist
+@kw renaissance florence humanism leonardo michelangelo
+@ph italian renaissance|humanism
+The Renaissance began in Italian city-states and spread across Europe. It revived interest in classical Greek and Roman learning, art and architecture. Humanism emphasised human potential and achievement. Artists such as Leonardo da Vinci, Michelangelo and Raphael produced enduring works. The printing press accelerated the spread of ideas. The period laid groundwork for the Scientific Revolution and modern Europe.
+
+@topic Industrial Revolution
+@cat hist
+@kw industrial revolution steam factory coal
+@ph industrial revolution|steam engine
+The Industrial Revolution began in Britain in the late 18th century and transformed economies and societies. Steam power, mechanised textile production, coal and iron underpinned rapid growth. Factories concentrated workers in cities. Living conditions were often harsh, but productivity and eventually living standards rose. The revolution spread to Europe, North America and beyond, reshaping the modern world.
+
+@topic World War I
+@cat hist
+@kw world war one trench alliance armistice
+@ph first world war|great war
+World War I (1914–1918) began after the assassination of Archduke Franz Ferdinand and entangled the major European powers through alliances. Trench warfare on the Western Front produced enormous casualties. New weapons included machine guns, poison gas, tanks and aircraft. The war ended with the armistice of November 1918 and the Treaty of Versailles. It redrew maps, toppled empires and set conditions that contributed to World War II.
+
+@topic World War II
+@cat hist
+@kw world war two hitler holocaust allied axis
+@ph second world war|nazi germany
+World War II (1939–1945) was the deadliest conflict in history. Nazi Germany, Fascist Italy and Imperial Japan formed the Axis; the Allies included Britain, the Soviet Union, the United States and many others. The Holocaust murdered six million Jews and millions of others. The war ended in Europe with Germany’s surrender in May 1945 and in Asia after the atomic bombings of Hiroshima and Nagasaki and Japan’s surrender. The United Nations was founded in its aftermath.
+
+@topic Cold War
+@cat hist
+@kw cold war soviet union nato nuclear
+@ph cold war|iron curtain
+The Cold War was a prolonged geopolitical struggle between the United States and its allies and the Soviet Union and its allies, lasting roughly from 1947 to 1991. It involved nuclear arms races, proxy wars, espionage and ideological competition, but not direct full-scale war between the superpowers. The Berlin Wall symbolised the division of Europe. The Soviet Union dissolved in 1991, ending the Cold War.
+
+@topic French Revolution
+@cat hist
+@kw french revolution bastille louis xvi napoleon
+@ph french revolution|reign of terror
+The French Revolution began in 1789 with financial crisis, social inequality and Enlightenment ideas. The Bastille was stormed, the monarchy was overthrown, and a republic was declared. The Reign of Terror executed many perceived enemies. Napoleon Bonaparte later rose to power, spreading some revolutionary ideas through conquest while establishing authoritarian rule. The revolution transformed France and influenced politics worldwide.
+
+@topic American Revolution
+@cat hist
+@kw american revolution independence washington
+@ph american war of independence|declaration of independence
+The American Revolution (1775–1783) was the war in which thirteen British colonies in North America won independence. Taxation without representation, Enlightenment ideas and colonial self-government fuelled the conflict. The Declaration of Independence (1776) articulated principles of natural rights and consent of the governed. Victory with French assistance led to the United States Constitution and a federal republic.
+
+@topic British Empire
+@cat hist
+@kw british empire colony imperialism
+@ph british empire|imperialism
+The British Empire was the largest empire in history, spanning territories on every inhabited continent. It grew through trade, settlement, conquest and naval power. The empire spread the English language, common law and parliamentary institutions, while also exploiting resources and peoples. Decolonisation accelerated after World War II. Its legacy remains visible in language, law, borders and cultural ties.
+
+@topic Ottoman Empire
+@cat hist
+@kw ottoman empire istanbul turkey
+@ph ottoman empire|sultan
+The Ottoman Empire lasted from the late 13th century until 1922. It controlled much of the eastern Mediterranean, the Balkans, the Middle East and North Africa at its height. Constantinople (Istanbul) became its capital after 1453. The empire was a major Islamic power and a key player in European politics. It declined relative to industrialising Europe and was dismantled after World War I, giving rise to modern Turkey and other states.
+
+@topic Chinese dynasties
+@cat hist
+@kw china dynasty ming qing han
+@ph chinese empire|imperial china
+China was ruled by successive dynasties for over two millennia. The Han, Tang, Song, Ming and Qing are among the best known. Imperial China developed bureaucracy based on Confucian examinations, advanced technology, and a strong cultural identity. The last dynasty, the Qing, fell in 1912. Continuity of writing, institutions and civilisation is a striking feature of Chinese history.
+
+@topic Mongol Empire
+@cat hist
+@kw mongol genghis khan empire steppe
+@ph mongol empire|genghis khan
+The Mongol Empire, founded by Genghis Khan in the early 13th century, became the largest contiguous land empire in history. Mongol armies conquered vast areas of Asia and Eastern Europe using mobility, discipline and psychological warfare. The empire facilitated trade and cultural exchange across Eurasia (Pax Mongolica) but also caused enormous destruction. It fragmented into successor khanates.
+
+@topic Age of Exploration
+@cat hist
+@kw exploration columbus magellan spice
+@ph age of discovery|european exploration
+From the 15th century, European powers explored and later colonised large parts of the world. Advances in navigation, shipbuilding and cartography enabled long ocean voyages. The search for trade routes to Asia, gold and glory drove expansion. Contact with the Americas, Africa and Asia had profound demographic, economic and cultural consequences, including the Columbian Exchange and the Atlantic slave trade.
+
+@topic Scientific Revolution
+@cat hist
+@kw scientific revolution galileo newton copernicus
+@ph scientific revolution|empirical method
+The Scientific Revolution (roughly 16th–18th centuries) transformed the understanding of nature. Copernicus proposed a heliocentric model; Galileo made telescopic observations and defended mathematical physics; Newton formulated laws of motion and universal gravitation. Emphasis on observation, experiment and mathematics replaced reliance on ancient authority. This shift underpins modern science.
+
+@topic Enlightenment
+@cat hist
+@kw enlightenment reason voltaire locke
+@ph age of enlightenment|philosophes
+The Enlightenment was an intellectual movement emphasising reason, individual rights, and progress. Thinkers such as Locke, Voltaire, Montesquieu and Rousseau challenged absolute monarchy and traditional religion. Ideas of liberty, equality and separation of powers influenced the American and French revolutions and modern democratic thought. Empiricism and scientific method were highly valued.
+
+@topic Decolonisation
+@cat hist
+@kw decolonisation independence colony africa asia
+@ph decolonization|end of empire
+After World War II, European colonial empires largely dissolved. India gained independence in 1947; many African and Asian colonies followed in the 1950s–1970s. Nationalist movements, economic costs of empire, and changing international norms drove the process. New states faced challenges of nation-building, economic development and Cold War pressures. Borders drawn by colonial powers still shape conflicts today.
+
+@topic History of Canada
+@cat hist
+@kw canada confederation indigenous
+@ph canadian history|confederation
+The land that is now Canada was home to Indigenous peoples for thousands of years before European contact. French and British colonisation competed until Britain prevailed. Confederation in 1867 created the Dominion of Canada. Expansion westward, railway building, immigration, and relations with Indigenous nations shaped the country. Canada evolved from a British dominion into a fully sovereign, bilingual, multicultural federation.
+
+@topic Indigenous history of the Americas
+@cat hist
+@kw indigenous native first nations inuit
+@ph indigenous peoples|first nations
+Indigenous peoples of the Americas developed diverse societies long before European arrival: complex agricultural civilisations in Mesoamerica and the Andes, sophisticated cultures across North America, and many others. European contact brought disease, displacement, trade and conflict. In Canada, First Nations, Inuit and Métis histories are central to the country’s past and present. Treaties, residential schools and ongoing efforts toward reconciliation are part of that story.

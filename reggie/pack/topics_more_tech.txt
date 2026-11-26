@@ -1,0 +1,59 @@
+@topic Large language models
+@cat tech
+@kw large language model llm transformer gpt
+@ph large language model|transformer model
+Large language models are neural networks trained on vast text to predict the next token. The transformer architecture uses self-attention so every token can relate to every other in the context window. Models are first pretrained, then often fine-tuned or aligned with human feedback. They can write, summarise and answer questions but also hallucinate false facts. Compute, data quality and evaluation remain central research topics. Reggie himself is not an LLM; he classifies and composes from a fixed offline pack.
+
+@topic Git version control deep
+@cat tech
+@kw git commit branch merge rebase
+@ph git branch|git merge
+Git is a distributed version control system. A commit snapshots the project; a branch is a movable pointer to a commit. Merging combines histories; rebasing replays commits on another base for a linear history. The staging area lets you craft commits carefully. Remote repositories (origin) enable collaboration. Useful habits: small commits, clear messages, and pulling before pushing.
+
+@topic SQL basics
+@cat tech
+@kw sql select join primary key
+@ph sql join|select query
+SQL is the standard language for relational databases. SELECT retrieves rows; WHERE filters; JOIN combines tables on keys. PRIMARY KEY uniquely identifies a row; FOREIGN KEY links tables. Indexes speed lookups at some write cost. Transactions group statements so they all succeed or all fail (ACID). Knowing basic SELECT/JOIN/GROUP BY covers a large fraction of everyday data work.
+
+@topic HTTP and the web
+@cat tech
+@kw http https request response status code
+@ph http status code|https
+HTTP is the application protocol of the Web. A client sends a request (method, path, headers, optional body); the server returns a status code and response. Common methods are GET, POST, PUT, DELETE. Status 200 means OK; 404 not found; 500 server error. HTTPS wraps HTTP in TLS for confidentiality and integrity. Cookies and tokens carry session state; caching and CDNs speed delivery.
+
+@topic Operating systems deep
+@cat tech
+@kw operating system process thread virtual memory
+@ph virtual memory|process scheduling
+An operating system manages hardware and provides processes, files, and devices to programs. A process is a running program with its own address space; threads share that space. Virtual memory maps virtual addresses to physical pages so each process believes it has a large contiguous memory. Schedulers decide which thread runs on which CPU. Drivers talk to hardware; system calls are the controlled entry points from user code.
+
+@topic Cybersecurity basics deep
+@cat tech
+@kw phishing malware encryption authentication 2fa
+@ph two factor authentication|phishing attack
+Cybersecurity protects systems and data against attack. Phishing tricks people into revealing secrets or running malware. Encryption protects confidentiality; authentication verifies identity; integrity checks detect tampering. Multi-factor authentication combines something you know, have or are. Patching, least privilege and backups limit damage. No system is perfectly safe; risk management balances cost and residual risk.
+
+@topic Machine learning deep
+@cat tech
+@kw machine learning supervised unsupervised overfitting
+@ph supervised learning
+Machine learning fits models to data so they generalise to new examples. Supervised learning predicts labels from features; unsupervised learning finds structure without labels; reinforcement learning learns from rewards. Overfitting means memorising the training set and failing on new data—regularisation and validation sets combat it. Features, data quality and evaluation metrics often matter more than chasing the newest algorithm.
+
+@topic Cloud computing deep
+@cat tech
+@kw cloud iaas paas saas region availability
+@ph infrastructure as a service|cloud region
+Cloud providers rent compute, storage and services over the network. IaaS offers virtual machines; PaaS managed runtimes; SaaS full applications. Regions and availability zones spread risk of outage. Elastic scaling matches capacity to load; you still design for failure. Cost control, security configuration and data residency are the customer’s responsibility even when infrastructure is rented.
+
+@topic Data structures
+@cat tech
+@kw data structure array list hash map tree
+@ph hash map|binary tree
+Data structures organise data for efficient operations. Arrays offer constant-time index access; linked lists easy insert/delete at known nodes; hash maps average constant-time key lookup; trees and heaps support ordered operations; graphs model networks. Choosing the right structure often dominates performance. Big-O notation describes how time and space grow with input size.
+
+@topic APIs and REST
+@cat tech
+@kw api rest endpoint json
+@ph rest api|json api
+An API is a contract for one program to use another. REST-style HTTP APIs expose resources as URLs and use methods and status codes idiomatically. JSON is a common body format. Versioning, authentication and rate limits make public APIs operable at scale. Good APIs are consistent, documented and boring in the best sense.

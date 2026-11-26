@@ -1,0 +1,83 @@
+# can topics (converted from the web version)
+
+@topic The TTC
+@kw ttc subway streetcar presto toronto transit line 2 1 bus
+@ph toronto transit|ttc lines|ttc subway|ttc|subway|streetcar
+The Toronto Transit Commission operates Toronto’s subway, streetcar and bus network. Its subway includes Line 1 Yonge–University and Line 2 Bloor–Danforth, with additional lines and extensions evolving over time. Routes, fares, service and construction change, so this offline guide cannot confirm live arrivals or current disruptions. Consult the TTC’s official service information before travelling.
+
+@topic The CN Tower
+@kw 
+@ph cn tower
+The CN Tower is Toronto’s landmark, finished in 1976 and about 553 metres tall. It was the world’s tallest free-standin’ structure for over thirty years. Glass-floor lifts take visitors up, and the EdgeWalk lets the brave stroll outside the ledge. It exists mainly for broadcastin’ and tourism, dun know.
+
+@topic Maple syrup
+@kw syrup
+@ph maple syrup
+Maple syrup is made by boilin’ the sap of sugar maple trees; it takes roughly 40 litres of sap to make 1 litre of syrup. Sap runs in late winter and early spring, when nights freeze and days thaw. Most of the world’s supply comes from Quebec, eh.
+
+@topic The history of Canada
+@kw canada history confederation 1867 indigenous colonialism dominion
+@ph canadian confederation|history of canada|confederation of canada
+Canada became a Dominion through Confederation on 1 July 1867, when Ontario, Quebec, Nova Scotia and New Brunswick joined. Confederation was a political process shaped by colonial governments and economic and security concerns; it did not create the country from empty land. Indigenous peoples and their nations had lived across these territories since long before European colonization, and the effects of colonial policies continue today.
+
+@topic Treaties and Indigenous peoples in Canada
+@kw indigenous first nations inuit métis treaties numbered canada
+@ph numbered treaties|treaty rights|indigenous treaties
+Treaties in Canada are agreements between Indigenous nations and the Crown, with distinct histories, wording and interpretations. The Numbered Treaties were made mainly between 1871 and 1921 across much of the Prairies and other regions. First Nations, Inuit and Métis are distinct Indigenous peoples; Métis identity and rights have their own histories and legal contexts. A treaty should be understood through its text, oral histories and the perspectives of the nations involved—not as a generic land sale.
+
+@topic Alberta: geography and climate
+@kw alberta geography prairies rocky mountains foothills climate chinook
+@ph alberta|chinook winds|alberta geography
+Alberta is a western Canadian province bordered by British Columbia, Saskatchewan, the Northwest Territories and the U.S. state of Montana. Its landscapes include the Rocky Mountains, foothills, parkland and prairie. The south is generally drier than the north. Chinook winds are warm, dry downslope winds that can raise temperatures quickly along the eastern Rockies. Edmonton lies in central Alberta, on the North Saskatchewan River.
+
+@topic Canadian government and parliament
+@kw canada government parliament federal provincial senate house commons prime minister
+@ph canadian government|how does parliament work|house of commons canada
+Canada is a constitutional monarchy and parliamentary democracy with federal, provincial or territorial, and municipal levels of government. The federal Parliament consists of the Crown, the elected House of Commons and the appointed Senate. The prime minister leads the government and normally sits in the Commons. Provinces have their own legislatures and premiers; municipalities exercise powers assigned by provincial law.
+
+@topic Toronto's history
+@kw toronto history york city 1834 indigenous mississaugas
+@ph history of toronto|toronto was called york
+Toronto’s history long predates the city’s incorporation. The area is part of the traditional territories of many Indigenous peoples, including the Mississaugas of the Credit. The British established the town of York in 1793; it was renamed and incorporated as Toronto in 1834. Toronto grew through immigration, industry, annexation and its role as a major Canadian economic and cultural centre.
+
+@topic The Canadian provinces and territories
+@kw canada provinces territories capitals ottawa edmonton
+@ph provinces and territories|canadian provinces|capital of alberta
+Canada has ten provinces and three territories. The provinces are Newfoundland and Labrador (St. John’s), Prince Edward Island (Charlottetown), Nova Scotia (Halifax), New Brunswick (Fredericton), Quebec (Quebec City), Ontario (Toronto), Manitoba (Winnipeg), Saskatchewan (Regina), Alberta (Edmonton) and British Columbia (Victoria). The territories are Yukon (Whitehorse), Northwest Territories (Yellowknife) and Nunavut (Iqaluit). Canada’s national capital is Ottawa.
+
+@topic Democracy and political systems
+@kw democracy republic authoritarianism parliamentary presidential government
+Democracy is a system in which political authority is accountable to the people, commonly through elections and rights protections. Parliamentary systems draw the executive from the legislature; presidential systems elect an executive separately. A republic is not automatically democratic, and democracies vary in electoral rules, federalism, institutions and protections for minorities. Labels alone do not describe how power works in practice.
+
+@topic Economics: monetary policy
+@kw monetary policy central bank interest rates inflation of canada
+Monetary policy is how a central bank influences financial conditions, often by setting a policy interest rate and managing liquidity. Higher rates tend to make borrowing more expensive and can reduce demand and inflation pressure, though effects arrive with lags and uncertainty. The Bank of Canada conducts monetary policy for Canada with an inflation target agreed with the federal government.
+
+@topic Indigenous peoples of the Canadian Prairies
+@kw first nations plains cree blackfoot dene métis alberta history
+The Canadian Prairies are home to many distinct Indigenous nations, including Cree, Blackfoot Confederacy nations, Dene, Nakoda and Saulteaux peoples, as well as Métis communities. Their histories, languages, laws and relationships to land are diverse and continue today. Colonial settlement, treaties, the reserve system, residential schools and resource development profoundly affected communities; Indigenous perspectives and sources are essential to understanding this history.
+
+@topic Treaty 6
+@kw treaty 6 alberta saskatchewan first nations 1876
+Treaty 6 was signed in 1876 by the Crown and many First Nations in what is now central Alberta and Saskatchewan, with adhesions and distinct community histories. Its terms included reserve lands, annuities and promises concerning assistance and other matters; oral understandings and Crown interpretations have not always aligned. Treaty relationships remain living obligations, and local First Nations are authoritative sources on their histories and interpretations.
+
+@topic Edmonton's history
+@kw edmonton history alberta fort north saskatchewan river
+Edmonton developed around the North Saskatchewan River and the fur-trade post known as Fort Edmonton. It became Alberta’s capital when the province was created in 1905. Its growth was shaped by railways, government, oil and gas, immigration, education and regional commerce. The city is also located within Indigenous territories and treaty relationships, including Treaty 6 territory.
+
+@topic The Canadian Charter of Rights and Freedoms
+@kw canadian charter rights freedoms constitution 1982 section 1
+The Canadian Charter of Rights and Freedoms is part of the Constitution Act, 1982. It protects fundamental freedoms, democratic rights, mobility rights, legal rights, equality rights and language rights. Section 1 allows reasonable limits demonstrably justified in a free and democratic society; section 33 permits a legislature to override certain Charter rights for renewable five-year periods. Courts interpret and apply the Charter.
+
+@topic How Canadian elections work
+@kw canada federal election first past the post riding mp
+In Canadian federal elections, voters in each electoral district, or riding, choose a Member of Parliament. The candidate with the most votes wins the seat under the first-past-the-post system; a party’s ability to govern depends on its seats in the House of Commons. A majority government holds more than half the seats; a minority government must maintain the confidence of the House.
+
+@topic Canadian Indigenous legal orders
+@kw indigenous law legal orders canada first nations sovereignty
+Indigenous legal orders are systems of law, governance, responsibilities and dispute resolution rooted in distinct Indigenous nations and their histories. They are not interchangeable with Canadian state law and are not merely cultural customs. Their relationships with Canadian constitutional law, treaties and courts are complex and evolving. Understanding them requires engaging with the specific nation’s laws and authoritative voices.
+
+@topic Canadian federalism
+@kw canadian federalism division powers constitution provinces
+Canadian federalism divides legislative authority between federal and provincial governments under the Constitution. Federal responsibilities include areas such as national defence and criminal law; provinces have authority over areas such as education, hospitals and property and civil rights, subject to constitutional details. Some policy areas overlap. Municipalities are created and governed under provincial law.
+

@@ -1,0 +1,119 @@
+@topic Compound interest
+@cat life
+@kw compound interest savings investment growth
+@ph compound interest|interest compounding
+Compound interest is interest earned on both the original principal and on previously accumulated interest. Over long periods it produces accelerating growth. Starting early and contributing regularly matter more than perfect timing for most people. High fees and high interest debt work in the opposite direction. The rule of 72 roughly estimates doubling time.
+
+@topic Budgeting
+@cat life
+@kw budget spending income saving
+@ph personal budget|household budget
+A budget plans how income will be allocated to needs, wants and savings. Tracking actual spending reveals gaps between intention and behaviour. Emergency funds reduce the need for high-interest debt when surprises occur. Automation (scheduled transfers) helps consistency. Tools range from simple spreadsheets to apps; the best system is one you will use.
+
+@topic Debt management
+@cat life
+@kw debt interest credit card loan
+@ph debt management|consumer debt
+Debt can be useful (education, productive assets) or damaging (high-interest consumer debt that funds consumption). Interest rate, term and whether the debt is secured matter. Paying high-interest balances first usually minimises total cost. Credit scores reflect payment history and utilisation. Seeking advice early prevents problems from compounding.
+
+@topic Investing basics
+@cat life
+@kw investing stock bond index risk
+@ph investing basics|index fund
+Investing deploys money with the expectation of future return. Stocks offer ownership and higher expected long-term returns with volatility; bonds are loans with generally lower returns and lower volatility. Diversification reduces the impact of any single holding. Low-cost index funds are a common recommendation for long-term investors. Past performance does not guarantee future results.
+
+@topic Insurance basics
+@cat life
+@kw insurance risk premium coverage
+@ph insurance|risk transfer
+Insurance transfers the financial risk of specified events (accident, illness, death, property damage) to an insurer in exchange for premiums. The goal is to protect against losses you could not easily bear yourself. Over-insuring small risks and under-insuring large ones are common mistakes. Reading policy terms matters.
+
+@topic Career skills
+@cat life
+@kw career skill learning network
+@ph career development|professional skills
+Career growth depends on skills that remain valuable as technology and markets change. Communication, problem-solving, learning agility and reliability are widely useful. Networks open opportunities. Feedback and deliberate practice improve performance. Changing jobs or fields is common; transferable skills ease transitions.
+
+@topic Time management
+@cat life
+@kw time management priority focus procrastination
+@ph time management|productivity
+Time management is prioritising work that matters and protecting attention for it. Lists, calendars and time blocks help; the real constraint is often energy and focus rather than hours. Procrastination is frequently emotional avoidance, not laziness. Saying no to lower-value demands creates space for higher-value ones.
+
+@topic Communication skills
+@cat life
+@kw communication listening feedback conflict
+@ph communication skills|active listening
+Clear communication reduces friction at work and in relationships. Active listening seeks to understand before responding. Specific, behavioural feedback is more useful than vague praise or criticism. In conflict, separating interests from positions opens options. Written communication benefits from brevity and structure.
+
+@topic Decision making
+@cat life
+@kw decision bias uncertainty tradeoff
+@ph decision making|cognitive bias
+Good decisions weigh options under uncertainty and recognise trade-offs. Cognitive biases (confirmation bias, sunk-cost fallacy, overconfidence) systematically distort judgement. Seeking disconfirming evidence and considering the opposite improve calibration. Not every decision deserves equal analysis; reversible ones can be made faster.
+
+@topic Habits
+@cat life
+@kw habit routine cue reward
+@ph habit formation|behavioural habit
+Habits are automatic responses triggered by cues. Building good habits and breaking bad ones is often more effective than relying on willpower alone. Small consistent actions compound. Environment design (making good cues obvious and bad cues harder) supports change. Identity-based habits (“I am someone who…”) can reinforce behaviour.
+
+@topic Stress management
+@cat life
+@kw stress anxiety coping recovery
+@ph stress management|stress reduction
+Stress is the body’s response to demands; chronic stress harms health and judgement. Coping strategies include physical activity, social support, sleep, problem-solving and, when needed, professional help. Recovery periods are not optional for sustained performance. Distinguishing controllable from uncontrollable stressors focuses effort usefully.
+
+@topic Relationship basics
+@cat life
+@kw relationship trust communication boundary
+@ph healthy relationship|relationship skills
+Healthy relationships rest on trust, mutual respect, communication and appropriate boundaries. Conflict is normal; repair after rupture matters. Attachment patterns formed early can influence adult relationships but are not destiny. Supportive relationships are among the strongest predictors of wellbeing across the lifespan.
+
+@topic Learning how to learn
+@cat life
+@kw learning memory practice retrieval
+@ph learning strategies|spaced practice
+Effective learning uses retrieval practice, spaced repetition and interleaving rather than passive rereading. Sleep consolidates memory. Explaining ideas to others (or to yourself) reveals gaps. Desirable difficulties—challenges that feel harder but produce stronger learning—outperform easy fluency. Motivation and clear goals sustain effort.
+
+@topic Critical media consumption
+@cat life
+@kw media literacy bias source verification
+@ph media literacy|source evaluation
+Media literacy is the ability to evaluate information sources and claims. Check provenance, evidence, and whether the outlet corrects errors. Emotional language and outrage often signal persuasion rather than information. Correlation is not causation; anecdotes are not data. Slowing down before sharing reduces the spread of falsehoods.
+
+@topic Digital privacy
+@cat life
+@kw privacy data security password
+@ph digital privacy|personal data
+Digital systems collect extensive personal data. Privacy settings, strong unique passwords (or a password manager), and caution with permissions reduce exposure. Public Wi-Fi and phishing remain common risks. Understanding what is collected and for what purpose supports informed choices. Complete privacy online is difficult; reduction of unnecessary exposure is realistic.
+
+@topic Home basics
+@cat life
+@kw home maintenance safety energy
+@ph home maintenance|household systems
+Basic home knowledge includes how to shut off water and gas, change filters, and recognise signs of electrical or moisture problems. Smoke and carbon monoxide detectors save lives. Insulation and sealing reduce energy use. Knowing when to call a professional prevents small issues from becoming expensive ones.
+
+@topic Cooking fundamentals
+@cat life
+@kw cooking heat knife flavour
+@ph cooking basics|culinary fundamentals
+Cooking transforms ingredients with heat, cutting, seasoning and timing. Knife skills and mise en place speed work and improve safety. Salt, acid, fat and heat are fundamental levers of flavour. Recipes are guides; tasting and adjusting produce better results. Food safety (temperature, cross-contamination) prevents illness.
+
+@topic First aid basics
+@cat life
+@kw first aid cpr bleeding emergency
+@ph first aid|emergency response
+First aid stabilises injury or illness until professional help arrives. CPR and defibrillation can restart circulation in cardiac arrest. Controlling severe bleeding and keeping an airway open are priorities. Knowing emergency numbers and basic techniques is useful for everyone. Formal training improves confidence and effectiveness.
+
+@topic Environmental daily choices
+@cat life
+@kw environment waste energy transport
+@ph sustainable living|daily environmental impact
+Individual choices about transport, diet, energy use and waste have measurable though limited impact. Collective policy and technology matter more at scale, but personal practice builds habits and political support. Reducing unnecessary consumption often saves money as well as resources. Perfect purity is less useful than consistent improvement.
+
+@topic Aging and healthspan
+@cat life
+@kw aging longevity healthspan
+@ph healthy aging|healthspan
+Healthspan is the period of life spent in good health. Exercise, not smoking, social connection, sleep and management of blood pressure, glucose and lipids are strongly associated with better outcomes. Cognitive engagement and purpose matter. Medical care treats disease; lifestyle shapes risk over decades. Genetics play a role but do not determine everything.

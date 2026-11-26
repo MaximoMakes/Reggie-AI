@@ -1,0 +1,119 @@
+@topic Computer architecture
+@cat tech
+@kw cpu memory cache instruction set
+@ph computer architecture|von neumann
+Computer architecture describes how processors, memory and I/O are organised. Most modern machines follow a von Neumann-style design with a central processor that fetches and executes instructions stored in memory. Caches reduce the cost of slow main memory. Instruction sets (x86, ARM, RISC-V) define the operations a CPU understands. Parallelism at the instruction, core and machine level is essential for performance.
+
+@topic Operating systems
+@cat tech
+@kw operating system kernel process thread
+@ph operating system|kernel
+An operating system manages hardware resources and provides services to programs. The kernel handles scheduling, memory management, device drivers and security. Processes and threads allow concurrent execution. Virtual memory gives each process the illusion of a large contiguous address space. File systems organise persistent storage. Linux, Windows, macOS and Android are widely used examples.
+
+@topic Networking
+@cat tech
+@kw network tcp ip packet router
+@ph computer network|internet protocol
+Computer networks connect devices so they can exchange data. The Internet is a global network of networks using the TCP/IP protocol suite. Packets are routed hop by hop. TCP provides reliable streams; UDP is connectionless and faster for some uses. DNS translates human-readable names into IP addresses. Latency, bandwidth and reliability are key performance measures.
+
+@topic Databases
+@cat tech
+@kw database sql relational nosql transaction
+@ph relational database|acid
+Databases store and query structured or semi-structured data. Relational databases use tables and SQL; they typically support ACID transactions (atomicity, consistency, isolation, durability). NoSQL systems trade some consistency or query power for scale and flexibility. Indexes speed up lookups. Data modelling and query optimisation are central skills.
+
+@topic Machine learning
+@cat tech
+@kw machine learning neural network training model
+@ph supervised learning|deep learning
+Machine learning builds models that improve with data. Supervised learning predicts labels from examples; unsupervised learning finds structure without labels; reinforcement learning learns by reward. Neural networks with many layers (deep learning) have achieved strong results in vision, language and games. Training requires data, compute and careful validation to avoid overfitting.
+
+@topic Cybersecurity
+@cat tech
+@kw security encryption authentication malware
+@ph cybersecurity|cryptography
+Cybersecurity protects systems, networks and data from attack. Encryption keeps confidentiality; authentication verifies identity; integrity checks detect tampering. Common threats include malware, phishing, denial-of-service and supply-chain attacks. Defence involves secure design, patching, monitoring and least privilege. Cryptography underpins secure communication and digital signatures.
+
+@topic Programming languages
+@cat tech
+@kw programming language compiler interpreter
+@ph programming language|type system
+Programming languages provide ways to express algorithms and data structures. Low-level languages give fine control; high-level languages raise abstraction. Compilers translate to machine code; interpreters execute more directly. Type systems can catch errors early. Different languages suit different domains: systems, web, data analysis, embedded, etc.
+
+@topic Algorithms
+@cat tech
+@kw algorithm complexity sorting search graph
+@ph time complexity|big o
+An algorithm is a precise procedure for solving a problem. Time and space complexity describe how resource use grows with input size. Common patterns include divide-and-conquer, dynamic programming, greedy methods and graph traversal. Sorting, searching, shortest paths and string matching are classic problems. Choosing the right algorithm often matters more than raw hardware speed.
+
+@topic Distributed systems
+@cat tech
+@kw distributed consensus replication cap
+@ph distributed system|consensus
+Distributed systems run across multiple machines that communicate by message passing. Challenges include partial failure, network partitions and concurrent updates. The CAP theorem highlights trade-offs among consistency, availability and partition tolerance. Consensus protocols (Paxos, Raft) let nodes agree on values. Replication and sharding improve reliability and scale.
+
+@topic Cloud computing
+@cat tech
+@kw cloud virtualization container serverless
+@ph cloud computing|iaas paas saas
+Cloud computing delivers computing resources over the network on demand. Infrastructure, platforms and software can be rented rather than owned. Virtualisation and containers isolate workloads. Elastic scaling matches capacity to load. Major providers offer global data centres, managed services and pay-as-you-go pricing. Reliability, security and cost management remain the user’s responsibility.
+
+@topic Web technologies
+@cat tech
+@kw web http html css javascript
+@ph world wide web|http
+The Web is a system of interlinked resources accessed via HTTP. HTML structures content; CSS styles it; JavaScript adds interactivity. Browsers render pages and run client-side code. Servers handle requests, storage and business logic. APIs allow programs to exchange data. Security (HTTPS, same-origin policy, CSP) is essential because the Web is open and adversarial.
+
+@topic Mobile computing
+@cat tech
+@kw mobile smartphone android ios app
+@ph mobile app|smartphone
+Smartphones combine computing, communication, sensors and location services in a pocket-sized device. App stores distribute software. Battery life, intermittent connectivity and diverse screen sizes shape design. Mobile platforms provide sandboxed execution, push notifications and hardware access under permission models. Location and sensor data enable new classes of application.
+
+@topic Embedded systems
+@cat tech
+@kw embedded microcontroller realtime iot
+@ph embedded system|microcontroller
+Embedded systems are computers dedicated to specific functions within larger devices: cars, appliances, medical equipment, industrial controllers. Microcontrollers integrate processor, memory and peripherals on one chip. Real-time constraints often require predictable timing. Power consumption, cost and reliability are critical. The Internet of Things extends connectivity to many embedded devices.
+
+@topic Compilers
+@cat tech
+@kw compiler parser lexer optimization
+@ph compiler design|intermediate representation
+A compiler translates source code into a lower-level form, usually machine code or bytecode. Front-end stages include lexical analysis, parsing and semantic analysis. Intermediate representations enable optimisation. Back-end stages generate and optimise target code. Just-in-time compilers blend compilation and execution. Compiler technology underpins almost all software.
+
+@topic Version control
+@cat tech
+@kw git version control commit branch
+@ph version control|git
+Version control tracks changes to files over time, enabling collaboration and history. Git is a distributed system widely used in software development. Commits snapshot the project; branches allow parallel work; merges combine changes. Hosting platforms add review, continuous integration and issue tracking. Good commit discipline makes projects maintainable.
+
+@topic Software testing
+@cat tech
+@kw testing unit integration continuous
+@ph software testing|test driven
+Testing aims to find defects and increase confidence that software behaves as intended. Unit tests check small components; integration tests check interactions; end-to-end tests exercise whole workflows. Automated tests support continuous integration. Test-driven development writes tests before code. Coverage metrics help but do not guarantee correctness.
+
+@topic Artificial intelligence history
+@cat tech
+@kw artificial intelligence ai history
+@ph history of ai|symbolic ai
+Artificial intelligence research began in the mid-20th century with hopes of general machine intelligence. Early work emphasised symbolic reasoning and search. Expert systems, machine learning, neural networks and large-scale data have each had periods of progress and disappointment. Modern deep learning has achieved striking results in perception and language while still lacking robust general understanding.
+
+@topic Blockchain
+@cat tech
+@kw blockchain bitcoin cryptocurrency ledger
+@ph blockchain|distributed ledger
+A blockchain is a distributed ledger of transactions secured by cryptography and consensus. Bitcoin introduced the idea as a peer-to-peer electronic cash system. Blocks link cryptographically; altering history requires redoing proof-of-work (or equivalent). Smart contracts on some platforms execute code when conditions are met. Energy use, scalability and regulation remain active debates.
+
+@topic Quantum computing
+@cat tech
+@kw quantum computer qubit superposition entanglement
+@ph quantum computing|qubit
+Quantum computers use quantum bits (qubits) that can exist in superpositions and become entangled. In principle they can solve certain problems (factoring, simulation of quantum systems) far faster than classical machines. Building reliable, large-scale quantum computers is extremely hard because of decoherence and error rates. Practical advantage for useful problems is an active research frontier.
+
+@topic Human-computer interaction
+@cat tech
+@kw hci interface usability accessibility
+@ph human computer interaction|user interface
+Human-computer interaction studies how people use interactive systems and how to design them better. Usability, learnability, efficiency and accessibility are key goals. Interfaces range from command lines and GUIs to touch, voice and immersive environments. Good design considers human perception, cognition and context of use. Inclusive design benefits a wider range of people.

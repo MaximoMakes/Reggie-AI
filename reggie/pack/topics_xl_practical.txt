@@ -1,0 +1,167 @@
+@topic Supply and Demand Elasticity
+@cat life
+@kw price elasticity demand supply inelastic elastic
+@ph price elasticity|elastic demand|inelastic demand
+Price elasticity of demand measures how much quantity demanded changes when price changes. Necessities with few substitutes tend to be inelastic; luxuries and goods with many substitutes tend to be elastic. Elasticity shapes tax incidence, pricing strategy and the effects of supply or demand shocks.
+
+@topic Opportunity Cost Deep Dive
+@cat life
+@kw opportunity cost trade off comparative advantage
+@ph opportunity cost|economic trade-off|true cost
+Opportunity cost is the value of the next-best alternative forgone when a choice is made. It applies to time, money and resources. Explicitly considering opportunity cost improves personal decisions, business strategy and public policy analysis.
+
+@topic Comparative Advantage
+@cat life
+@kw comparative advantage ricardo trade specialisation
+@ph comparative advantage|ricardo|gains from trade
+Even when one party is more productive at everything (absolute advantage), both can gain from trade by specialising according to comparative advantage—the activity with the lowest opportunity cost. This is a foundational insight of international trade theory.
+
+@topic Externalities and Pigouvian Taxes
+@cat life
+@kw externality pigouvian tax carbon tax coase theorem
+@ph externality|pigouvian tax|carbon tax|coase theorem
+Externalities are costs or benefits imposed on third parties. Negative externalities (pollution) can be corrected by Pigouvian taxes that internalise the external cost; positive externalities may warrant subsidies. The Coase theorem shows that under certain conditions private bargaining can also solve the problem.
+
+@topic Monetary Policy Basics
+@cat life
+@kw monetary policy interest rates quantitative easing central bank
+@ph monetary policy|interest rates|quantitative easing|central bank
+Central banks influence the economy by setting short-term interest rates, managing the money supply and, in crises, using tools such as quantitative easing. Goals typically include price stability and, in some mandates, maximum employment. Transmission lags and the zero lower bound complicate the task.
+
+@topic Fiscal Policy Basics
+@cat life
+@kw fiscal policy government spending taxation multipliers
+@ph fiscal policy|government spending|tax policy|fiscal multiplier
+Fiscal policy uses government spending and taxation to influence aggregate demand and achieve stabilisation or distributional goals. Multipliers measure how much output changes in response to a fiscal impulse; their size depends on economic slack, monetary accommodation and openness.
+
+@topic Behavioural Economics Biases
+@cat life
+@kw behavioural economics cognitive biases loss aversion present bias
+@ph behavioural economics|cognitive biases|loss aversion|present bias
+People systematically deviate from classical rational-choice predictions. Loss aversion, present bias, anchoring, availability, overconfidence and many other biases have been documented. Behavioural insights are used in policy (“nudges”), marketing and personal finance advice.
+
+@topic Personal Finance Indexing
+@cat life
+@kw index funds passive investing expense ratios diversification
+@ph index funds|passive investing|expense ratio|buy and hold
+Broad market index funds offer diversification at very low cost. Over long horizons most active managers underperform their benchmarks after fees. Asset allocation, low costs, tax efficiency and staying invested through volatility are the core principles of evidence-based personal investing.
+
+@topic Compound Interest
+@cat life
+@kw compound interest exponential growth time value of money
+@ph compound interest|time value of money|exponential growth
+Compound interest means returns themselves earn returns. Small differences in rate or time produce large differences in final wealth. Starting early and remaining invested are usually more powerful than trying to time markets or find outsized returns.
+
+@topic Sleep Science Basics
+@cat life
+@kw sleep stages circadian rhythm sleep debt adenosine
+@ph sleep science|circadian rhythm|sleep stages|sleep debt
+Sleep cycles through stages including deep slow-wave sleep and REM. Circadian rhythms and homeostatic sleep pressure (partly driven by adenosine) jointly regulate timing and intensity. Chronic sleep restriction impairs cognition, mood, immune function and metabolic health.
+
+@topic Exercise Physiology Basics
+@cat life
+@kw exercise physiology aerobic anaerobic vo2 max strength training
+@ph exercise physiology|vo2 max|strength training|cardio
+Aerobic exercise improves cardiovascular fitness and mitochondrial density; resistance training builds muscle mass and strength. Both confer large health benefits. Progressive overload, recovery and consistency matter more than any particular fashionable protocol.
+
+@topic Nutrition Evidence Hierarchy
+@cat life
+@kw nutrition evidence epidemiology randomised trials meta analysis
+@ph nutrition science|evidence hierarchy|dietary guidelines
+Nutrition claims vary widely in evidential strength. Randomised controlled trials and meta-analyses of them sit higher than observational epidemiology, which is vulnerable to confounding. Whole dietary patterns usually matter more than single nutrients, and individual responses differ.
+
+@topic Habit Formation
+@cat life
+@kw habit formation cue routine reward implementation intentions
+@ph habit formation|implementation intentions|habit loop
+Habits are automatic behaviours triggered by context cues. The cue–routine–reward loop, implementation intentions (“if situation X, then I will do Y”), and reducing friction for desired behaviours are practical tools for behaviour change. Consistency beats intensity early on.
+
+@topic Spaced Repetition Advanced
+@cat life
+@kw spaced repetition anki forgetting curve desirable difficulty
+@ph spaced repetition|anki|forgetting curve|active recall
+Spacing reviews at expanding intervals and forcing active recall produce much stronger long-term retention than massed practice or passive re-reading. Algorithms approximate the forgetting curve; the technique is especially powerful for declarative knowledge.
+
+@topic Deliberate Practice
+@cat life
+@kw deliberate practice ericsson expert performance feedback
+@ph deliberate practice|expert performance|anders ericsson
+Deliberate practice is focused, goal-directed effort on well-defined tasks at the edge of one’s ability, with immediate feedback and repetition. It is a stronger predictor of expert performance than mere years of experience in many domains, though innate factors and opportunity also matter.
+
+@topic Mental Models
+@cat life
+@kw mental models first principles inversion second order thinking
+@ph mental models|first principles|inversion|second-order thinking
+Mental models are compressed representations of how the world works. Useful ones include first-principles reasoning, inversion (solve by avoiding failure), second-order consequences, opportunity cost, and feedback loops. A broad latticework of models improves judgement across domains.
+
+@topic Negotiation Basics
+@cat life
+@kw negotiation batna zopa interest based principled negotiation
+@ph negotiation|batna|zopa|principled negotiation
+Good negotiators prepare their Best Alternative to a Negotiated Agreement (BATNA), estimate the Zone of Possible Agreement, and focus on underlying interests rather than positions. Principled negotiation separates people from the problem and invents options for mutual gain.
+
+@topic First Aid Fundamentals
+@cat life
+@kw first aid cpr aed choking recovery position
+@ph first aid|cpr|aed|recovery position|choking
+Core first-aid skills include recognising cardiac arrest and starting high-quality CPR, using an AED when available, relieving choking, controlling severe bleeding, and placing an unconscious but breathing person in the recovery position. Training and practice matter; apps and courses are widely available.
+
+@topic Home Network Security
+@cat tech
+@kw home network router security wifi password firmware updates
+@ph home network security|router security|wifi security
+Basic hardening includes changing default router credentials, using WPA3 or at least WPA2, keeping firmware updated, disabling unnecessary remote administration, segmenting IoT devices when possible, and treating public Wi-Fi as untrusted (use a VPN for sensitive traffic).
+
+@topic Password Management
+@cat tech
+@kw password manager unique passwords two factor authentication
+@ph password manager|unique passwords|2fa|passkeys
+Use a reputable password manager to generate and store long unique passwords for every site. Enable multi-factor authentication (preferably hardware keys or app-based TOTP) everywhere it is offered. Passkeys (FIDO) are gradually replacing passwords for supported services.
+
+@topic Backup Strategy
+@cat tech
+@kw backup 3-2-1 rule versioning ransomware
+@ph backup strategy|3-2-1 backup|ransomware protection
+The classic 3-2-1 rule: at least three copies of data, on two different media, with one off-site. Versioning protects against ransomware and accidental deletion. Test restores periodically; an untested backup is not a backup.
+
+@topic Digital Privacy Basics
+@cat tech
+@kw digital privacy tracking cookies data minimisation end to end encryption
+@ph digital privacy|tracking|end-to-end encryption|data minimisation
+Practical steps include using privacy-respecting browsers and search engines, blocking third-party trackers, preferring end-to-end encrypted messaging, minimising data shared with services, and reviewing app permissions. Perfect privacy is unrealistic; reducing attack surface and exposure is achievable.
+
+@topic Critical Thinking Fallacies
+@cat life
+@kw logical fallacies ad hominem straw man false dichotomy confirmation bias
+@ph logical fallacies|ad hominem|straw man|confirmation bias
+Common reasoning errors include attacking the person instead of the argument (ad hominem), misrepresenting an opponent’s position (straw man), presenting only two options when more exist (false dichotomy), and seeking only evidence that confirms prior beliefs (confirmation bias). Naming them helps avoid them.
+
+@topic Scientific Method in Practice
+@cat sci
+@kw scientific method hypothesis falsifiability replication peer review
+@ph scientific method|falsifiability|replication crisis|peer review
+Science progresses by forming testable hypotheses, subjecting them to potential falsification, and subjecting results to peer review and replication. No single study is definitive; confidence grows with independent confirmation, triangulation of methods, and theoretical coherence.
+
+@topic Media Literacy
+@cat life
+@kw media literacy source evaluation misinformation lateral reading
+@ph media literacy|evaluating sources|lateral reading|misinformation
+Effective evaluation of claims involves checking the source’s track record and incentives, reading laterally (what do independent reliable sources say?), distinguishing primary from secondary evidence, and being especially cautious with emotionally charged or too-good-to-be-true content.
+
+@topic Canadian Political System Basics
+@cat can
+@kw canadian parliament federalism charter of rights confidence convention
+@ph canadian political system|parliament of canada|federalism canada
+Canada is a constitutional monarchy and parliamentary democracy with a federal division of powers. The House of Commons is the primary confidence chamber; the Senate is appointed. The Charter of Rights and Freedoms constrains government action. Provinces hold significant authority over health, education and natural resources.
+
+@topic Treaty Rights in Canada
+@cat can
+@kw treaty rights numbered treaties indigenous rights section 35
+@ph treaty rights|numbered treaties|section 35|indigenous rights canada
+Historic treaties and modern land-claim agreements define relationships between Indigenous peoples and the Crown. Section 35 of the Constitution Act, 1982 recognises and affirms existing Aboriginal and treaty rights. Interpretation and implementation remain active legal and political issues.
+
+@topic Alberta Energy Economy
+@cat can
+@kw alberta oil sands energy economy royalty diversification
+@ph alberta oil sands|alberta energy|oil sands economy
+Alberta’s economy has long been heavily tied to oil and gas, especially the oil sands. Royalty regimes, pipeline capacity, global price cycles and the energy transition shape provincial finances and politics. Diversification remains a persistent policy goal.

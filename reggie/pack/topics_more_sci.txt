@@ -1,0 +1,59 @@
+@topic Climate change
+@cat sci
+@kw climate change global warming greenhouse carbon
+@ph climate change|global warming|greenhouse effect
+Climate change refers to long-term shifts in temperatures and weather patterns. Since the mid-20th century the dominant driver has been human emissions of greenhouse gases, especially carbon dioxide from burning fossil fuels, plus methane and nitrous oxide. The greenhouse effect is natural and keeps Earth habitable; extra gases trap more heat and raise global average temperature. Observed effects include rising seas, shrinking ice, more intense heat waves, and shifts in precipitation. The IPCC assesses the science; mitigation means cutting emissions, and adaptation means preparing for impacts already locked in.
+
+@topic Plate tectonics deep
+@cat sci
+@kw plate tectonics subduction mid ocean ridge continental drift
+@ph subduction zone|mid ocean ridge
+Earth’s lithosphere is broken into plates that move a few centimetres per year. At mid-ocean ridges, new crust forms as magma rises. At subduction zones, dense oceanic plate sinks into the mantle, driving volcanism and deep earthquakes. Continental collision builds mountain ranges such as the Himalayas. Hotspots like Hawaii sit above mantle plumes and can leave island chains as plates drift. GPS and seafloor magnetic stripes measure motion directly.
+
+@topic Antibiotics deep
+@cat sci
+@kw antibiotic penicillin resistance bacteria
+@ph how antibiotics work|antibiotic resistance mechanism
+Antibiotics kill or stop bacteria by targeting structures microbes need and human cells lack—cell walls, certain ribosomes, or DNA gyrase. Penicillin interferes with cell-wall synthesis. Resistance spreads when bacteria acquire mutations or genes (often on plasmids) that break down the drug, pump it out, or alter its target. Using antibiotics only when needed, finishing prescribed courses, and avoiding them for viral infections slows resistance. New antibiotics are hard to develop; stewardship preserves the ones we have.
+
+@topic Vaccines deep
+@cat sci
+@kw vaccine mrna antigen herd immunity
+@ph how vaccines work|mrna vaccine
+Vaccines present an antigen or genetic instructions for an antigen so the immune system builds memory without the full disease. Live attenuated, inactivated, subunit, toxoid, viral-vector and mRNA platforms all aim at the same goal. mRNA vaccines deliver messenger RNA that cells briefly translate into protein; the mRNA does not enter the nucleus or alter DNA. Herd immunity appears when enough people are immune that transmission chains break, protecting those who cannot be vaccinated. Safety monitoring continues after approval.
+
+@topic Periodic table deep
+@cat sci
+@kw periodic table mendeleev group period
+@ph periodic table groups|alkali metals
+The periodic table arranges elements by atomic number. Columns (groups) share outer-electron patterns and similar chemistry: alkali metals, halogens, noble gases. Rows (periods) correspond to filling electron shells. Metals sit on the left and centre; nonmetals on the right. Metalloids lie along the stair-step line. The table predicted elements before they were discovered and remains the map of chemistry.
+
+@topic Electricity deep
+@cat sci
+@kw electricity current voltage resistance ohm circuit
+@ph ohm law|electric current
+Electric current is the flow of charge, usually electrons in a metal wire. Voltage is the electrical pressure that pushes charge; resistance opposes flow. Ohm’s law states V = IR for many materials. Series circuits share the same current; parallel circuits share the same voltage. AC alternates direction; DC flows one way. Safety depends on insulation, grounding and not completing a circuit through the body.
+
+@topic Sound and waves
+@cat sci
+@kw sound wave frequency amplitude doppler
+@ph sound wave|doppler effect
+Sound is a longitudinal pressure wave in a medium. Frequency is heard as pitch; amplitude as loudness. The speed of sound in air is about 343 m/s at room temperature. The Doppler effect shifts frequency when source or listener moves—higher when approaching, lower when receding. Resonance amplifies vibration at natural frequencies. Ultrasound uses high frequencies for imaging and cleaning.
+
+@topic Light and optics deep
+@cat sci
+@kw light reflection refraction diffraction spectrum
+@ph refraction of light|diffraction
+Light is electromagnetic radiation the eye can detect. Reflection obeys angle of incidence equals angle of reflection. Refraction bends light when speed changes between media (Snell’s law). Diffraction and interference reveal wave behaviour. A prism or diffraction grating spreads wavelengths into a spectrum. Lenses focus light by refraction; mirrors by reflection. Polarization describes the orientation of the electric field.
+
+@topic Evolution deep
+@cat sci
+@kw evolution natural selection mutation genetic drift
+@ph natural selection mechanism|evidence for evolution
+Evolution is change in heritable traits of populations over generations. Natural selection favours variants that leave more descendants in a given environment. Mutation supplies variation; genetic drift, gene flow and non-random mating also change allele frequencies. Evidence includes fossils, homologous structures, vestigial organs, biogeography and DNA sequence similarity. Speciation often follows isolation that blocks interbreeding. Evolution is both fact (descent with modification) and theory (the well-tested explanatory framework).
+
+@topic Cell division
+@cat sci
+@kw mitosis meiosis chromosome cell cycle
+@ph mitosis vs meiosis|cell cycle
+Mitosis produces two genetically identical diploid cells for growth and repair. Meiosis produces four haploid gametes with reshuffled chromosomes for sexual reproduction. The cell cycle includes G1, S (DNA replication), G2 and M phases, controlled by checkpoints. Errors can cause aneuploidy or contribute to cancer. Crossing over in meiosis I increases genetic diversity.

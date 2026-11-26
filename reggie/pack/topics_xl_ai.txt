@@ -1,0 +1,179 @@
+@topic Mixture of Experts
+@cat tech
+@kw mixture of experts moe sparse expert routing gating network
+@ph mixture of experts|moe model|sparse experts|expert routing
+A mixture-of-experts (MoE) model keeps many specialised feed-forward sub-networks called experts and activates only a small subset for each token. A learned gating network scores the experts and typically routes each token to the top-k (often 2–8). By 2026 the dominant open-weight pattern is high sparsity: models commonly advertise figures such as 671 B total / 37 B active or 2.4 T total / 95 B active, giving inference cost closer to the active count while quality tracks the much larger total. Fine-grained MoE (many small experts + higher top-k) has largely replaced the earlier Mixtral-style design of a few large experts.
+
+@topic Speculative Decoding
+@cat tech
+@kw speculative decoding draft model acceptance rejection sampling
+@ph speculative decoding|draft model|speculative sampling
+Speculative decoding accelerates autoregressive generation by letting a small, fast draft model propose a short sequence of tokens; the large target model then verifies them in one parallel forward pass. Tokens that match the target’s distribution are accepted; the first mismatch is resampled from the target and the process repeats. When the draft is well-aligned, wall-clock speed can roughly double. Modern serving stacks (vLLM, SGLang, TensorRT-LLM) implement tree-structured or multi-draft variants that further improve acceptance rates.
+
+@topic Flash Attention
+@cat tech
+@kw flash attention memory efficient attention tiling io aware
+@ph flash attention|memory efficient attention|io-aware attention
+Flash Attention is an IO-aware exact attention algorithm that tiles the computation so the large N×N attention matrix never fully materialises in HBM. By keeping more data in on-chip SRAM it both reduces memory traffic and runs faster than the naïve implementation. FlashAttention-2 improved parallelism; FlashAttention-3 added Hopper-specific optimisations and FP8 support, reaching roughly 1.5–2× over FA-2 on H100. Inference-focused libraries such as FlashInfer extend the same ideas to paged KV caches and serving workloads.
+
+@topic Grouped Query Attention
+@cat tech
+@kw grouped query attention gqa multi query attention mqa kv heads
+@ph grouped query attention|gqa|multi-query attention
+Grouped-query attention (GQA) and its extreme form multi-query attention (MQA) share key/value heads across multiple query heads. This shrinks the KV cache—the dominant memory consumer during long-context generation—while retaining most of the quality of full multi-head attention. Almost all modern decoder-only models (Llama-family, Mistral, Qwen, DeepSeek, etc.) use GQA or MQA; the exact ratio of query heads to KV heads is a key architecture hyper-parameter.
+
+@topic Rotary Positional Embeddings
+@cat tech
+@kw rotary positional embeddings rope relative position rotary
+@ph rotary embeddings|rope|rotary positional
+Rotary positional embeddings (RoPE) encode absolute position by rotating pairs of dimensions in the query and key vectors; relative distance then appears naturally in the dot product. Compared with absolute learned embeddings, RoPE extrapolates better to longer sequences and has become the default in virtually all modern decoder-only transformers. Variants such as YaRN and position interpolation further improve behaviour when context is extended far beyond the original training length.
+
+@topic State Space Models
+@cat tech
+@kw state space model ssm mamba selective ssm linear time
+@ph state space model|mamba|ssm|selective state space
+State-space models (SSMs) such as Mamba process sequences with linear rather than quadratic complexity by maintaining a compressed hidden state that is updated selectively. They offer strong long-context scaling and high throughput. Hybrid architectures that interleave SSM layers with attention layers have become common; pure SSM language models compete with transformers on many tasks while remaining more efficient at very long contexts.
+
+@topic Retrieval Augmented Generation advanced
+@cat tech
+@kw retrieval augmented generation rag dense retrieval hybrid search reranker
+@ph advanced rag|rag pipeline|hybrid retrieval|reranker
+Modern RAG pipelines combine dense vector search, sparse lexical search (BM25 or learned sparse), query rewriting or expansion, multi-hop retrieval, and a cross-encoder reranker. Retrieved passages are inserted into the prompt so the language model can ground answers in external knowledge. Advanced systems also perform iterative retrieval, citation tracking, and self-reflection to reduce hallucination on factual questions.
+
+@topic Tool Use and Function Calling
+@cat tech
+@kw tool use function calling agents tool calling json schema
+@ph function calling|tool use|tool calling|agents with tools
+Language models can be trained or prompted to emit structured function calls (usually JSON conforming to a schema). The runtime executes the tool—search, code interpreter, calculator, external API—and feeds the result back into the conversation. This turns a pure text model into an agent. Reliable tool use requires careful schema design, error handling, and often specialised fine-tuning or reinforcement learning.
+
+@topic Chain of Thought and Reasoning Models
+@cat tech
+@kw chain of thought cot reasoning models process supervision
+@ph chain of thought|reasoning model|process supervision|o1 style
+Chain-of-thought prompting asks the model to write intermediate reasoning steps before the final answer. Dedicated reasoning models are trained with process supervision or reinforcement learning on long internal monologues, often achieving substantially higher accuracy on mathematics, coding and multi-step problems. The trade-off is higher inference-time compute: the model “thinks” longer before answering.
+
+@topic Constitutional AI and Preference Optimization
+@cat tech
+@kw constitutional ai rlaif dpo direct preference optimization
+@ph constitutional ai|dpo|direct preference optimization|rlaif
+Constitutional AI uses an AI critic guided by a written set of principles (a “constitution”) to generate preference data, reducing reliance on human labelers. Direct Preference Optimization (DPO) and related algorithms optimise the policy directly from preference pairs without an explicit reward model. These methods have become standard ingredients in post-training pipelines for helpfulness and harmlessness.
+
+@topic Quantization and Inference Efficiency
+@cat tech
+@kw quantization gptq awq gguf int4 int8 kv cache quantization
+@ph model quantization|int4|gptq|awq|gguf
+Quantization reduces weight (and sometimes activation) precision, commonly to 8-bit or 4-bit integers. Methods such as GPTQ, AWQ and the GGUF format enable large models to run on consumer GPUs or even CPUs with modest quality loss. KV-cache quantization further cuts memory during long generation. Mixed-precision and outlier-aware schemes preserve accuracy on the most sensitive channels.
+
+@topic LoRA and Parameter-Efficient Fine-Tuning
+@cat tech
+@kw lora qlora adapter parameter efficient fine tuning peft
+@ph lora|qlora|parameter efficient|adapters
+Low-Rank Adaptation (LoRA) freezes the base weights and trains only small low-rank update matrices injected into selected layers. QLoRA combines LoRA with 4-bit quantization of the base model so that fine-tuning a 70 B-class model becomes feasible on a single high-end consumer GPU. Adapters can be merged into the base weights or swapped at inference time for multi-tenant serving.
+
+@topic Multimodal Models
+@cat tech
+@kw multimodal vision language model vlm image understanding
+@ph multimodal model|vision language|vlm|image to text
+Multimodal models accept images, audio or video in addition to text. A vision (or audio) encoder produces embeddings that are projected into the language model’s token space, enabling captioning, visual question answering, document and chart understanding, and interleaved image-text generation. Native multimodal training from the start is increasingly preferred over bolting a vision encoder onto a frozen language model.
+
+@topic Diffusion Models for Language
+@cat tech
+@kw diffusion language model discrete diffusion iterative refinement
+@ph diffusion language model|discrete diffusion|iterative generation
+While autoregressive models generate left-to-right, diffusion language models iteratively refine a fully noised sequence toward a clean sample. They offer different parallelisation characteristics and can be useful for controllable or non-left-to-right generation. As of 2026 they have not displaced transformers for general language modelling but remain an active research direction.
+
+@topic Synthetic Data and Distillation
+@cat tech
+@kw synthetic data distillation self instruct phi model
+@ph synthetic data|model distillation|self-instruct|data generation
+High-quality synthetic data generated by strong models, then filtered and mixed with real data, has become central to training smaller capable models. Distillation transfers behaviour from a teacher to a student; techniques such as self-instruct bootstrap instruction-following data without human annotation. Many frontier open-weight models now rely heavily on synthetic or distilled data.
+
+@topic Long Context Techniques
+@cat tech
+@kw long context yarn position interpolation ring attention
+@ph long context|yarn|position interpolation|100k context
+Extending context beyond the original training length uses position interpolation, YaRN, NTK-aware scaling, or architectural changes such as ring attention and hierarchical memory. Practical systems in 2026 routinely advertise 128 k–1 M token windows. Effective utilisation of the full window (rather than just the ability to accept it) remains an active research and evaluation problem.
+
+@topic AI Agents and Planning
+@cat tech
+@kw ai agents planning reAct tree of thoughts multi agent
+@ph ai agents|react agent|tree of thoughts|multi-agent system
+Agents combine a language model with memory, tools and a control loop. ReAct interleaves reasoning and acting; Tree-of-Thoughts explores multiple reasoning branches; multi-agent setups assign specialised roles (planner, critic, executor). Reliability on long-horizon tasks, error recovery and cost control are the main open challenges.
+
+@topic Evaluation and Benchmarks
+@cat tech
+@kw llm benchmarks mmlu gpqa arena human evaluation
+@ph llm evaluation|mmlu|lmsys arena|benchmark saturation
+Standard academic benchmarks (MMLU, GPQA, MATH, HumanEval, etc.) are increasingly saturated by frontier models. Live human preference arenas, process-based metrics, contamination-resistant evaluations and real-world task suites have grown in importance. Good evaluation now requires a mixture of automatic metrics, human judgement and application-specific measurements.
+
+@topic Open Weight Models
+@cat tech
+@kw open weight open source llm llama mistral deepseek
+@ph open weight models|open source llm|llama|mistral
+Open-weight models release the trained parameters (and usually the architecture) under various licences. By 2026 the gap between the strongest open-weight and closed models has narrowed dramatically; many organisations run capable models entirely locally or on their own infrastructure. Licences range from fully permissive (Apache 2.0, MIT) to more restrictive custom terms.
+
+@topic AI Safety and Alignment
+@cat tech
+@kw ai safety alignment scalable oversight interpretability
+@ph ai safety|alignment|scalable oversight|mechanistic interpretability
+Alignment research seeks methods that keep advanced AI systems robustly helpful, honest and harmless even as capabilities grow. Approaches include scalable oversight, debate, interpretability (understanding internal representations and circuits), and rigorous evaluation of deceptive or power-seeking behaviour. Both technical and governance work are active.
+
+@topic Inference Time Compute
+@cat tech
+@kw inference time compute test time compute search
+@ph inference time compute|test time compute|more thinking
+Spending more compute at inference—longer chains of thought, search, self-consistency, or iterative refinement—can raise accuracy on hard problems without retraining. This shifts the cost curve: a smaller model thinking longer can sometimes match a larger model answering quickly. Reasoning models explicitly optimise for this trade-off.
+
+@topic Continual Learning and Model Editing
+@cat tech
+@kw continual learning model editing knowledge editing
+@ph continual learning|model editing|knowledge editing|updating facts
+Updating a deployed model with new facts or correcting errors without catastrophic forgetting remains difficult. Techniques range from continued pre-training and full fine-tuning to targeted model-editing methods that attempt to localise and modify specific knowledge. Practical systems often combine retrieval with occasional weight updates.
+
+@topic Hardware for AI
+@cat tech
+@kw ai hardware gpu tpu npu tensor core hbm
+@ph ai chips|tensor cores|hbm|training hardware
+Modern AI training and inference rely on specialised accelerators: NVIDIA GPUs with tensor cores, Google TPUs, custom ASICs and emerging NPUs. High-bandwidth memory (HBM), fast interconnects (NVLink, Infinity Fabric, etc.) and mature software stacks (CUDA, ROCm, JAX, Triton) are as important as peak FLOPs. Memory capacity and bandwidth often limit practical batch size and context length.
+
+@topic Prompt Engineering Advanced
+@cat tech
+@kw prompt engineering few shot chain of thought self consistency
+@ph advanced prompting|few-shot|self-consistency|prompt techniques
+Strong prompting uses few-shot examples, chain-of-thought, self-consistency (sampling multiple paths and voting), role prompting, and structured output formats (JSON, XML, or schema-constrained decoding). For many tasks careful prompting still closes a large fraction of the gap to specialised fine-tuning, especially when combined with tool use.
+
+@topic Code Generation and Agents
+@cat tech
+@kw code generation coding agents repository level
+@ph coding agents|code generation|repo level coding
+Models can now generate, edit and debug code across entire repositories when given file-system access, compilers, test runners and version control. Coding agents combine language models with these tools to perform multi-step software-engineering tasks. Evaluation has moved beyond single-function benchmarks toward repository-level and long-horizon coding problems.
+
+@topic World Models
+@cat tech
+@kw world models predictive models simulation learning
+@ph world models|learned simulators|predictive world model
+World models learn to predict future observations or latent states, enabling planning and imagination inside a learned simulator. They appear in model-based reinforcement learning and are a candidate path toward more sample-efficient and physically grounded AI systems. Scaling world models to rich, open-ended environments remains challenging.
+
+@topic Mechanistic Interpretability
+@cat tech
+@kw mechanistic interpretability circuits features superposition
+@ph mechanistic interpretability|neural circuits|superposition
+Mechanistic interpretability aims to reverse-engineer the algorithms implemented inside neural networks. Researchers identify features, circuits and motifs that perform recognisable computations, and study phenomena such as superposition (many concepts sharing the same neurons). The field is still early but has produced concrete insights into how models perform certain tasks.
+
+@topic AI Regulation and Governance
+@cat tech
+@kw ai regulation eu ai act compute thresholds governance
+@ph ai regulation|eu ai act|ai governance|compute thresholds
+Governments are developing rules around frontier AI: risk tiers, transparency and reporting requirements, compute thresholds that trigger evaluation obligations, safety testing, and liability frameworks. Approaches differ across the EU (AI Act), United States, China, Canada and other jurisdictions. Both capability evaluation and governance capacity are active policy areas.
+
+@topic Synthetic Media and Deepfakes
+@cat tech
+@kw deepfake synthetic media watermarking provenance
+@ph deepfakes|synthetic media|content provenance|watermarking
+Generative models can create highly realistic images, audio and video of real people. Watermarking, cryptographic provenance standards (C2PA and similar) and detection classifiers are partial defences. The underlying generation capability continues to advance, making reliable detection an ongoing arms race.
+
+@topic Energy and Environmental Cost of AI
+@cat tech
+@kw ai energy consumption carbon footprint training cost
+@ph ai energy|carbon footprint of ai|training energy
+Training and running large models consumes significant electricity. Exact figures vary with hardware efficiency, data-centre location, and whether one counts only training or the full inference lifetime. Efficiency improvements (better algorithms, quantisation, specialised hardware) and cleaner energy sources both matter; public reporting of energy and emissions is becoming more common.

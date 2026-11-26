@@ -1,0 +1,59 @@
+@topic Sleep science deep
+@cat life
+@kw sleep rem circadian melatonin insomnia
+@ph sleep stages|circadian rhythm
+Sleep cycles through non-REM and REM stages several times a night. Deep non-REM supports physical recovery; REM is linked to vivid dreams and emotional processing. Circadian rhythms, driven by the brain’s clock and light, align sleep with night. Most adults need about seven to nine hours. Chronic short sleep raises risks for metabolism, mood, immunity and accidents. Consistent schedules, morning light and limited late caffeine help.
+
+@topic Exercise science
+@cat life
+@kw exercise aerobic strength vo2 progressive overload
+@ph progressive overload|aerobic exercise
+Aerobic exercise improves cardiovascular fitness; resistance training builds muscle and bone. Progressive overload—gradually increasing demand—drives adaptation. VO₂ max indexes aerobic capacity. Recovery, protein intake and sleep determine how well training sticks. Both endurance and strength reduce risk of many chronic diseases. Extreme volume without recovery leads to injury and burnout.
+
+@topic Nutrition science deep
+@cat life
+@kw protein carbohydrate fat micronutrient fibre
+@ph macronutrients|dietary fibre
+Macronutrients supply energy and building blocks: carbohydrates, proteins and fats. Micronutrients (vitamins and minerals) support enzymes and structures. Fibre aids digestion and metabolic health. Energy balance influences weight; food quality influences health beyond calories. Evidence favours dietary patterns rich in whole plants, adequate protein and limited ultra-processed excess—not single superfoods or extreme bans for most people.
+
+@topic Mental health first aid
+@cat life
+@kw mental health crisis listen support referral
+@ph mental health support|emotional first aid
+Supporting someone in distress starts with calm presence, listening without judgment and asking what they need. Encourage professional help for persistent depression, anxiety, psychosis or suicidal thoughts. In Canada, 9-8-8 is the suicide crisis line. Avoid minimising feelings or forcing advice. Your role is connection and referral, not diagnosis.
+
+@topic Habit formation deep
+@cat life
+@kw habit cue routine reward identity
+@ph habit loop|identity based habits
+Habits form when a cue triggers a routine that brings a reward. Designing the environment (obvious cues for good habits, friction for bad ones) beats pure willpower. Identity-based habits (“I am someone who trains”) reinforce behaviour. Small consistent actions compound. Tracking and implementation intentions (“when X, I do Y”) improve follow-through.
+
+@topic Personal finance deep
+@cat life
+@kw emergency fund index fund debt avalanche fee
+@ph emergency fund|index fund investing
+A basic plan: spend less than you earn, build an emergency fund, pay high-interest debt aggressively, then invest in diversified low-cost assets for long-term goals. Index funds track markets cheaply. Fees compound against you. Tax-advantaged accounts (in Canada: TFSA, RRSP) matter. This is general education, not personal advice; individual situations differ.
+
+@topic Critical thinking deep
+@cat life
+@kw bias fallacy evidence steelman
+@ph cognitive bias|steel man argument
+Critical thinking means evaluating claims by evidence and logic rather than identity or emotion. Common biases include confirmation bias, availability heuristic and motivated reasoning. Steelmanning states an opponent’s case strongly before criticising it. Demand primary sources for big claims; anecdotes are not data. Changing your mind when evidence changes is a feature, not a bug.
+
+@topic Communication deep
+@cat life
+@kw active listening feedback nonviolent communication
+@ph active listening|giving feedback
+Clear communication reduces conflict. Active listening reflects content and feeling before responding. Specific, behavioural feedback (“when X happened, Y was the effect”) beats character attacks. In disagreement, separate interests from positions. Written messages benefit from a clear ask and a reread for tone. Context and relationship determine how direct to be.
+
+@topic Learning science
+@cat life
+@kw spaced repetition retrieval practice interleaving
+@ph spaced repetition|retrieval practice
+Effective learning uses retrieval practice (testing yourself), spaced repetition (review over time) and interleaving (mixing topics). Rereading feels easy but builds weak memory. Sleep consolidates learning. Explaining ideas in your own words exposes gaps. Desirable difficulties slow practice but strengthen long-term retention.
+
+@topic Decision making deep
+@cat life
+@kw expected value opportunity cost precommit
+@ph opportunity cost|expected value
+Good decisions weigh options under uncertainty. Opportunity cost is what you give up. Expected value multiplies outcomes by probabilities when numbers exist. Precommitment (automating savings, removing temptation) helps future-you. For reversible choices, speed up; for irreversible ones, slow down. Base rates beat vivid stories.

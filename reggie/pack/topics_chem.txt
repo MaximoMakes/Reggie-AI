@@ -1,0 +1,119 @@
+@topic Atoms and elements
+@cat sci
+@kw atom element periodic table proton electron
+@ph periodic table|chemical element
+An element is a substance made of only one kind of atom, defined by the number of protons in its nucleus. The periodic table organises elements by atomic number and recurring chemical properties. Electrons occupy shells and determine how atoms bond. Most matter you touch is a mixture or compound of many elements.
+
+@topic Chemical bonds
+@cat sci
+@kw bond ionic covalent metallic molecule
+@ph chemical bond|covalent bond
+Atoms form chemical bonds to reach more stable electron arrangements. Ionic bonds transfer electrons between atoms; covalent bonds share them. Metallic bonds involve a sea of delocalised electrons. The type of bond strongly influences melting point, conductivity and hardness of the resulting material.
+
+@topic Chemical reactions
+@cat sci
+@kw reaction reactant product catalyst equilibrium
+@ph chemical reaction|reaction rate
+A chemical reaction rearranges atoms into new substances. Reactants are consumed; products are formed. Catalysts speed reactions without being used up. Equilibrium is reached when forward and reverse rates match. Energy is absorbed or released depending on whether the reaction is endothermic or exothermic.
+
+@topic Acids and bases
+@cat sci
+@kw acid base ph proton hydroxide
+@ph acid base|ph scale
+Acids donate protons (H⁺); bases accept them or provide hydroxide ions. The pH scale measures how acidic or basic a solution is; 7 is neutral in pure water at standard conditions. Strong acids and bases dissociate fully; weak ones only partly. Neutralisation reactions produce water and a salt.
+
+@topic Organic chemistry
+@cat sci
+@kw organic carbon hydrocarbon functional group
+@ph organic chemistry|carbon compound
+Organic chemistry studies carbon-based compounds. Carbon’s ability to form four stable bonds and long chains creates enormous diversity. Hydrocarbons contain only carbon and hydrogen; functional groups (alcohol, carbonyl, amine, etc.) give characteristic reactivity. Life’s molecules—proteins, DNA, carbohydrates, lipids—are organic.
+
+@topic Polymers
+@cat sci
+@kw polymer plastic monomer chain
+@ph polymer|synthetic polymer
+Polymers are long chains of repeating monomer units. Natural polymers include cellulose, proteins and DNA. Synthetic polymers (plastics, rubber, fibres) are engineered for strength, flexibility or chemical resistance. Cross-linking, crystallinity and side groups control properties. Environmental persistence of many plastics is a major concern.
+
+@topic Thermochemistry
+@cat sci
+@kw enthalpy entropy free energy calorimetry
+@ph enthalpy|gibbs free energy
+Thermochemistry tracks heat and energy changes in chemical processes. Enthalpy changes measure heat at constant pressure. Entropy measures dispersal of energy. Gibbs free energy combines both and predicts spontaneity under constant temperature and pressure. Calorimetry measures heat flow experimentally.
+
+@topic Electrochemistry
+@cat sci
+@kw electrochemistry battery electrode redox
+@ph redox reaction|electrochemical cell
+Electrochemistry studies reactions that involve electron transfer (redox). Oxidation loses electrons; reduction gains them. Batteries convert chemical energy to electrical energy through spontaneous redox reactions. Electrolysis uses electrical energy to drive non-spontaneous reactions, for example splitting water or refining metals.
+
+@topic Spectroscopy in chemistry
+@cat sci
+@kw spectroscopy infrared nmr mass spectrum
+@ph infrared spectroscopy|nmr
+Chemists use spectroscopy to identify molecules and study structure. Infrared spectroscopy probes molecular vibrations. Nuclear magnetic resonance (NMR) reveals the environments of atomic nuclei, especially hydrogen and carbon. Mass spectrometry measures mass-to-charge ratios of ions. Together these tools are central to modern analysis.
+
+@topic Catalysis
+@cat sci
+@kw catalyst enzyme activation energy
+@ph catalysis|catalyst
+A catalyst provides an alternative pathway with lower activation energy, speeding a reaction without being permanently consumed. Industrial catalysts enable fertiliser production, petroleum refining and pollution control. Enzymes are biological catalysts with extraordinary specificity. Catalyst design is a major field of chemistry and chemical engineering.
+
+@topic States of matter
+@cat sci
+@kw solid liquid gas plasma phase
+@ph phase of matter|phase transition
+Matter commonly exists as solid, liquid or gas, with plasma as a fourth state of ionised particles. Phase transitions (melting, boiling, sublimation) occur at characteristic temperatures and pressures for a given substance. Intermolecular forces and temperature determine which phase is stable. Phase diagrams map these relationships.
+
+@topic Solutions and concentration
+@cat sci
+@kw solution solvent solute concentration molarity
+@ph aqueous solution|molar concentration
+A solution is a homogeneous mixture of solute dissolved in solvent. Concentration can be expressed as molarity (moles per litre), mass percent, or other units. Solubility depends on temperature, pressure and the chemical natures of solute and solvent. Colligative properties (boiling-point elevation, freezing-point depression) depend on the number of particles.
+
+@topic Gas laws
+@cat sci
+@kw gas law pressure volume temperature boyle
+@ph ideal gas law|boyle law
+Gases are described by relationships among pressure, volume, temperature and amount. Boyle’s law links pressure and volume at constant temperature. Charles’s law links volume and temperature at constant pressure. The ideal gas law combines these: PV = nRT. Real gases deviate at high pressure or low temperature.
+
+@topic Periodic trends
+@cat sci
+@kw periodic trend electronegativity atomic radius
+@ph periodic trend|electronegativity
+Properties of elements change in systematic ways across the periodic table. Atomic radius generally decreases across a period and increases down a group. Electronegativity (tendency to attract electrons in a bond) rises toward fluorine. Ionisation energy follows related patterns. These trends explain much of chemical behaviour.
+
+@topic Stoichiometry
+@cat sci
+@kw stoichiometry mole ratio limiting reactant
+@ph mole ratio|limiting reactant
+Stoichiometry uses balanced chemical equations to relate amounts of reactants and products. The mole is the chemist’s counting unit. Limiting reactants determine how much product can form. Yield compares actual product to the theoretical maximum. Accurate stoichiometry is essential in synthesis and analysis.
+
+@topic Biochemistry basics
+@cat sci
+@kw biochemistry metabolism enzyme pathway
+@ph biochemistry|metabolic pathway
+Biochemistry applies chemical principles to living systems. Metabolic pathways build up and break down molecules, transferring energy via ATP and other carriers. Enzymes control rates and specificity. Lipids, carbohydrates, proteins and nucleic acids are the major classes of biomolecules. Disease often involves disruption of these pathways.
+
+@topic Green chemistry
+@cat sci
+@kw green chemistry sustainable solvent waste
+@ph green chemistry|sustainable chemistry
+Green chemistry designs processes that reduce or eliminate hazardous substances. Principles include using safer solvents, improving atom economy, designing for degradation, and minimising energy use. It aims to make chemical manufacturing more sustainable without sacrificing performance. Life-cycle thinking is part of the approach.
+
+@topic Analytical chemistry
+@cat sci
+@kw analytical titration chromatography calibration
+@ph analytical chemistry|quantitative analysis
+Analytical chemistry develops methods to identify and measure chemical substances. Titration, chromatography, spectroscopy and electroanalysis are classic techniques. Calibration, precision, accuracy and detection limits define method quality. Reliable analysis underpins environmental monitoring, clinical testing, food safety and industrial quality control.
+
+@topic Inorganic chemistry
+@cat sci
+@kw inorganic metal coordination complex
+@ph inorganic chemistry|coordination compound
+Inorganic chemistry covers compounds that are not primarily carbon-based, including metals, minerals and coordination complexes. Transition metals form colourful complexes with distinctive geometries and reactivity. Solid-state chemistry studies extended structures such as ceramics and semiconductors. Many catalysts and materials are inorganic.
+
+@topic Chemical equilibrium
+@cat sci
+@kw equilibrium constant le chatelier
+@ph chemical equilibrium|le chatelier principle
+At equilibrium the forward and reverse reaction rates are equal and concentrations stop changing. The equilibrium constant quantifies the position of equilibrium. Le Chatelier’s principle predicts how a system shifts when temperature, pressure or concentration is disturbed. Equilibrium ideas are central to industrial process design.

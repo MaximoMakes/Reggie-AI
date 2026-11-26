@@ -1,0 +1,305 @@
+# sci topics (converted from the web version)
+
+@topic Photosynthesis
+@kw photosynthesis chlorophyll chloroplast plant
+Plants make their own food from light, fam. Chlorophyll in the leaves catches sunlight, and the plant uses that energy to turn carbon dioxide from the air and water from the roots into sugar, releasin’ oxygen as a bonus. Sunlight + CO₂ + water → sugar + oxygen. Thy breath, verily, is a plant’s leftovers.
+
+@topic Gravity
+@kw gravity gravitational newton orbit fall
+Gravity is the pull every thing with mass hath on every other thing. More mass means a stronger pull; more distance means a weaker one. It holdeth thee to the ground and keepeth the Moon circlin’ Earth. Newton described the force; Einstein later explained it as mass bendin’ space and time. Bare elegant, dun know.
+
+@topic Black holes
+@kw singularity horizon
+@ph black hole|black holes
+A black hole is where so much mass is squeezed into so little space that gravity lets nothin’ escape, not even light. The point of no return is the event horizon. Many form when a very massive star runs out of fuel and collapses. We cannot see them directly, but we spot them by how they tug on nearby stars and gas.
+
+@topic Atoms
+@kw atom proton neutron nucleus molecule
+Everything is made of atoms, fam. An atom hath a tiny dense nucleus of protons (positive) and neutrons (no charge), with electrons (negative) whizzin’ around it. The number of protons decideth the element: 1 is hydrogen, 6 carbon, 8 oxygen. Atoms bond into molecules; two hydrogens and one oxygen make water.
+
+@topic DNA
+@kw dna gene genetic genome chromosome heredity
+DNA is the instruction book inside nearly every living cell: a long twisted ladder written in four letters, A, T, C and G. The order of the letters spells out genes, which tell the cell how to build proteins. Thou inheritest about half thy DNA from each parent, which is why thou lookest like family.
+
+@topic Evolution
+@kw evolution darwin species adaptation evolve natural selection mutation genetic drift speciation fitness pressure biology
+@ph natural selection|genetic drift|speciation
+Evolution is change in heritable characteristics of populations across generations. Natural selection occurs when heritable differences affect reproductive success. Mutation introduces new genetic variation; genetic drift changes allele frequencies by chance, especially in small populations; gene flow moves variants between populations. Over time, reproductive isolation and accumulated differences can lead to new species.
+
+@topic Vaccines
+@kw vaccine vaccination immunization immune antibody antibodie
+A vaccine teaches thy immune system to fight a germ without thee gettin’ the full sickness. It shows the body a harmless piece, or a weakened or inactive form, of the germ, or instructions to make a piece. Thy body builds antibodies and memory cells, so it can respond fast if the real germ arrives. Ask a doctor or pharmacist about thy own shots.
+
+@topic Climate and the greenhouse effect
+@kw climate greenhouse warming emission effect change carbon emissions methane fossil fuel
+@ph carbon dioxide|global warming|climate change|greenhouse effect
+Earth’s natural greenhouse effect keeps the surface warmer than it would otherwise be. Greenhouse gases such as carbon dioxide, methane and nitrous oxide absorb and re-emit infrared radiation. Human activities—especially fossil-fuel use, deforestation and agriculture—have increased their concentrations, strengthening the effect and warming the climate. Climate change includes shifts in heat, precipitation, extremes, ice and sea level.
+
+@topic The seasons
+@kw season equinox solstice tilt
+Seasons come from Earth’s tilt (about 23 degrees), not from distance to the Sun. When thy half of the planet tilts toward the Sun, days are longer and the light is more direct: summer. Tilted away, it is winter. The solstices are the longest and shortest days; the equinoxes are when day and night are about equal.
+
+@topic Why the sky is blue
+@kw sky sunset sunrise scatter rayleigh
+Sunlight looks white but containeth all colours. Air molecules scatter short wavelengths like blue far more than long ones like red, so blue light bounces around the whole sky and reacheth thine eyes from every direction. At sunrise and sunset the light travels through more air, the blue scatters away, and reds and oranges are left.
+
+@topic Lightning and thunder
+@kw lightning thunder thunderstorm
+Lightning is a giant spark of static electricity built up as ice and water bits collide in storm clouds. It heateth the air around it to hotter than the Sun’s surface in an instant, and that air expands explosively: thunder. Light outruns sound, so thou seest the flash first. Roughly 3 seconds between flash and bang is 1 kilometre away.
+
+@topic Electricity
+@kw electricity electric voltage circuit resistance ohm
+Electricity is the flow of electric charge, usually electrons through a wire. Voltage is the push, current is how much flows, and resistance is how much the material fights it. Like water in a pipe: voltage is pressure, current is flow, resistance is a narrow pipe. Ohm’s law tieth them: voltage = current × resistance.
+
+@topic The water cycle
+@kw evaporation condensation precipitation hydrology groundwater aquifer watershed runoff infiltration
+@ph water cycle|groundwater|aquifer|watershed
+Water moves through the environment by evaporation, transpiration, condensation, precipitation, infiltration and runoff. Some water seeps underground and is stored in permeable rock or sediment called an aquifer. A watershed is the area whose water drains toward a shared outlet. Groundwater can move slowly and may be vulnerable to contamination that is difficult to remove.
+
+@topic The Big Bang
+@kw cosmos galaxy universe
+@ph big bang
+The Big Bang theory says the universe began extremely hot and dense about 13.8 billion years ago and hath been expandin’ ever since. It was not an explosion in space; space itself stretched. Evidence includes the faint leftover glow everywhere (the cosmic microwave background) and galaxies movin’ away from us. What came before is still an open question.
+
+@topic How planes fly
+@kw airplane aeroplane plane aerodynamics
+Four forces: lift, weight, thrust and drag. Wings are shaped and angled so they push air downward, and the air pushes the wing upward: lift. Engines give thrust to move forward against drag. When lift beats weight and thrust beats drag, the plane climbeth. Bare clever, dun know.
+
+@topic The Moon and tides
+@kw moon tide lunar eclipse
+The Moon’s gravity pulls on Earth’s oceans and raiseth bulges of water; as Earth spins, coasts pass through them, givin’ roughly two high tides a day. The Sun adds a smaller pull. Moon phases are different: they come from how much of the Moon’s sunlit half we see as it orbiteth Earth about every 29.5 days.
+
+@topic Newton's laws of motion
+@kw newton laws motion inertia force acceleration action reaction mechanics
+@ph newtons laws|newton s laws|laws of motion
+Newton’s three laws describe classical motion. First: an object keeps its state of rest or uniform straight-line motion unless a net external force acts. Second: net force equals mass times acceleration, F = ma. Third: forces between interacting bodies are equal in magnitude and opposite in direction, acting on different bodies. These laws work extremely well at everyday speeds and scales, though relativity and quantum mechanics are needed in other regimes.
+
+@topic Work, energy and power
+@kw work energy power joule watt kinetic potential conservation physics
+@ph work energy theorem|work and energy|kinetic energy|potential energy|conservation of energy|what is power in physics
+In physics, work happens when a force transfers energy through a displacement: W = Fd cos(θ). Energy is the capacity to cause change. Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh. Energy is conserved in an isolated system, though it can spread into less useful forms such as thermal energy. Power is the rate of energy transfer: P = W/t, measured in watts.
+
+@topic Momentum and impulse
+@kw momentum impulse collision conservation mass velocity physics
+@ph momentum|impulse
+Momentum is mass times velocity, p = mv, and is a vector. Impulse equals the change in momentum and, for a constant force, J = FΔt. In an isolated system total momentum is conserved, including during collisions. Increasing the time over which an object stops can reduce the average force, which is why airbags and crumple zones help.
+
+@topic Waves and frequency
+@kw wave wavelength frequency amplitude period transverse longitudinal hertz speed
+@ph wavelength
+A wave transfers energy and information without requiring a net transport of matter. Frequency is cycles per second (hertz), wavelength is the distance between matching points, and period is time per cycle. Wave speed is v = fλ. Amplitude relates to the wave’s intensity or energy, with the exact relationship depending on the kind of wave.
+
+@topic Sound and the Doppler effect
+@kw sound doppler pitch loudness frequency speed echo
+@ph doppler effect|speed of sound
+Sound is a mechanical pressure wave that needs a medium such as air; it cannot travel through a vacuum. Frequency is perceived mainly as pitch, while amplitude relates to loudness. The Doppler effect is the apparent frequency shift caused by relative motion: an approaching siren sounds higher, and a receding one lower. In air at room temperature, sound travels about 343 m/s.
+
+@topic Electric fields and voltage
+@kw electric field charge coulomb voltage potential difference
+@ph electric field|electric potential|voltage
+An electric field describes the force per unit positive test charge: E = F/q. For point charges, Coulomb’s law gives a force proportional to the product of charges and inversely proportional to distance squared. Electric potential is potential energy per unit charge; voltage is a potential difference. A field points in the direction a positive test charge would accelerate.
+
+@topic Magnetism and electromagnetic induction
+@kw magnetism magnetic field electromagnet induction faraday lenz flux
+@ph electromagnetic induction|faradays law|faraday s law|magnetic field
+Magnets and moving electric charges create magnetic fields. A changing magnetic flux through a loop induces an electromotive force: Faraday’s law gives ε = −dΦB/dt for one loop. The minus sign is Lenz’s law: the induced effect opposes the change that produced it. Generators use motion and magnetic fields to convert mechanical energy into electrical energy.
+
+@topic Thermodynamics
+@kw thermodynamics heat temperature entropy first law internal energy zeroth second third
+@ph thermodynamics|first law of thermodynamics|entropy
+Thermodynamics studies heat, work, temperature and energy. The first law is energy conservation: ΔU = Q − W when W is work done by the system. Heat is energy transferred because of a temperature difference; it is not the same thing as temperature. The second law says the total entropy of an isolated system does not decrease. It explains why real processes have a preferred direction and why no heat engine is perfectly efficient.
+
+@topic Chemistry: atoms and the periodic table
+@kw periodic table element atomic number group period valence electron
+@ph periodic table|atomic number
+The periodic table arranges elements by increasing atomic number, which is the number of protons. Rows are periods and columns are groups; elements in a group often share chemical behaviour because they have similar valence-electron arrangements. Metals are mostly on the left and centre, nonmetals on the right, with metalloids near the staircase. The table is a map of recurring patterns in electron structure.
+
+@topic Ionic and covalent bonds
+@kw chemical bond ionic covalent electron transfer sharing molecule metallic electronegativity
+@ph ionic bond|covalent bond|chemical bond|chemical bonds
+Chemical bonds arise from interactions between electrons and atomic nuclei. Ionic bonding involves electrostatic attraction between oppositely charged ions; covalent bonding involves shared electron density; metallic bonding involves delocalized electrons across a lattice. Real bonds can have mixed character. Bonding and molecular geometry strongly influence melting point, conductivity, solubility and reactivity.
+
+@topic Acids, bases and pH
+@kw acid base ph acidic alkaline neutral hydrogen hydroxide bronsted lowry neutralization
+@ph ph|acidbase|acid base|acids and bases
+In the Brønsted–Lowry model, an acid donates a proton and a base accepts one. pH is a logarithmic measure related to hydrogen-ion activity; in dilute aqueous solutions, pH below 7 is commonly acidic and above 7 basic at room temperature. Neutralization reactions involve acid-base chemistry, but the final pH depends on concentrations, strengths and quantities.
+
+@topic Chemical reactions and balancing equations
+@kw chemical reaction reactant product balance equation stoichiometry
+@ph balance chemical equation|balance a chemical equation|stoichiometry|chemical reaction
+A chemical equation represents reactants becoming products. It must be balanced because atoms are conserved: the number of each type of atom is the same on both sides. Change coefficients in front of formulas, never the subscripts inside a chemical formula. Coefficients also give mole ratios, which are the foundation of stoichiometry calculations.
+
+@topic Moles and Avogadro's number
+@kw mole mol avogadro number particles molar mass chemistry
+@ph avogadro|molar mass|mole|moles
+A mole is an amount containing exactly 6.02214076 × 10²³ specified entities (Avogadro’s constant). It connects microscopic particles to measurable mass. Moles = mass ÷ molar mass, and particles = moles × Avogadro’s constant. In a balanced reaction, coefficient ratios tell you how many moles of each reactant are consumed and product formed.
+
+@topic States of matter and phase changes
+@kw solid liquid gas plasma melting boiling freezing sublimation
+@ph states of matter|phase change|sublimation
+The common states of matter are solid, liquid and gas; plasma is an ionized gas. In a solid, particles vibrate around relatively fixed positions; in a liquid they move past one another; in a gas they move freely and are far apart. Melting, freezing, vaporization, condensation and sublimation are phase changes. During a pure substance’s phase change at constant pressure, added energy changes the arrangement rather than raising temperature.
+
+@topic Cell biology
+@kw cell biology membrane cytoplasm organelle eukaryote prokaryote nucleus mitochondria ribosome
+@ph cell biology|cell membrane|organelle|organelles
+Cells are the basic structural and functional units of life. The plasma membrane controls exchange with the environment; the nucleus stores most eukaryotic DNA; ribosomes build proteins; mitochondria carry out much cellular energy conversion. Plant cells also have chloroplasts for photosynthesis and a cell wall. Not all cells have the same organelles or internal organization.
+
+@topic Cellular respiration
+@kw cellular respiration glucose atp mitochondria glycolysis krebs cycle oxidative phosphorylation
+@ph cellular respiration|krebs cycle|atp production
+Cellular respiration transfers energy from nutrients into ATP, the cell’s usable energy currency. Glycolysis breaks glucose into pyruvate in the cytoplasm; in aerobic eukaryotic cells, further oxidation occurs through the citric acid cycle and oxidative phosphorylation in mitochondria. Oxygen is the final electron acceptor in the usual aerobic pathway. Fermentation allows ATP production without oxygen-dependent respiration.
+
+@topic Mitosis and meiosis
+@kw mitosis meiosis cell division chromosome daughter cells gamete
+@ph mitosis|meiosis
+Mitosis usually produces two genetically similar daughter cells for growth and repair, maintaining chromosome number. Meiosis involves two divisions and produces haploid cells used in sexual reproduction, with genetic variation from crossing over and independent assortment. Errors in chromosome separation can lead to abnormal chromosome numbers. The two processes have different purposes and outcomes.
+
+@topic The immune system
+@kw immune system white blood cells innate adaptive lymphocyte pathogen antibody t cell b
+@ph immune system|innate immunity|adaptive immunity
+The immune system defends the body. Innate immunity responds quickly using barriers, inflammation and cells that recognize common danger signals. Adaptive immunity is more targeted: B cells can produce antibodies, while T cells help coordinate responses or kill infected cells. Memory cells can make later responses faster. Immune responses are complex, and inflammation is not automatically evidence of infection.
+
+@topic Genetics and Punnett squares
+@kw genetics allele dominant recessive genotype phenotype punnett inheritance
+@ph punnett square|dominant and recessive|genotype|phenotype
+A gene is a DNA sequence associated with a functional product or trait. Different versions are alleles. Genotype describes an organism’s genetic variants; phenotype is its observable characteristics, shaped by genes and environment. A Punnett square predicts possible allele combinations under a simplified inheritance model. Dominant does not mean more common, stronger, or better.
+
+@topic Plate tectonics and earthquakes
+@kw plate tectonics earthquake fault continental drift seismic volcano
+@ph what causes earthquakes|why do earthquakes happen|plate tectonics|how do earthquakes happen|continental drift
+Earth’s lithosphere is divided into tectonic plates that move slowly over the softer mantle beneath. At convergent boundaries plates collide; at divergent boundaries they move apart; at transform boundaries they slide past. Stress can build along faults and release suddenly as an earthquake. Plate interactions also create mountains, volcanoes, ocean trenches and new crust.
+
+@topic Circular motion and centripetal force
+@kw centripetal circular motion acceleration angular velocity
+An object moving in a circle is accelerating even at constant speed because its direction changes. The inward centripetal acceleration is a = v²/r = ω²r, so the required net inward force is mv²/r. Centripetal force is not a new kind of force; it is the name for the net inward force supplied by tension, friction, gravity or another interaction.
+
+@topic Sound and resonance
+@kw sound frequency pitch amplitude resonance standing wave
+Sound is a mechanical pressure wave that travels through a medium; it cannot travel through a vacuum. Frequency is perceived mainly as pitch, while amplitude relates to loudness. Resonance occurs when a system is driven near one of its natural frequencies, producing a larger response. Musical instruments use resonant strings, air columns and bodies to shape sound.
+
+@topic Optics and lenses
+@kw optics reflection refraction lens focal length image
+Light reflects from surfaces and refracts when its speed changes between materials. A converging lens brings parallel rays toward a focal point; a diverging lens spreads them. For a thin lens, 1/f = 1/do + 1/di using a consistent sign convention. Cameras, microscopes, telescopes and eyeglasses use combinations of lenses to form or correct images.
+
+@topic Entropy
+@kw entropy disorder microstates second law thermodynamics information
+@ph entropy|what is entropy|second law of thermodynamics
+Entropy is a state function that, in statistical mechanics, is related to the number of microscopic arrangements compatible with a macroscopic state: S = kB ln Ω. It is not simply disorder. The second law says the total entropy of an isolated system does not decrease. Local order can increase when energy and entropy are transferred to the surroundings.
+
+@topic AC and DC electricity
+@kw alternating current direct frequency rms
+Direct current flows with a constant polarity; alternating current periodically reverses direction. Household power is AC because transformers make voltage conversion practical for distribution. AC voltage and current are often described by RMS values, which correspond to the DC values that would deliver the same average power to a resistor. Actual grid frequency and voltage depend on the country.
+
+@topic Fluid mechanics and pressure
+@kw fluid mechanics pressure pascal bernoulli viscosity flow
+Fluid mechanics studies liquids and gases. Pressure is force per area; in a static fluid it increases with depth by ρgh. Pascal’s principle says a pressure change applied to a confined fluid is transmitted throughout it. Bernoulli’s equation relates pressure, speed and height for ideal steady flow along a streamline; real fluids also have viscosity and energy losses.
+
+@topic Heat transfer
+@kw conduction convection radiation thermal energy
+Heat moves by conduction, convection and radiation. Conduction transfers energy through microscopic interactions, especially in solids. Convection transfers heat through bulk motion of a fluid. Thermal radiation is electromagnetic energy and can travel through a vacuum. Real systems often combine all three mechanisms, and insulation works by reducing one or more paths for heat flow.
+
+@topic Thermal expansion
+@kw thermal expansion coefficient length change temperature
+Most materials expand when heated and contract when cooled. For small temperature changes, linear expansion is ΔL = αL₀ΔT, where α is the coefficient of linear expansion. Different expansion rates matter in bridges, railways, engines, electronics and glass assemblies. Designers use expansion joints, clearances and material pairing to prevent unwanted stresses.
+
+@topic Chemical equilibrium
+@kw chemical equilibrium reaction le chatelier constant
+Chemical equilibrium occurs when forward and reverse reaction rates are equal, so concentrations remain constant over time even though reactions continue microscopically. The equilibrium constant describes the ratio of product and reactant activities at a given temperature. Le Châtelier’s principle predicts how a system responds to a disturbance, but the exact shift depends on the reaction and conditions.
+
+@topic Oxidation and reduction
+@kw redox oxidation reduction electron transfer state
+Oxidation is loss of electrons and reduction is gain of electrons; they occur together in redox reactions. Oxidation states help track electron transfer. The oxidizing agent accepts electrons and is reduced; the reducing agent donates electrons and is oxidized. Batteries, corrosion, combustion, metabolism and metal extraction all involve redox chemistry.
+
+@topic Polymers and plastics
+@kw polymer plastic monomer thermoplastic thermoset
+A polymer is a large molecule built from repeating or related units called monomers. Plastics are polymer-based materials, often combined with additives. Thermoplastics soften when heated and can often be remoulded; thermosets form cross-linked networks that do not simply melt on reheating. Polymer properties depend on chain structure, molecular weight, crystallinity, additives and processing.
+
+@topic Reaction rates and catalysts
+@kw chemical kinetics reaction rate catalyst activation energy
+Chemical kinetics studies how quickly reactions occur and what controls their rates. Concentration, temperature, surface area and catalysts can affect reaction speed. A catalyst provides an alternative pathway with lower activation energy and is regenerated overall; it does not change the equilibrium constant. Rate laws are determined experimentally and cannot always be inferred from the balanced equation.
+
+@topic The human nervous system
+@kw nervous system neuron synapse brain spinal cord
+The nervous system receives information, processes it and coordinates responses. Neurons communicate through electrical signals along their membranes and chemical or electrical synapses. The central nervous system includes the brain and spinal cord; the peripheral nervous system connects it to the body. Sensory, motor and autonomic pathways support perception, movement and internal regulation.
+
+@topic Hormones and the endocrine system
+@kw endocrine system hormone gland insulin thyroid cortisol
+The endocrine system uses hormones—chemical messengers released into the blood—to coordinate functions such as growth, metabolism, reproduction and stress responses. The pancreas releases insulin and glucagon to help regulate blood glucose; the thyroid produces hormones that influence metabolism; the adrenal glands produce hormones including cortisol and adrenaline. Hormone effects depend on receptors, timing and feedback loops.
+
+@topic Human digestion
+@kw digestive system stomach small intestine enzymes absorption
+Digestion breaks food into molecules that can be absorbed. Mechanical processing begins in the mouth; stomach acid and enzymes help digest proteins; most nutrient absorption occurs in the small intestine, whose surface is enlarged by folds and villi. The large intestine absorbs water and hosts a complex microbial community. The liver and pancreas provide important digestive substances.
+
+@topic The carbon cycle
+@kw carbon cycle photosynthesis respiration ocean fossil fuel
+Carbon moves among the atmosphere, oceans, living organisms, soils, rocks and fossil fuels. Photosynthesis takes carbon dioxide from the air or water; respiration and decomposition return carbon; oceans exchange carbon with the atmosphere; geological processes store or release it over long timescales. Human fossil-fuel combustion and land-use change move additional carbon into the atmosphere.
+
+@topic The nitrogen cycle
+@kw nitrogen cycle fixation nitrification denitrification bacteria
+Most organisms cannot use atmospheric nitrogen gas directly. Nitrogen-fixing microbes convert it into biologically useful compounds; nitrification converts ammonium into nitrite and nitrate; plants assimilate nitrogen; decomposition returns it to soil; denitrification returns nitrogen gas to the atmosphere. Fertilizer production and use have greatly altered the global nitrogen cycle.
+
+@topic Astronomy: stars and stellar evolution
+@kw astronomy star nebula fusion main sequence supernova
+Stars form when gas clouds collapse under gravity and heat their cores enough for nuclear fusion. A star’s mass largely determines its lifetime and final fate. Sun-like stars expand into red giants and end as white dwarfs; much more massive stars can undergo core-collapse supernovae, leaving neutron stars or black holes. Fusion builds heavier elements up to iron-group nuclei in stellar processes.
+
+@topic The solar system
+@kw solar system planets asteroid comet orbit sun
+The Solar System formed about 4.6 billion years ago from a collapsing cloud of gas and dust. It includes the Sun, eight recognized planets, dwarf planets, moons, asteroids, comets and smaller bodies. The inner planets are rocky; the outer planets are giant planets. Planetary orbits are shaped mainly by gravity, and the system contains distant icy populations beyond Neptune.
+
+@topic Relativity: special relativity
+@kw special relativity speed of light time dilation length contraction
+Special relativity is based on the principle that physical laws are the same in inertial frames and that the speed of light in vacuum is constant for all inertial observers. Consequences include time dilation, length contraction and relativity of simultaneity. The relation E = mc² expresses mass-energy equivalence. Everyday Newtonian mechanics is an excellent approximation at speeds far below light speed.
+
+@topic Quantum mechanics
+@kw quantum mechanics wavefunction uncertainty superposition measurement
+Quantum mechanics describes matter and light at small scales. A quantum state encodes probabilities for measurement outcomes; superposition allows combinations of states, and measurement outcomes follow probability rules. The uncertainty principle limits how precisely certain pairs of quantities, such as position and momentum, can be jointly specified. Quantum theory is extraordinarily successful, though its interpretation remains debated.
+
+@topic The standard model of particle physics
+@kw standard model quarks leptons bosons higgs particle physics
+The Standard Model describes known elementary particles and three fundamental interactions: electromagnetic, weak and strong. Matter particles include quarks and leptons; force carriers include photons, gluons and W and Z bosons; the Higgs boson is associated with the Higgs field. Gravity is not included in the Standard Model, and important questions such as dark matter remain unresolved.
+
+@topic Geology: rocks and the rock cycle
+@kw geology igneous sedimentary metamorphic rock cycle
+Rocks are commonly grouped as igneous, sedimentary or metamorphic. Igneous rocks form as magma or lava cools; sedimentary rocks form from deposited material or chemical and biological processes; metamorphic rocks change under heat, pressure and fluids without fully melting. The rock cycle describes how geological processes transform rocks over time.
+
+@topic Weather fronts and air masses
+@kw meteorology weather front cold warm occluded air mass
+An air mass is a large body of air with relatively similar temperature and moisture. A front is a boundary between air masses. Cold fronts often bring a band of showers or storms as colder air advances; warm fronts commonly bring broader areas of clouds and precipitation; occluded fronts form when a cold front overtakes a warm front. Actual weather depends on moisture, stability and local geography.
+
+@topic The Coriolis effect
+@kw coriolis effect earth rotation wind ocean circulation
+The Coriolis effect is an apparent deflection of moving objects when viewed in a rotating reference frame such as Earth. It acts to the right of motion in the Northern Hemisphere and left in the Southern Hemisphere. It influences large-scale winds and ocean currents, but it is not the force that starts a toilet flushing or determines the direction of every small whirlpool.
+
+@topic Nuclear fission and fusion
+@kw nuclear fission fusion reactor uranium deuterium energy
+@ph nuclear fusion|nuclear fission|fusion|fission|fusion reactor|chain reaction
+Nuclear fission splits heavy nuclei, releasing energy and neutrons that can sustain a chain reaction. Nuclear power plants use controlled fission to heat a working fluid and drive turbines. Fusion combines light nuclei and powers stars; practical controlled fusion for electricity remains an engineering challenge. Both processes involve changes in nuclear binding energy, not ordinary chemical combustion.
+
+@topic Climate adaptation and mitigation
+@kw climate adaptation mitigation resilience emissions infrastructure
+Climate mitigation reduces the causes of climate change, especially greenhouse-gas emissions or increases in carbon storage. Adaptation reduces harm from climate impacts through measures such as heat planning, flood protection, resilient infrastructure and ecosystem restoration. Both are needed because some warming is already occurring and further changes depend on future emissions.
+
+@topic Biodiversity and conservation
+@kw biodiversity conservation habitat fragmentation extinction ecosystem
+Biodiversity includes variation within species, between species and among ecosystems. Major pressures include habitat loss, overexploitation, invasive species, pollution and climate change. Conservation can protect habitats, restore ecosystems, manage harvesting and support Indigenous-led stewardship. Conservation goals involve ecological evidence as well as social, cultural and economic considerations.
+
+@topic The ocean and currents
+@kw ocean currents thermohaline circulation gyre upwelling
+Ocean circulation is driven by wind, Earth’s rotation, density differences and the shape of ocean basins. Surface currents form large gyres; deep circulation is influenced by temperature and salinity, sometimes called thermohaline circulation. Upwelling brings nutrient-rich deep water toward the surface and can support productive fisheries. Ocean currents redistribute heat and influence climate.
+
+@topic Volcanoes and volcanic hazards
+@kw volcano magma lava eruption ash pyroclastic flow
+Volcanoes form where magma reaches the surface, commonly near plate boundaries or hotspots. Eruptions can produce lava, ash, gases, pyroclastic flows and lahars. Hazard depends on magma composition, viscosity, gas content, eruption style and nearby population. Volcano monitoring uses earthquakes, ground deformation, gas measurements and thermal observations to assess changing activity.
+
+@topic Glaciers and ice sheets
+@kw glacier ice sheet flow ablation accumulation climate
+Glaciers are persistent bodies of ice that flow under gravity when snow accumulation exceeds long-term loss. Accumulation adds mass; ablation removes it through melting, sublimation and calving. Ice sheets cover vast land areas in Greenland and Antarctica. Their changes affect sea level, freshwater systems and regional climate, and glacier records preserve evidence of past climate.
+
+@topic The science of snow
+@kw snow crystal formation humidity temperature dendrite
+Snow crystals form when water vapour deposits as ice in cold clouds. Their shapes depend on temperature and humidity during growth; branching dendrites are only one possible form. Snowpack changes as crystals bond, break, round and metamorphose under temperature gradients. These processes influence avalanche conditions, insulation, water storage and ski-snow behaviour.
+
+@topic Avalanche basics
+@kw avalanche slab weak layer snowpack terrain safety
+Avalanches occur when a snowpack fails and snow moves downslope. Slab avalanches involve a cohesive layer breaking over a weaker layer. Terrain, weather, snowpack structure and human triggers interact. Avalanche risk is complex and cannot be judged from one clue; backcountry travel requires formal training, current forecasts, rescue equipment and practiced companion rescue. This overview is not a field safety assessment.
+

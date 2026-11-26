@@ -1,0 +1,179 @@
+@topic The Great Lakes
+@cat can
+@kw great lakes superior huron michigan erie ontario freshwater st lawrence
+@ph great lakes|lake ontario|lake superior
+The Great Lakes are Superior, Michigan, Huron, Erie and Ontario, and together they hold about a fifth of the world's surface fresh water. Lake Superior is the largest by area, and all but Michigan are shared by Canada and the United States. They drain east through the St. Lawrence River to the Atlantic. Toronto sits on the northwest shore of Lake Ontario.
+
+@topic The Rocky Mountains
+@cat can
+@kw rocky mountains banff jasper alberta british columbia continental divide rockies
+@ph rocky mountains|the rockies|banff|jasper
+The Rocky Mountains run from northern British Columbia down through the United States to New Mexico. The Canadian Rockies straddle the Alberta and British Columbia border and include Banff, Jasper, Yoho and Kootenay national parks. The Continental Divide runs along the crest, sending rivers toward different oceans. Their rock layers are mostly ancient seafloor sediments pushed up and folded.
+
+@topic The Canadian Shield
+@cat can
+@kw canadian shield precambrian bedrock ontario quebec rock lakes mining
+@ph canadian shield
+The Canadian Shield is a huge area of ancient Precambrian rock covering much of eastern and central Canada, around Hudson Bay. It is some of the oldest exposed rock on Earth, scraped bare by glaciers and dotted with lakes and thin soil. It is rich in minerals, so mining is important, and it is the rugged cottage country north of Toronto.
+
+@topic Hockey in Canada
+@cat can
+@kw hockey nhl stanley cup leafs canadiens puck rink olympic canada national sport
+@ph hockey history|history of hockey|stanley cup|national sport
+Modern organized ice hockey was shaped in Montreal in the 1870s, and it is Canada's winter sport and a huge part of its culture. The Stanley Cup, first awarded in 1893, is the NHL's championship trophy. Canada has won many Olympic gold medals, including the famous 1972 Summit Series and several recent ones. The Toronto Maple Leafs last won the Cup in 1967.
+
+@topic Canadian health care
+@cat can
+@kw health care medicare canada health act provinces public insurance ohip
+@ph canadian health care|medicare in canada|ohip|healthcare system
+Canada has a publicly funded system, often called medicare, run by the provinces and territories under the federal Canada Health Act. It covers medically necessary hospital and doctor services without direct charges at the point of care. Many things such as most prescription drugs outside hospitals, dental and vision are covered only partly or through private insurance. Wait times for some services are a recurring debate.
+
+@topic Residential schools and reconciliation
+@cat can
+@kw residential schools reconciliation truth commission indigenous survivors orange shirt
+@ph residential schools|truth and reconciliation|orange shirt day|reconciliation
+For over a century, ending in 1996, the federal government and churches ran residential schools that took Indigenous children from their families to assimilate them. Many suffered abuse and neglect, and thousands died. The Truth and Reconciliation Commission issued 94 Calls to Action in 2015. September 30 is the National Day for Truth and Reconciliation, and Orange Shirt Day honours survivors.
+
+@topic The Hudson's Bay Company
+@cat can
+@kw hudson's bay company hbc fur trade beaver furs charter rupert's land
+@ph hudson's bay company|hudsons bay company|fur trade|hbc
+The Hudson's Bay Company was chartered in 1670 and became one of the oldest companies in the world. It dominated the fur trade, working with Indigenous trappers and traders, and for a long time effectively governed much of what is now western and northern Canada. It later became a department-store chain and entered creditor protection in 2025, closing its stores.
+
+@topic Niagara Falls
+@cat can
+@kw niagara falls horseshoe american bridal veil ontario new york waterfall hydroelectric
+@ph niagara falls
+Niagara Falls is a group of three waterfalls on the Niagara River at the border of Ontario and New York: Horseshoe, American and Bridal Veil. The Horseshoe Falls, mostly on the Canadian side, is the largest and carries most of the flow. Much of the water is diverted to hydroelectric plants, and the falls slowly erode upstream. They sit about 130 kilometres from Toronto.
+
+@topic Toronto neighbourhoods
+@cat can
+@kw toronto neighbourhoods kensington chinatown distillery danforth annex yorkville scarborough etobicoke beaches
+@ph toronto neighbourhoods|toronto neighborhoods|parts of toronto
+Toronto is a patchwork of neighbourhoods. Kensington Market is bohemian with vintage shops and food stalls, Chinatown on Spadina is dense with restaurants, and the Danforth is known for Greek food. The Annex and Yorkville are leafy and upscale, the Distillery District has Victorian brick buildings, and the Beaches have a lakeside boardwalk. Scarborough has the Bluffs and Etobicoke has big parks and lakefront.
+
+@topic The Toronto Islands
+@cat can
+@kw toronto islands ferry centre island ward's island hanlan's point lake ontario beach billy bishop
+@ph toronto islands|toronto island|centre island
+The Toronto Islands are a chain of small islands just offshore in Lake Ontario, reached by ferry from the foot of Bay Street. They have beaches, bike paths, a small amusement park on Centre Island and a community of residents on Ward's Island. They give a great view of the skyline, and the city's downtown airport, Billy Bishop, sits at the western end.
+
+@topic St. Lawrence Market
+@cat can
+@kw st lawrence market peameal bacon sandwich farmers market food toronto
+@ph st lawrence market|saint lawrence market|peameal bacon
+St. Lawrence Market is a historic public market in downtown Toronto, with the main market open most days and a Saturday farmers' market. It is famous for the peameal bacon sandwich, cornmeal-crusted back bacon on a bun, as well as cheeses, fish, bread and produce. National Geographic once ranked it among the best food markets in the world.
+
+@topic TFSA and RRSP
+@cat can
+@kw tfsa rrsp savings account registered retirement tax free canada contribution room
+@ph tfsa|rrsp|retirement savings|registered retirement savings plan
+In Canada a TFSA, a Tax-Free Savings Account, lets investments grow and be withdrawn without tax, and you do not get a deduction when you contribute. An RRSP, a Registered Retirement Savings Plan, gives a tax deduction when you contribute but taxes withdrawals as income. Each has annual contribution limits set by the government. Which suits you depends on your income now versus in retirement, so it is worth checking with a financial advisor.
+
+@topic How to build a habit
+@cat life
+@kw habit routine cue reward consistency cue behaviour tiny habits streak
+@ph build a habit|how to build habits|habit formation|form a habit
+Habits stick when they are easy, specific and tied to something you already do. Start tiny, for example one minute of stretching after brushing your teeth, and make it obvious with a clear cue. A reward right after helps your brain link the two. Research suggests building a habit takes anywhere from a couple of months on average, and missing a day matters far less than quitting after one slip.
+
+@topic Time management
+@cat life
+@kw time management priorities planning to do list calendar focus pomodoro eisenhower
+@ph time management|manage my time|prioritise|prioritize tasks
+Good time management starts with knowing what matters most and doing it first. Write down tasks, rank them by importance and deadline, and block time on a calendar for the big ones. Techniques like the Pomodoro method, which uses 25-minute focus sprints, can help, as can saying no to low-value requests. Plan for interruptions, because most estimates run short.
+
+@topic Procrastination
+@cat life
+@kw procrastination putting off avoid motivation delay start task anxiety
+@ph procrastination|why do i procrastinate|stop procrastinating
+Procrastination is usually about managing uncomfortable feelings such as boredom, anxiety or fear of failure, not about laziness. Making the first step tiny, committing to just five minutes, removing distractions and setting a small deadline can all help. Being kind to yourself about past delays works better than guilt, which tends to make avoidance worse.
+
+@topic Public speaking
+@cat life
+@kw public speaking presentation nervous speech audience practice anxiety talk
+@ph public speaking|giving a presentation|nervous speaking|speech tips
+Most people feel nervous before speaking, and a little adrenaline can actually help. Know your opening and closing by heart, structure the talk around two or three main points, and practise out loud, ideally in front of a friend. Slow your pace, pause between ideas, and look at individual faces. Mistakes rarely bother the audience as much as they bother you.
+
+@topic Breathing and stress
+@cat life
+@kw breathing stress calm relax anxiety exhale parasympathetic box breathing
+@ph box breathing|calm down|breathing exercise|how to relax
+Slow breathing can calm the body's stress response. A simple method is to breathe in through your nose for four seconds and breathe out slowly for six to eight; longer exhales tend to settle the heart rate. Box breathing uses four seconds in, four hold, four out and four hold. These are general wellbeing tips, and if stress feels overwhelming, talking to a doctor or counsellor is a good step.
+
+@topic Exercise and strength training
+@cat life
+@kw exercise strength training muscle weights cardio workout progressive overload fitness
+@ph strength training|how to build muscle|exercise basics|workout
+Health guidelines for adults recommend about 150 minutes of moderate aerobic activity a week plus strength work on two or more days. Muscles grow when you gradually challenge them, called progressive overload, then get enough protein and sleep to recover. Start with simple movements such as squats, pushes, pulls and carries, and build slowly. If you have a medical condition, check with your doctor first.
+
+@topic Hydration
+@cat life
+@kw hydration water drink thirst dehydration fluids electrolytes eight glasses
+@ph how much water|hydration|drink water|dehydration
+There is no magic number, but most adults do well with roughly two to three litres of total fluid a day, including food and other drinks. Thirst is a decent guide for most healthy people, and pale yellow urine suggests you are well hydrated. You need more when it is hot, when you exercise, or when you are ill. Very large amounts of water can be harmful, so there is no benefit in forcing it.
+
+@topic Cooking: knife skills
+@cat life
+@kw knife skills chopping dicing sharp knife cutting board claw grip chef onion vegetables slicing mincing
+@ph knife skills|how to chop|how to cut onions|chef knife
+A sharp knife is safer than a dull one because it needs less force and slips less. Use a stable cutting board, curl your fingertips into a claw grip on the food, and let the side of the blade guide against your knuckles. Rock the knife through the food rather than hacking. Keep the tip down and cut away from your body, and wipe the board with a damp cloth beneath it to stop it sliding.
+
+@topic Baking: how bread rises
+@cat life
+@kw bread yeast dough rise gluten fermentation baking sourdough proof oven
+@ph how does bread rise|how bread rises|bread baking|sourdough
+Bread rises because yeast eats the sugars in dough and releases carbon dioxide gas. Gluten, a stretchy protein network made by mixing flour and water, traps the gas in tiny bubbles and the dough expands. In the hot oven the gas expands further, then the heat sets the structure. Sourdough uses a wild culture of yeast and bacteria, which adds a tangy flavour.
+
+@topic Tea
+@cat life
+@kw tea camellia sinensis black green oolong white herbal steeping caffeine
+@ph tea|green tea|black tea|how to brew tea
+Real tea comes from the leaves of the Camellia sinensis plant. Black, green, oolong and white tea differ mainly in how much the leaves are oxidized, from fully for black to hardly at all for green and white. Green tea is best around 75 to 80 degrees Celsius and black tea with boiling water; steep for two to five minutes. Herbal tisanes come from other plants and do not contain caffeine unless added.
+
+@topic Note-taking methods
+@cat life
+@kw note taking notes cornell method outline mind map study summary
+@ph note taking|taking notes|cornell notes|cornell method
+Good notes capture ideas, not every word. The Cornell method splits a page into a notes column, a cue column and a summary, which makes review easy. Outlines and mind maps suit different subjects. Reviewing and rewriting notes in your own words soon after class does more for memory than recopying them neatly.
+
+@topic Negotiation basics
+@cat life
+@kw negotiation salary bargaining offer compromise batna interests anchor
+@ph negotiation|how to negotiate|negotiate salary|negotiating
+Prepare before you negotiate. Know your goals, your alternatives if there is no deal, and what the other side likely wants. Focus on interests rather than fixed positions, ask questions, and offer trade-offs so both sides gain something. Naming a well-researched number first can anchor the discussion. Stay polite and be willing to walk away if the deal is poor.
+
+@topic How to write a story
+@cat arts
+@kw writing story fiction plot character conflict setting narrative draft
+@ph how to write a story|write a story|story writing|creative writing
+A story needs a character who wants something and an obstacle in the way. Build tension by letting events get harder, bring them to a turning point, and then resolve it so the character has changed. Show details through action and dialogue rather than explanation. Write a rough draft all the way through before editing, because you cannot fix what you have not written.
+
+@topic Poetry: meter and form
+@cat arts
+@kw poetry meter rhyme sonnet iambic pentameter haiku stanza verse
+@ph poetry|iambic pentameter|sonnet|meter in poetry
+Meter is the rhythm of stressed and unstressed syllables in a line. Shakespeare often wrote in iambic pentameter, ten syllables with five da-DUM beats per line. A sonnet has fourteen lines, with a Shakespearean sonnet rhyming ABAB CDCD EFEF GG. A haiku is a short three-line form, traditionally with five, seven and five syllables in English. Free verse ignores fixed meter and rhyme.
+
+@topic Shakespeare
+@cat arts
+@kw shakespeare hamlet macbeth romeo juliet globe elizabethan playwright sonnets
+@ph shakespeare|william shakespeare|hamlet|macbeth
+William Shakespeare was an English playwright and poet who lived from 1564 to 1616. He wrote about 37 plays, including Hamlet, Macbeth, Romeo and Juliet and A Midsummer Night's Dream, as well as 154 sonnets. His company performed at the Globe Theatre in London. He is credited with coining or popularizing many words and phrases that we still use.
+
+@topic Painting: perspective
+@cat arts
+@kw painting perspective vanishing point horizon renaissance drawing depth
+@ph one point perspective|linear perspective|vanishing point|perspective drawing
+Linear perspective is a way to show depth on a flat surface. Parallel lines that recede from the viewer appear to meet at a vanishing point on the horizon line, and objects get smaller with distance. Renaissance artists such as Brunelleschi and Alberti worked out the mathematics in the fifteenth century. Colour also helps, since distant objects look lighter and bluer, a trick called atmospheric perspective.
+
+@topic Film: three-act structure
+@cat arts
+@kw film screenplay three act structure setup confrontation resolution story plot twist
+@ph three act structure|three-act structure|screenwriting
+Many films follow a three-act structure. Act one sets up the character and world and ends with a turning point that launches the story. Act two, the longest, brings rising obstacles and complications, often with a low point near the end. Act three is the climax and resolution. Not every film follows it, but it is a handy map for building tension.
+
+@topic Guitar basics
+@cat arts
+@kw guitar chords strings tuning fretboard strum beginner practice
+@ph guitar basics|learn guitar|guitar chords|how to play guitar
+Standard guitar tuning from the thickest to thinnest string is E, A, D, G, B, E. Beginners usually start with open chords such as G, C, D, E minor and A minor, which cover a huge number of songs. Practise short sessions daily, press close to the fret, and use a tuner. Fingertips toughen up after a couple of weeks.

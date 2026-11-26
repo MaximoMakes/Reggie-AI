@@ -1,0 +1,155 @@
+@topic CRISPR Gene Editing Advanced
+@cat sci
+@kw crispr cas9 base editing prime editing gene drive
+@ph crispr|base editing|prime editing|gene editing
+CRISPR-Cas systems have moved far beyond simple cut-and-repair. Base editors convert one DNA base to another without double-strand breaks, reducing unwanted insertions and deletions. Prime editors can write new sequences more flexibly by using a reverse-transcriptase fusion. Gene drives can spread edits through wild populations. Delivery methods, off-target effects, immune responses and ethical governance remain the central practical and societal challenges.
+
+@topic mRNA Technology Beyond Vaccines
+@cat sci
+@kw mrna therapeutics personalised cancer vaccines protein replacement
+@ph mrna therapeutics|mrna cancer vaccine|mrna drugs
+The lipid-nanoparticle mRNA platform used for COVID-19 vaccines is now applied to personalised cancer vaccines, protein-replacement therapies, in-vivo gene editing payloads and autoimmune treatments. Manufacturing can be rapid once a sequence is known, and the same process can encode essentially any protein. Stability, delivery to the right tissues and controlling innate immune activation are active engineering problems.
+
+@topic GLP-1 and Incretin Drugs
+@cat sci
+@kw glp-1 semaglutide tirzepatide incretin obesity diabetes
+@ph glp-1|semaglutide|tirzepatide|incretin drugs
+GLP-1 receptor agonists and dual/triple agonists such as semaglutide and tirzepatide produce substantial weight loss and improve glycaemic control by acting on appetite, gastric emptying and multiple metabolic pathways. Clinical trials have shown large average reductions in body weight and improvements in cardiovascular risk markers. Long-term safety, preservation of lean mass, cost and equitable access are major ongoing discussions.
+
+@topic Solid-State Batteries
+@cat sci
+@kw solid state battery lithium metal electrolyte densit
+@ph solid-state battery|solid state lithium|ceramic electrolyte
+Solid-state batteries replace the flammable liquid electrolyte with a solid ceramic, sulphide or polymer electrolyte. They promise higher energy density (especially with lithium-metal anodes), improved safety and potentially faster charging. As of late 2026, hybrid/semi-solid cells are entering limited commercial vehicles while true all-solid-state cells remain mostly at pilot scale; companies such as QuantumScape, Toyota, CATL and ProLogium target broader production later in the decade. Interface stability, manufacturing yield and cost are the main remaining hurdles.
+
+@topic Perovskite Solar Cells
+@cat sci
+@kw perovskite solar tandem silicon perovskite efficiency
+@ph perovskite solar|perovskite cells|tandem solar
+Perovskite materials can be solution-processed into highly efficient solar cells. Tandem devices that stack a perovskite layer on silicon have exceeded the practical efficiency limits of single-junction silicon. Stability under heat, moisture and prolonged illumination, together with the presence of lead in many formulations, remain the principal barriers to large-scale commercial deployment.
+
+@topic Quantum Error Correction
+@cat sci
+@kw quantum error correction surface code logical qubit
+@ph quantum error correction|surface code|logical qubits
+Quantum error correction encodes a logical qubit into many physical qubits so that errors can be detected and corrected without destroying the quantum information. The surface code is a leading candidate because of its relatively high threshold and nearest-neighbour connectivity requirements. Achieving useful logical qubits demands physical error rates below threshold and large numbers of physical qubits per logical qubit; progress is measured in both qubit count and error-rate reduction.
+
+@topic Nuclear Fusion Progress
+@cat sci
+@kw nuclear fusion tokamak stellarator inertial confinement net energy
+@ph nuclear fusion|tokamak|fusion energy|net energy gain
+Magnetic-confinement (tokamak, stellarator) and inertial-confinement approaches have both demonstrated scientific break-even or better in recent years. Turning that into a reliable, economical power plant still requires advances in plasma-facing materials, continuous operation, tritium breeding, and dramatic cost reduction. Multiple private and public programmes are racing toward pilot plants in the 2030s.
+
+@topic Epigenetics and Gene Regulation
+@cat sci
+@kw epigenetics dna methylation histone modification chromatin
+@ph epigenetics|dna methylation|histone modification
+Epigenetic marks such as DNA methylation and histone modifications alter gene expression without changing the underlying DNA sequence. They are central to development, cellular identity, ageing and some diseases. A growing class of drugs aims to modulate these marks; understanding cell-type specificity and long-term effects is essential.
+
+@topic Mitochondrial Biology
+@cat sci
+@kw mitochondria mitochondrial dna bioenergetics mitophagy
+@ph mitochondria|mitochondrial dna|cellular respiration
+Mitochondria generate most of the cell’s ATP and also regulate apoptosis, calcium signalling and aspects of innate immunity. They contain their own DNA, inherited maternally. Dysfunction is implicated in ageing, neurodegeneration and metabolic disease; the process of mitophagy clears damaged mitochondria and is itself a therapeutic target.
+
+@topic Protein Structure Prediction
+@cat sci
+@kw alphafold protein structure prediction esmfold
+@ph alphafold|protein structure prediction|esmfold
+Deep-learning systems such as AlphaFold and ESMFold predict three-dimensional protein structures from sequence with high accuracy for a large fraction of proteins. This has accelerated structural biology, drug design, and the study of protein function and interactions. Remaining challenges include disordered regions, protein–protein complexes, and dynamics.
+
+@topic Climate Intervention and Geoengineering
+@cat sci
+@kw geoengineering solar radiation management carbon dioxide removal
+@ph geoengineering|solar radiation management|carbon removal
+Proposed climate interventions include carbon-dioxide removal (direct air capture, enhanced weathering, afforestation) and solar-radiation management (stratospheric aerosols, marine cloud brightening). Both raise profound scientific, ethical and governance questions. Carbon removal is generally viewed as necessary alongside emissions cuts; solar-radiation management is far more controversial.
+
+@topic Antibiotic Resistance
+@cat sci
+@kw antibiotic resistance antimicrobial resistance amr superbugs
+@ph antibiotic resistance|antimicrobial resistance|superbugs
+Bacteria evolve resistance through mutation and horizontal gene transfer. The pipeline of new antibiotics has been thin for decades. Stewardship (using existing drugs carefully), rapid diagnostics, vaccines, phage therapy and novel drug classes are all part of the response. Surveillance of resistance genes in the environment and clinics is essential.
+
+@topic Longevity and Ageing Research
+@cat sci
+@kw longevity ageing senolytics caloric restriction mtor
+@ph longevity research|senolytics|ageing biology|lifespan
+Ageing is increasingly studied as a malleable biological process. Targets include senescent cells (senolytics), nutrient-sensing pathways (mTOR, AMPK), epigenetic reprogramming and mitochondrial function. Whether laboratory interventions will translate into meaningful healthy human lifespan extension remains an open empirical question.
+
+@topic Brain-Computer Interfaces
+@cat sci
+@kw brain computer interface bci neuralink electrocorticography
+@ph brain-computer interface|bci|neural interface
+BCIs record or stimulate neural activity to restore movement, communication or sensory function, or to enable new forms of interaction. Approaches range from non-invasive EEG to implanted electrode arrays. Longevity of implants, bandwidth, decoding algorithms and surgical risk are active research and engineering areas.
+
+@topic Synthetic Biology
+@cat sci
+@kw synthetic biology genetic circuits genome engineering
+@ph synthetic biology|genetic circuits|engineered organisms
+Synthetic biology applies engineering principles to living systems: designing genetic circuits, rewriting genomes, and creating organisms that produce materials, drugs or fuels. DNA synthesis costs have fallen dramatically. Biosafety, biosecurity and equitable access are parallel policy concerns.
+
+@topic Neutrino Physics
+@cat sci
+@kw neutrino oscillation mass hierarchy sterile neutrinos
+@ph neutrino oscillation|neutrino mass|sterile neutrinos
+Neutrinos oscillate between flavours, proving they have mass. Experiments continue to measure the mass hierarchy, search for CP violation in the lepton sector, and test for additional “sterile” neutrinos. Neutrinos also serve as messengers from the Sun, core-collapse supernovae and distant cosmic accelerators.
+
+@topic Gravitational Wave Astronomy
+@cat sci
+@kw gravitational waves ligo virgo kagra black hole merger
+@ph gravitational waves|ligo|black hole merger|neutron star merger
+Interferometric detectors have observed dozens of black-hole and neutron-star mergers. Gravitational waves provide a new window on the strong-field regime of general relativity, heavy-element nucleosynthesis and the population of compact objects. Next-generation detectors aim for higher sensitivity and new frequency bands.
+
+@topic Exoplanet Atmospheres
+@cat sci
+@kw exoplanet atmosphere transmission spectroscopy jwst biosignature
+@ph exoplanet atmosphere|transmission spectroscopy|biosignatures
+Transmission and emission spectroscopy, especially with JWST, can reveal the chemical composition of exoplanet atmospheres. Potential biosignatures (oxygen, methane disequilibrium, etc.) must be interpreted cautiously because abiotic processes can produce similar signals. Characterising terrestrial-zone rocky planets remains extremely challenging.
+
+@topic High-Temperature Superconductivity
+@cat sci
+@kw high temperature superconductor cuprate hydride room temperature
+@ph high-temperature superconductor|cuprates|room-temperature superconductor
+Cuprate superconductors operate far above the temperatures of conventional superconductors but still require cooling. Hydride materials under extreme pressure have shown superconductivity near room temperature. A practical ambient-pressure, room-temperature superconductor would be transformative but has not yet been demonstrated.
+
+@topic Dark Matter and Dark Energy
+@cat sci
+@kw dark matter dark energy lambda cdm axion wimp
+@ph dark matter|dark energy|lambda-cdm|wimp
+Most of the matter-energy content of the universe is invisible. Dark matter is inferred from gravitational effects on galaxies and clusters; dark energy from the accelerated expansion of the universe. Candidates range from axions and WIMPs to modifications of gravity. Direct detection experiments and precision cosmological surveys continue to narrow the possibilities.
+
+@topic Origins of Life
+@cat sci
+@kw origin of life abiogenesis rna world hydrothermal vents
+@ph origin of life|abiogenesis|rna world|hydrothermal vents
+How chemistry became biology is still not settled. Leading scenarios include the RNA world, metabolism-first theories, and hydrothermal-vent chemistry. Laboratory recreations of plausible prebiotic pathways and studies of extreme environments on Earth and elsewhere continue to inform the debate.
+
+@topic Microbiome Science
+@cat sci
+@kw microbiome gut microbiota dysbiosis fecal transplant
+@ph microbiome|gut microbiota|fecal microbiota transplant
+The communities of microbes living on and in the human body influence digestion, immunity, drug metabolism and possibly mood and behaviour. Causal links are complex and often bidirectional. Faecal microbiota transplantation has clear efficacy for certain infections; broader therapeutic applications are under active investigation.
+
+@topic Regenerative Medicine
+@cat sci
+@kw regenerative medicine stem cells tissue engineering organoids
+@ph regenerative medicine|stem cells|tissue engineering|organoids
+Regenerative approaches aim to repair or replace damaged tissues using stem cells, scaffolds, organoids and bio-printing. Progress is most advanced in blood, skin and certain sensory tissues. Complex solid organs remain a long-term goal; immune rejection and vascularisation are recurring obstacles.
+
+@topic Climate Tipping Points
+@cat sci
+@kw climate tipping points ice sheet collapse amoc permafrost
+@ph climate tipping points|amoc|ice sheet collapse|permafrost carbon
+Some components of the Earth system may have thresholds beyond which change becomes self-reinforcing on human timescales: ice-sheet collapse, Amazon dieback, permafrost carbon release, AMOC slowdown. Quantifying distances to such thresholds and the interactions among them is a major research priority with large policy implications.
+
+@topic Photonic Computing
+@cat sci
+@kw photonic computing optical computing silicon photonics
+@ph photonic computing|optical computing|silicon photonics
+Light can carry and process information with high bandwidth and, in certain regimes, low heat. Silicon photonics integrates optical components on chips; specialised photonic processors are being explored for AI inference and combinatorial optimisation. Practical systems still face challenges in memory, programmability and integration with electronics.
+
+@topic Advanced Materials for Extreme Environments
+@cat sci
+@kw high entropy alloys refractory materials radiation resistant
+@ph high-entropy alloys|refractory alloys|radiation-resistant materials
+High-entropy alloys, refractory multi-principal-element alloys and novel ceramics are being designed for jet engines, nuclear reactors, hypersonic vehicles and space applications. Resistance to heat, corrosion, radiation and mechanical stress are the key performance metrics; computational materials science accelerates the search.

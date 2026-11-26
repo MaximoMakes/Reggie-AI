@@ -1,0 +1,119 @@
+@topic Operating systems deep
+@cat tech
+@kw kernel process scheduler virtual memory syscall
+@ph how operating systems work|process scheduling
+An operating system mediates between hardware and applications. The kernel manages CPU scheduling, memory, devices and security boundaries. Processes are running programs with isolated address spaces; threads share an address space. Virtual memory maps virtual addresses to physical frames and enables swapping. System calls are the controlled interface applications use to request kernel services. Monolithic and microkernel designs trade performance for isolation differently.
+
+@topic TCP IP deep
+@cat tech
+@kw tcp ip packet handshake congestion
+@ph tcp handshake|how tcp works
+TCP provides reliable, ordered byte streams over IP. A three-way handshake establishes a connection. Sequence numbers and acknowledgements detect loss; retransmission recovers data. Congestion control probes available bandwidth and backs off when loss suggests overload. UDP is simpler and connectionless, preferred for latency-sensitive or one-shot messages. IP routes packets hop by hop using addresses and routing tables.
+
+@topic SQL basics
+@cat tech
+@kw sql select join index transaction
+@ph sql query|database join
+SQL is the standard language for relational databases. SELECT retrieves rows; JOIN combines tables on keys; WHERE filters; GROUP BY aggregates. Indexes speed lookups at the cost of write overhead and storage. Transactions group statements so they commit or roll back together (ACID properties in classical systems). Understanding query plans helps debug slow queries.
+
+@topic Git workflow
+@cat tech
+@kw git commit branch merge rebase
+@ph git branch|git merge
+Git records snapshots of a project as commits linked in a directed acyclic graph. Branches are movable pointers to commits. Merging integrates histories; rebasing replays commits for a linear history. Pull requests or merge requests add review before integration. Good commit messages and small commits make history usable.
+
+@topic REST APIs
+@cat tech
+@kw rest api http json endpoint
+@ph rest api|http api
+REST-style APIs expose resources over HTTP with methods like GET, POST, PUT and DELETE. JSON is a common representation format. Status codes communicate success and failure classes. Authentication may use tokens, OAuth or mutual TLS. Versioning, pagination and idempotency are design concerns for robust public APIs.
+
+@topic Encryption basics
+@cat tech
+@kw encryption aes rsa tls public key
+@ph symmetric encryption|public key encryption
+Symmetric encryption uses one shared key (e.g. AES). Public-key encryption uses a key pair: anyone can encrypt to a public key; only the private key decrypts. TLS combines both to secure web traffic. Hash functions provide integrity fingerprints; digital signatures bind identity to data. Key management is usually harder than the algorithms themselves.
+
+@topic Hash functions
+@cat tech
+@kw hash sha256 collision digest
+@ph cryptographic hash|sha256
+A cryptographic hash maps arbitrary data to a fixed-size digest. Properties sought include preimage resistance, second-preimage resistance and collision resistance. SHA-256 is widely used. Hashes underpin password storage (with salt and stretching), content addressing and blockchain constructions. Broken hashes (e.g. MD5 for collision resistance) must not be used for security.
+
+@topic Concurrency
+@cat tech
+@kw concurrency mutex deadlock race condition
+@ph race condition|mutex lock
+Concurrency runs multiple tasks that may interleave. Race conditions occur when results depend on timing of shared access. Mutexes and other locks serialise critical sections; deadlock arises when tasks wait on each other circularly. Lock-free structures and message passing are alternative styles. Testing concurrent code is difficult; tools and careful design matter.
+
+@topic Caching
+@cat tech
+@kw cache lru ttl cdn
+@ph cache strategy|lru cache
+Caching stores expensive-to-fetch results closer to the consumer. CPU caches, application caches and CDNs operate at different layers. Eviction policies (LRU, LFU, TTL) decide what to drop under pressure. Cache invalidation is famously hard: stale data must be balanced against load on the origin. Hit rate and latency are the usual metrics.
+
+@topic Load balancing
+@cat tech
+@kw load balancer reverse proxy round robin
+@ph load balancer|reverse proxy
+Load balancers distribute requests across servers for capacity and resilience. Algorithms include round-robin, least connections and consistent hashing. Health checks remove bad backends. A reverse proxy terminates client connections and forwards upstream. Layer 4 vs layer 7 balancing trades simplicity for application awareness.
+
+@topic Containers
+@cat tech
+@kw container docker kubernetes cgroup
+@ph linux container|docker container
+Containers package an application with its dependencies using OS isolation (namespaces, cgroups) rather than a full guest kernel. Images are layered filesystems; orchestration systems schedule containers across machines. Compared with VMs, containers are lighter but share the host kernel, which shapes the security model.
+
+@topic Continuous integration
+@cat tech
+@kw continuous integration ci cd pipeline
+@ph continuous integration|ci pipeline
+Continuous integration automatically builds and tests every change to catch failures early. Pipelines may lint, unit-test, integrate and publish artefacts. Continuous delivery extends this toward frequent, reliable releases. Flaky tests and slow pipelines undermine trust; investment in test quality pays off.
+
+@topic Observability
+@cat tech
+@kw observability metrics logs tracing
+@ph observability|distributed tracing
+Observability is the ability to understand a system from its external outputs. Metrics summarise health; logs record events; traces follow requests across services. Together they support debugging and SLO monitoring. Cardinality, sampling and retention are practical constraints. Instrumentation should be designed with query patterns in mind.
+
+@topic Type systems
+@cat tech
+@kw type system static dynamic inference
+@ph static typing|type inference
+Type systems classify program values to prevent certain errors. Static types are checked before runtime; dynamic types are checked during execution. Inference reduces annotation burden. Strong vs weak typing describes how strictly conversions are handled. Types are a design tool as much as a safety net.
+
+@topic Memory management
+@cat tech
+@kw memory allocation garbage collection malloc
+@ph garbage collection|manual memory management
+Programs obtain memory from allocators (e.g. malloc) or automatic garbage collectors. Manual management risks leaks and use-after-free; GC risks pauses and hidden costs. Ownership systems (as in Rust) aim for safety without a traditional GC. Understanding the model of your language prevents an entire class of bugs.
+
+@topic Binary search
+@cat tech
+@kw binary search sorted algorithm log n
+@ph binary search|logarithmic search
+Binary search finds a target in a sorted array by repeatedly discarding half the remaining range. It runs in O(log n) comparisons. Off-by-one errors in bounds are common. The same idea underlies search trees and some numeric methods. Sorting first is worthwhile when many searches follow.
+
+@topic Sorting algorithms
+@cat tech
+@kw sort quicksort mergesort heapsort
+@ph sorting algorithm|quicksort
+Comparison sorts such as mergesort and heapsort guarantee O(n log n) worst-case behaviour; quicksort is often faster in practice with O(n²) worst case. Stable sorts preserve order of equal keys. Radix and counting sorts can be linear for integers with limited range. Library sort routines are usually the right default.
+
+@topic Graph algorithms
+@cat tech
+@kw bfs dfs dijkstra shortest path
+@ph breadth first search|dijkstra algorithm
+Breadth-first search explores a graph by layers; depth-first search goes deep before backtracking. Dijkstra’s algorithm finds shortest paths with non-negative weights; A* adds heuristics. Topological sort orders dependencies in directed acyclic graphs. Choice of algorithm depends on weights, direction and size.
+
+@topic Complexity classes
+@cat tech
+@kw p np complexity polynomial
+@ph p versus np|computational complexity
+P is the class of problems solvable in polynomial time by a deterministic machine; NP is the class verifiable in polynomial time. Whether P equals NP is an open question. NP-complete problems are as hard as any in NP under polynomial reductions. In practice, heuristics and approximations tackle hard instances.
+
+@topic Regular expressions
+@cat tech
+@kw regex regular expression pattern match
+@ph regular expression|regex pattern
+Regular expressions describe patterns in text. Engines implement them with automata or backtracking; catastrophic backtracking can freeze a process on crafted input. Regex is ideal for local textual structure, not for parsing full programming languages. Character classes, quantifiers and anchors are the core vocabulary.

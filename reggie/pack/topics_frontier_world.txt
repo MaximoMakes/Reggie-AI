@@ -1,0 +1,311 @@
+@topic mRNA vaccines
+@cat sci
+@kw mrna vaccine lipid nanoparticle spike protein karikó weissman
+@ph mrna vaccine|messenger rna vaccine|lipid nanoparticle
+An mRNA vaccine delivers a short strand of messenger RNA, wrapped in lipid nanoparticles, that instructs a person's cells to make one harmless piece of a pathogen, such as a coronavirus spike protein. The immune system learns to recognise it and builds antibodies and memory cells. The mRNA breaks down within days and does not enter the cell nucleus or change DNA. Katalin Karikó and Drew Weissman won the 2023 Nobel Prize in Physiology or Medicine for modifications that made the approach work, and the platform can be redesigned quickly for new variants.
+
+@topic Vaccines and herd immunity
+@cat sci
+@kw vaccine vaccination herd immunity community immunity measles threshold
+@ph herd immunity|how vaccines work|community immunity
+Vaccines train the immune system by showing it a safe form of a pathogen so it can respond fast on the real encounter. When enough people are immune, an outbreak cannot sustain itself and even unprotected people are shielded, which is herd immunity. The threshold depends on how contagious the disease is: roughly one minus one over R0, so measles, with an R0 around 12 to 18, needs about 92 to 95 percent immunity. Falling coverage lets measles return first.
+
+@topic GLP-1 medicines
+@cat sci
+@kw glp-1 semaglutide ozempic wegovy tirzepatide obesity diabetes appetite
+@ph glp 1|semaglutide|ozempic|wegovy|tirzepatide
+GLP-1 receptor agonists copy a gut hormone that raises insulin release when blood sugar is high, slows stomach emptying and reduces appetite signals in the brain. Semaglutide, sold as Ozempic and Wegovy, and tirzepatide, which also targets the GIP receptor, lower blood sugar and produce substantial weight loss in trials. Trials also show heart benefits in some groups. Common side effects are nausea and digestive upset, and weight often returns after stopping, so they are used as long-term treatment under medical supervision.
+
+@topic Epigenetics
+@cat sci
+@kw epigenetics methylation histone gene expression chromatin imprinting
+@ph epigenetics|dna methylation|histone modification
+Epigenetics studies changes in how genes are switched on or off that do not alter the DNA sequence. Chemical tags such as methyl groups on DNA and modifications of the histone proteins that DNA winds around make genes more or less accessible. This is how a liver cell and a neuron, with identical genomes, behave differently. Epigenetic marks can respond to environment and can be copied when cells divide, but claims that they are passed across generations in humans remain contested.
+
+@topic Mitochondria
+@cat sci
+@kw mitochondria mitochondrion atp endosymbiosis powerhouse mtdna
+@ph mitochondria|mitochondrion|endosymbiosis|mitochondrial dna
+Mitochondria are organelles that make most of a cell's ATP by oxidising fuel in the electron transport chain. They have their own small circular DNA, inherited almost entirely from the mother, and their own ribosomes. The endosymbiosis theory, championed by Lynn Margulis, holds that they began as free-living bacteria engulfed by an ancestral cell about two billion years ago. Mitochondrial dysfunction is linked to a group of inherited diseases and features in ageing research.
+
+@topic The James Webb Space Telescope
+@cat sci
+@kw james webb jwst infrared telescope l2 early galaxies exoplanet atmosphere
+@ph james webb|jwst|webb telescope
+The James Webb Space Telescope launched on 25 December 2021 and sits near the Sun-Earth L2 point about 1.5 million kilometres from Earth. Its 6.5 metre mirror is made of 18 gold-coated beryllium segments, and a five-layer sunshield keeps it very cold because it observes in the infrared. That lets it see light from the earliest galaxies, stretched by cosmic expansion, peer through dust to star-forming regions and analyse the atmospheres of exoplanets. Canada contributed its fine guidance sensor and the NIRISS instrument.
+
+@topic The Higgs boson
+@cat sci
+@kw higgs boson higgs field lhc cern atlas cms mass
+@ph higgs boson|higgs field|god particle
+The Higgs boson is the excitation of the Higgs field, which permeates space and gives mass to the W and Z bosons and to quarks and charged leptons through their interactions with it. Its existence was proposed in 1964 and confirmed in 2012 by the ATLAS and CMS experiments at CERN's Large Hadron Collider, with a mass of about 125 gigaelectronvolts. Peter Higgs and Francois Englert received the 2013 Nobel Prize in Physics. Most of everyday matter's mass actually comes from the strong force binding quarks inside protons and neutrons.
+
+@topic Solid-state batteries
+@cat tech
+@kw solid-state battery solid electrolyte lithium metal dendrite energy density
+@ph solid state battery|solid electrolyte|lithium metal anode
+A solid-state battery replaces the flammable liquid electrolyte in a lithium-ion cell with a solid one, which could allow lithium-metal anodes, higher energy density and better safety. The challenges are dendrites, thin lithium filaments that can still pierce solids, poor contact between layers that raises resistance, and manufacturing at a competitive cost. Prototypes exist, but wide use in cars depends on solving durability and scale.
+
+@topic Perovskite solar cells
+@cat tech
+@kw perovskite solar cell tandem silicon efficiency photovoltaic
+@ph perovskite|tandem solar cell|perovskite solar
+Perovskite solar cells use a family of crystals, with an ABX3 structure, that absorb light strongly and can be made from solution at low temperature. Lab efficiencies rose from a few percent in 2009 to above 25 percent for single junctions, and stacking perovskite on silicon in tandem cells has passed 30 percent in the lab, beating the single-junction silicon limit of about 29 percent. Obstacles are long-term stability against moisture and heat, scaling uniform films, and lead content.
+
+@topic Reusable rockets
+@cat tech
+@kw reusable rocket falcon 9 starship landing booster spacex launch cost
+@ph reusable rocket|falcon 9|starship|booster landing
+Rockets used to be discarded after one flight, so every launch paid for a new vehicle. SpaceX's Falcon 9 first stage returns, lands upright on a pad or ship and has flown more than twenty times, sharply lowering launch costs. The Starship design aims for full reuse of both stages with in-orbit refuelling. Reuse saves money only if refurbishment is cheap and flight rates are high, and landing needs spare propellant that reduces the payload.
+
+@topic Quantum error correction
+@cat tech
+@kw quantum error correction logical qubit surface code threshold fault tolerant willow
+@ph quantum error correction|logical qubit|surface code|fault tolerant
+Qubits are fragile and make errors far more often than classical bits, so useful quantum computers need error correction. The idea is to spread one logical qubit across many physical qubits and repeatedly measure parity checks that reveal errors without revealing the data. The surface code is a leading scheme. The threshold theorem says that if physical error rates fall below a limit, adding more qubits makes the logical qubit better, and Google's Willow chip in 2024 showed that behaviour in practice. Large fault-tolerant machines still need thousands to millions of physical qubits.
+
+@topic Post-quantum cryptography
+@cat tech
+@kw post-quantum cryptography lattice ml-kem ml-dsa nist harvest now decrypt later shor
+@ph post quantum|ml kem|harvest now decrypt later|quantum safe
+A large quantum computer running Shor's algorithm could break RSA and elliptic-curve cryptography, which protect most internet traffic. Post-quantum cryptography uses problems believed hard even for quantum machines, such as lattice problems. In August 2024 the US standards body NIST published its first standards, including ML-KEM for key exchange and ML-DSA for signatures. Because attackers can store encrypted data now and decrypt it later, organisations are starting to migrate early.
+
+@topic Zero-knowledge proofs
+@cat tech
+@kw zero-knowledge proof zk-snark zk-stark prover verifier privacy rollup
+@ph zero knowledge|zk snark|zk proof|zkp
+A zero-knowledge proof lets a prover convince a verifier that a statement is true without revealing why it is true. A classic picture is proving you know the way through a hidden door in a cave without showing the path. Modern systems such as zk-SNARKs and zk-STARKs compress huge computations into small proofs that are quick to check, used to prove identity attributes without disclosing them and to scale blockchains with rollups.
+
+@topic WebAssembly
+@cat tech
+@kw webassembly wasm browser sandbox wasi binary near-native
+@ph webassembly|wasm|wasi
+WebAssembly is a compact binary instruction format that runs in browsers at near-native speed inside a safe sandbox. Languages such as C, C++ and Rust compile to it, so heavy software like video editors, games and design tools can run on the web. WASI extends it beyond the browser for portable, sandboxed server and plugin code. It complements JavaScript rather than replacing it.
+
+@topic Rust programming language
+@cat tech
+@kw rust ownership borrowing memory safety cargo systems programming
+@ph rust language|ownership and borrowing|borrow checker
+Rust is a systems programming language, version 1.0 released in 2015, that aims for C-like speed with memory safety and no garbage collector. Its compiler enforces ownership and borrowing rules so that every value has a single owner and references cannot outlive or race with it, which removes whole classes of bugs such as use-after-free and data races before the program runs. The price is a steeper learning curve. It is used in browsers, operating systems and infrastructure.
+
+@topic Python programming language
+@cat tech
+@kw python guido van rossum interpreter pip data science readable gil
+@ph python language|python programming|guido van rossum
+Python is a high-level language created by Guido van Rossum and first released in 1991, known for readable syntax and a huge library ecosystem. It is dynamically typed and interpreted, so it is slower than compiled languages, which is why numerical libraries such as NumPy call optimised C code underneath. Its global interpreter lock limits true parallel threads in the standard implementation. Python dominates data science, machine learning and scripting.
+
+@topic JavaScript and TypeScript
+@cat tech
+@kw javascript typescript node ecmascript brendan eich browser dom
+@ph javascript|typescript|node js|ecmascript
+JavaScript was created by Brendan Eich at Netscape in 1995 and runs in every web browser, where it manipulates the page through the DOM. The language is standardised as ECMAScript, and Node.js, released in 2009, brought it to servers. TypeScript, from Microsoft, adds optional static types and compiles to plain JavaScript, catching many mistakes before the code runs. Despite quirks, its reach makes it the main language of the web.
+
+@topic Kubernetes
+@cat tech
+@kw kubernetes k8s orchestration pods cluster deployment scaling google
+@ph kubernetes|k8s|container orchestration
+Kubernetes is an open-source system, released by Google in 2014, for running containers across a cluster of machines. You declare the desired state, for example three copies of a service, and it schedules them in pods, restarts failures, scales with load, rolls out updates and routes traffic between services. It is powerful but complex, and small projects often do better with simpler hosting.
+
+@topic ACID and the CAP theorem
+@cat tech
+@kw acid cap theorem consistency availability partition transaction database distributed
+@ph acid transactions|cap theorem|partition tolerance
+ACID describes reliable database transactions: atomicity, so all steps happen or none; consistency, keeping rules intact; isolation, so concurrent transactions do not interfere; and durability, so committed data survives crashes. The CAP theorem says that when a network partition splits a distributed system it must choose between consistency and availability. Many large systems accept eventual consistency to stay available, while banking-style systems prefer strong consistency.
+
+@topic The Unix philosophy
+@cat tech
+@kw unix philosophy pipes mcilroy small tools text streams composability
+@ph unix philosophy|pipes and filters|do one thing well
+The Unix philosophy, summarised by Doug McIlroy, is to write programs that do one thing well, work together and handle text streams as a universal interface. Pipes connect the output of one command to the input of the next, so small tools combine into powerful pipelines such as filtering, sorting and counting a log. The approach influenced Linux, the command line and modern ideas of composable software.
+
+@topic World War I
+@cat hist
+@kw world war one first world war 1914 trenches versailles armistice vimy
+@ph world war i|world war one|first world war|great war
+World War I ran from 1914 to 1918 and began after the assassination of Archduke Franz Ferdinand in Sarajevo triggered a chain of alliances. Trench warfare on the Western Front produced huge casualties with little movement, and machine guns, artillery, gas and later tanks changed combat. The armistice took effect on 11 November 1918 and the Treaty of Versailles followed in 1919. Roughly twenty million people died. Canada's capture of Vimy Ridge in April 1917 became a national symbol.
+
+@topic World War II
+@cat hist
+@kw world war two second world war 1939 holocaust d-day hiroshima juno beach
+@ph world war ii|world war two|second world war|ww2
+World War II lasted from the German invasion of Poland on 1 September 1939 to Japan's surrender in 1945 and involved most of the world's nations. The Holocaust murdered six million Jews and millions of others. Key turning points include the Soviet victory at Stalingrad, the Allied landings in Normandy on 6 June 1944, where Canadians took Juno Beach, and the atomic bombings of Hiroshima and Nagasaki in August 1945. Total deaths are estimated at 70 to 85 million. It led to the United Nations and the Cold War order.
+
+@topic The US civil rights movement
+@cat hist
+@kw civil rights movement martin luther king rosa parks brown v board montgomery voting rights segregation
+@ph civil rights movement|montgomery bus boycott|march on washington|voting rights act
+The American civil rights movement fought legal segregation and discrimination against Black Americans. Key moments include Brown v. Board of Education in 1954, which ruled segregated public schools unconstitutional, the Montgomery bus boycott of 1955 to 1956 after Rosa Parks's arrest, and the 1963 March on Washington, where Martin Luther King Jr. gave his 'I have a dream' speech. The Civil Rights Act of 1964 and the Voting Rights Act of 1965 were its major legislative victories.
+
+@topic The Vikings
+@cat hist
+@kw vikings norse scandinavia lindisfarne l'anse aux meadows longship leif erikson
+@ph vikings|norse|l'anse aux meadows|leif erikson
+The Vikings were Norse seafarers from Scandinavia who raided, traded and settled across Europe from about 793, when they attacked the monastery at Lindisfarne, until the eleventh century. Their longships could sail oceans and shallow rivers. Norse settlers reached Iceland, Greenland and Newfoundland, where L'Anse aux Meadows, a UNESCO World Heritage Site, is the only confirmed Norse site in North America, dated to around the year 1000.
+
+@topic The Maya, Aztec and Inca
+@cat hist
+@kw maya aztec inca tenochtitlan cusco quipu cortes pizarro mesoamerica
+@ph maya civilization|aztec empire|inca empire|tenochtitlan
+Three great pre-Columbian civilisations shaped the Americas. The Maya built city-states with hieroglyphic writing, precise calendars and astronomy, flourishing in the Classic period from about 250 to 900 CE. The Mexica, or Aztecs, founded Tenochtitlan in 1325, and the city fell to Hernan Cortes and his indigenous allies in 1521. The Inca ruled the Andes from Cusco, linked by roads, and kept records with knotted cords called quipu; Francisco Pizarro's conquest began in 1532. Disease and war devastated all three.
+
+@topic The Crusades
+@cat hist
+@kw crusades urban ii jerusalem saladin crusader holy land 1099
+@ph crusades|first crusade|saladin|crusader states
+The Crusades were a series of religious wars launched by the Latin Church from 1095, when Pope Urban II called for the recovery of Jerusalem. The First Crusade captured the city in 1099 and set up crusader states. Saladin retook Jerusalem in 1187, and the Fourth Crusade shockingly sacked Christian Constantinople in 1204. The campaigns left lasting effects on relations among Christians, Muslims and Jews and on trade and politics.
+
+@topic The Protestant Reformation
+@cat hist
+@kw reformation luther 95 theses calvin protestant printing press thirty years war
+@ph protestant reformation|95 theses|martin luther|thirty years war
+The Reformation began in 1517 when Martin Luther publicised his Ninety-five Theses attacking the sale of indulgences. The printing press spread his ideas rapidly. Reformers including Calvin and Zwingli broke with Rome, and Europe divided into Catholic and Protestant states. Religious conflict led to the Thirty Years' War, ended by the Peace of Westphalia in 1648, which helped shape the modern idea of sovereign states.
+
+@topic Treaty 6
+@cat can
+@kw treaty 6 cree edmonton saskatchewan alberta medicine chest fort carlton numbered treaties
+@ph treaty 6|treaty six|medicine chest clause
+Treaty 6 was negotiated in 1876 at Fort Carlton and Fort Pitt between the Crown and Plains and Woodland Cree, Assiniboine and other First Nations. It covers much of central Alberta and Saskatchewan, including Edmonton. Its terms include annuities, reserve land, farm tools and the well-known medicine chest clause, which First Nations understand as a promise of health care. Disagreements persist between the written text and the oral understandings of the Nations about what was agreed.
+
+@topic Louis Riel and the Métis
+@cat can
+@kw louis riel metis red river resistance batoche manitoba metis settlements alberta
+@ph louis riel|red river resistance|northwest resistance|metis settlements
+The Métis are a distinct Indigenous people who emerged from fur-trade families of First Nations and European ancestry. Louis Riel led the 1869 to 1870 Red River Resistance, which helped bring Manitoba into Confederation in 1870, and was the leader of the 1885 North-West Resistance, which ended at Batoche. He was hanged on 16 November 1885. Alberta is home to the Métis Settlements, the only recognised Métis land base in Canada, established by provincial law.
+
+@topic The Canadian Pacific Railway
+@cat can
+@kw canadian pacific railway cpr last spike craigellachie british columbia chinese labourers
+@ph canadian pacific railway|last spike|cpr
+The Canadian Pacific Railway was built to link British Columbia to the rest of Canada, a promise made when the province joined Confederation. The last spike was driven at Craigellachie, British Columbia, on 7 November 1885. Thousands of Chinese labourers did dangerous work, often for lower pay, and many died; a head tax was imposed on Chinese immigrants afterward. The railway enabled settlement of the Prairies and displaced Indigenous peoples and the buffalo-based economy.
+
+@topic Alberta oil sands
+@cat can
+@kw oil sands athabasca fort mcmurray bitumen sagd tailings alberta emissions
+@ph oil sands|tar sands|athabasca|sagd
+The oil sands in northern Alberta, centred on the Athabasca deposit near Fort McMurray, hold bitumen, a thick oil mixed with sand, clay and water. Shallow deposits are surface mined; deeper ones are extracted in place by injecting steam, often with steam-assisted gravity drainage. Canada has the third-largest proven oil reserves, mostly in this region. Producing a barrel emits more greenhouse gas than most conventional oil, and tailings ponds and land reclamation remain major environmental issues.
+
+@topic Stoicism
+@cat arts
+@kw stoicism stoic marcus aurelius epictetus seneca dichotomy of control virtue
+@ph stoicism|stoic philosophy|marcus aurelius|dichotomy of control
+Stoicism is an ancient Greek and Roman philosophy founded by Zeno of Citium around 300 BCE and developed by Seneca, Epictetus and the emperor Marcus Aurelius. Its core teaching is the dichotomy of control: some things are up to us, our judgments and actions, and many are not, such as other people and outcomes. Virtue, meaning wisdom, justice, courage and temperance, is the only true good. Practices include negative visualisation and nightly reflection. It strongly influenced modern cognitive therapy.
+
+@topic Existentialism
+@cat arts
+@kw existentialism sartre camus kierkegaard nietzsche absurd authenticity freedom
+@ph existentialism|existential philosophy|jean paul sartre|the absurd
+Existentialism is a philosophical tradition that begins from the experience of existing as a free individual in a world without given meaning. Sartre's slogan was that existence precedes essence: we are not defined in advance but make ourselves through choices, and are responsible for them. Kierkegaard stressed personal commitment, Nietzsche the creation of values, Camus the absurd gap between our hunger for meaning and the silent universe, and Simone de Beauvoir freedom and ethics. Authenticity means owning your choices instead of hiding behind roles.
+
+@topic Cognitive biases
+@cat life
+@kw cognitive bias confirmation bias anchoring availability sunk cost hindsight heuristics
+@ph cognitive bias|confirmation bias|anchoring bias|availability heuristic
+Cognitive biases are systematic patterns in how human judgment departs from strict logic, often because mental shortcuts, called heuristics, usually work but sometimes mislead. Confirmation bias favours information that fits what we already believe; anchoring lets the first number we see skew estimates; the availability heuristic judges likelihood by how easily examples come to mind; and the sunk-cost fallacy keeps us investing because of past spending. Slowing down, seeking disconfirming evidence and using checklists help, but nobody is immune.
+
+@topic Classical and operant conditioning
+@cat life
+@kw conditioning pavlov skinner reinforcement punishment classical operant behaviourism
+@ph classical conditioning|operant conditioning|pavlov|skinner
+Classical conditioning, discovered by Ivan Pavlov, links a neutral signal to an automatic response: dogs learned that a bell predicted food and salivated at the bell alone. Operant conditioning, developed by B. F. Skinner, shows that behaviour followed by reward becomes more frequent and behaviour followed by punishment less so. Variable-ratio reinforcement, where rewards arrive unpredictably as with slot machines, produces the most persistent behaviour. These ideas underlie behavioural therapy, training and habit design.
+
+@topic Attachment theory
+@cat life
+@kw attachment theory bowlby ainsworth secure anxious avoidant strange situation
+@ph attachment theory|attachment style|strange situation|bowlby
+Attachment theory, begun by John Bowlby and tested by Mary Ainsworth's Strange Situation experiments, says that early bonds with caregivers shape expectations about relationships. Researchers describe secure attachment, where a child uses the caregiver as a safe base, and insecure patterns including anxious, avoidant and disorganised. Styles show some continuity into adulthood but can change with new relationships and therapy, and they are tendencies, not fixed labels.
+
+@topic Nineteen Eighty-Four
+@cat arts
+@kw 1984 nineteen eighty-four orwell big brother newspeak doublethink winston smith
+@ph 1984|nineteen eighty four|george orwell|big brother
+George Orwell's 1984, published in 1949, follows Winston Smith, a clerk in the Ministry of Truth who rewrites records for the Party in Oceania. Constant surveillance by telescreens, the figure of Big Brother, the language Newspeak designed to narrow thought and doublethink, holding two contradictory beliefs at once, illustrate how a regime controls truth itself. Its central themes are totalitarianism, propaganda, the manipulation of history and the fragility of personal freedom.
+
+@topic Frankenstein
+@cat arts
+@kw frankenstein mary shelley modern prometheus creature victor science responsibility
+@ph frankenstein|mary shelley|modern prometheus
+Mary Shelley's Frankenstein, published in 1818, began as a ghost-story challenge during a summer in Switzerland in 1816 when she was eighteen. Victor Frankenstein builds a living creature, then abandons it in horror, and the creature, who is never named Frankenstein, turns vengeful after rejection. The subtitle, The Modern Prometheus, points to the myth of defying the gods. The novel raises questions about the responsibilities of scientists for their creations and about how society treats the outcast.
+
+@topic Keynesian economics
+@cat life
+@kw keynes keynesian aggregate demand multiplier great depression stimulus deficit spending
+@ph keynesian|john maynard keynes|aggregate demand|fiscal multiplier
+Keynesian economics, from John Maynard Keynes's 1936 General Theory, argues that total spending in an economy determines output and employment, and that markets can stay stuck in a slump when demand is weak. Governments should therefore spend more or cut taxes in recessions, and the multiplier effect means each dollar can raise output by more than a dollar. Critics worry about inflation, crowding out private investment and growing debt, and monetarists such as Milton Friedman stressed the money supply instead.
+
+@topic Behavioural economics
+@cat life
+@kw behavioural economics kahneman tversky prospect theory loss aversion nudge thaler
+@ph behavioral economics|behavioural economics|prospect theory|loss aversion|nudge theory
+Behavioural economics blends psychology with economics to explain why people deviate from the perfectly rational agent. Kahneman and Tversky's prospect theory shows that people feel losses roughly twice as strongly as equal gains, called loss aversion, and judge outcomes relative to a reference point. Richard Thaler and Cass Sunstein popularised nudges, small changes in choice design such as automatic enrolment in pension plans, that steer people without removing options. Kahneman won the 2002 Nobel Prize in Economics and Thaler the 2017 prize.
+
+@topic Bitcoin
+@cat tech
+@kw bitcoin satoshi nakamoto proof of work mining halving cryptocurrency 21 million
+@ph bitcoin|satoshi nakamoto|proof of work|bitcoin halving
+Bitcoin is a digital currency described in a 2008 white paper by the pseudonymous Satoshi Nakamoto, with the first block created in January 2009. Transactions are recorded on a public ledger maintained by miners, who compete to solve computational puzzles, a scheme called proof of work, which makes rewriting history very expensive. Supply is capped at 21 million coins, and the reward per block halves about every four years. Critics point to high energy use and volatile prices; supporters value its decentralisation.
+
+@topic The Amazon rainforest
+@cat sci
+@kw amazon rainforest amazon basin deforestation biodiversity tipping point brazil
+@ph amazon rainforest|amazon basin|amazon river
+The Amazon basin covers about 5.5 million square kilometres across nine countries, mostly Brazil, and holds the largest tropical rainforest and the river with the greatest water volume in the world. It shelters roughly one in ten known species and stores vast amounts of carbon. Deforestation for cattle and agriculture, along with drought and fire, has led scientists to warn that large parts could pass a tipping point and turn into drier savanna.
+
+@topic The Himalaya
+@cat sci
+@kw himalaya mount everest k2 india eurasia collision glacier nepal tibet
+@ph himalaya|himalayas|mount everest
+The Himalaya formed over about fifty million years as the Indian plate collided with the Eurasian plate, and they are still rising by a few millimetres a year, which also makes the region earthquake-prone. The range contains Mount Everest, whose height was measured in 2020 as 8,849 metres, and most of the world's peaks above 8,000 metres. Their glaciers feed major rivers on which hundreds of millions of people rely, and many are retreating as the climate warms.
+
+@topic The Mariana Trench
+@cat sci
+@kw mariana trench challenger deep deepest ocean subduction hadal trieste
+@ph mariana trench|challenger deep|deepest point
+The Mariana Trench in the western Pacific is the deepest known part of the ocean, formed where the Pacific plate subducts beneath the Mariana plate. Its lowest spot, Challenger Deep, lies about 10,900 metres down, where pressure is over a thousand times that at the surface. It was first visited in 1960 by Jacques Piccard and Don Walsh in the bathyscaphe Trieste, and life, from microbes to amphipods and snailfish, survives there.
+
+@topic Antarctica
+@cat sci
+@kw antarctica ice sheet antarctic treaty south pole sea level cold desert
+@ph antarctica|antarctic treaty|south pole
+Antarctica is the coldest, driest and windiest continent, and it is technically a desert because it receives very little precipitation. Its ice sheet holds roughly seventy percent of the world's fresh water, and if it melted completely, sea level would rise by around 58 metres. The Antarctic Treaty of 1959 reserves the continent for peaceful science and sets aside territorial claims. Ice loss, especially in West Antarctica, is a main uncertainty in sea-level projections.
+
+@topic Euler's number e
+@cat math
+@kw euler number e 2.718 natural logarithm continuous compounding exponential
+@ph euler's number|number e|continuous compounding|euler's identity
+The number e, about 2.71828, is the limit of one plus one over n, all raised to the power n, as n grows, which is what you get when interest is compounded continuously. It is the base of natural logarithms, and the function e to the x is special because it is its own derivative. Euler's identity, e to the i pi plus one equals zero, links e, pi, i, one and zero in a single line. The number is irrational and transcendental.
+
+@topic Pi
+@cat math
+@kw pi circle circumference diameter irrational transcendental 3.14159 pi day
+@ph value of pi|digits of pi|pi day
+Pi is the ratio of a circle's circumference to its diameter, about 3.14159, and the same constant appears in area, trigonometry, waves and probability. It is irrational, so its decimal expansion never ends or repeats, and transcendental, which proved that squaring the circle with compass and straightedge is impossible. Computers have calculated it to trillions of digits, yet about forty digits are enough to measure the observable universe to atomic precision. Pi Day is 14 March.
+
+@topic Gödel's incompleteness theorems
+@cat math
+@kw godel incompleteness theorem formal system consistency provable undecidable hilbert
+@ph incompleteness theorem|godel's theorem|gödel's incompleteness
+In 1931 Kurt Gödel proved that any consistent formal system strong enough to express basic arithmetic contains true statements it cannot prove. A second theorem shows such a system cannot prove its own consistency. This ended Hilbert's hope for a complete, provably consistent foundation for all mathematics. The proof builds a self-referential statement saying, roughly, that it is unprovable. It does not mean that anything goes, only that formal proof has limits.
+
+@topic P versus NP
+@cat math
+@kw p versus np np-complete millennium prize verify polynomial time cryptography
+@ph p versus np|p vs np|np complete|np hard
+P is the class of problems solvable quickly, in polynomial time, and NP is the class whose answers can be checked quickly. The question of whether every problem whose solution is easy to verify is also easy to solve is one of the seven Clay Millennium Prize problems, with a million-dollar reward. NP-complete problems, such as the travelling salesman or Boolean satisfiability, are the hardest in NP, and a fast algorithm for one would give fast algorithms for all. Most experts believe P does not equal NP, but nobody has proved it.
+
+@topic Cantor and the sizes of infinity
+@cat math
+@kw cantor infinity infinities countable uncountable diagonal argument continuum hypothesis aleph
+@ph sizes of infinity|some infinities|bigger infinity|larger infinity|infinities bigger|diagonal argument|uncountable|countable infinity
+Georg Cantor showed that some infinities are larger than others. A set is countable if its elements can be matched one to one with the whole numbers, which is true of the integers and the fractions. His diagonal argument proves the real numbers cannot be listed this way, so they form a bigger, uncountable infinity. The continuum hypothesis, that nothing sits in between, was shown to be independent of standard set theory, meaning it can be neither proved nor disproved from the usual axioms.
+
+@topic Language families and change
+@cat arts
+@kw language family indo-european linguistics proto-indo-european dialect language change creole
+@ph language family|indo european|language change|proto indo european
+Linguists group languages into families descended from common ancestors, found by comparing regular sound correspondences. English, Hindi, Russian and Spanish all belong to the Indo-European family, whose reconstructed ancestor was spoken several thousand years ago. Languages drift through sound shifts, borrowing and grammar change, and dialects can slowly become separate languages. Many of the world's roughly seven thousand languages are endangered, and Canada's Indigenous languages are the subject of revitalisation efforts.
+
+@topic Time zones and calendars
+@cat sci
+@kw time zones calendar gregorian leap year utc daylight saving meridian
+@ph time zones|leap year|gregorian calendar|daylight saving
+The Earth rotates once a day, so noon arrives at different times around the globe; time zones standardise clocks in roughly fifteen-degree bands, with UTC as the global reference. The Gregorian calendar, adopted in 1582, adds a leap day in every year divisible by four except century years not divisible by 400, which keeps it aligned with the seasons. Alberta rejected permanent daylight saving time in a narrow 2021 referendum, so it still changes clocks twice a year.
