@@ -1,0 +1,71 @@
+name: Foundry on Linux ARM64
+on:
+  push:
+    branches: [foundry-asahi-1.5]
+    paths:
+      - 'foundry-asahi/**'
+      - '.github/workflows/foundry-asahi.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      FOUNDRY_DEVICE: cpu
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Check release files and install into the runner account
+        run: |
+          test "$(uname -m)" = aarch64
+          python3 foundry-asahi --verify
+          python3 foundry-asahi --no-launch
+          "$HOME/.local/bin/reggie-foundry" --check
+      - name: Check native kernels and CPU training in a new project
+        shell: bash
+        run: |
+          root="$HOME/.local/share/reggie-foundry"
+          py=$(echo "$root"/env/*/bin/python)
+          cd "$root"/apps/*
+          "$py" -c 'import torch,importlib.metadata as im; assert not torch.version.cuda and not any(d.name.lower().startswith("nvidia-") for d in im.distributions())'
+          du -sh "$root"/env/*
+          "$py" asahi_native.py --test
+          "$py" asahi_smoke.py
+          "$py" -m unittest discover -v
+          "$py" engine/test_rt3.py
+
+  fedora:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Fedora 45 ARM64 desktop installation as a regular user
+        shell: bash
+        run: |
+          docker run --rm -i --volume "$GITHUB_WORKSPACE/foundry-asahi:/src:ro" -w /src fedora:45 bash -eu <<'FEDORA'
+          dnf -qy install python3.13 gcc-c++ shadow-utils util-linux
+          useradd -m tester
+          runuser -u tester -- bash -euc '
+            test "$(uname -m)" = aarch64
+            python3.13 /src --no-launch
+            "$HOME/.local/bin/reggie-foundry" --check
+            test -s "$HOME/.local/share/applications/io.reggie.Foundry.desktop"
+            root="$HOME/.local/share/reggie-foundry"
+            py=$(echo "$root"/env/*/bin/python)
+            cd "$root"/apps/*
+            "$py" asahi_native.py --test
+            "$py" -m unittest test_asahi -v
+          '
+          FEDORA

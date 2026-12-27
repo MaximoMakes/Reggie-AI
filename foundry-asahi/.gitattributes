@@ -1,0 +1,4 @@
+# The installer checks the exact release bytes on every OS.
+* -text
+*.reggie binary
+*.gz binary

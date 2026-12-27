@@ -1,0 +1,27 @@
+{
+  "models": {
+    "parent_v3": {
+      "path": "../Foundry-Assets/FG32-25M-step6182-v3.reggie",
+      "sha256": "09f4a022ec664ad95d6a9440573e65de8e59c7a2aa85fe2907956c9241151141",
+      "bytes": 409858048
+    },
+    "parent_v2": {
+      "path": "../../Reggie-FG32-25M-Pilot/train/last.reggie",
+      "sha256": "9f25140d130011b5f04c370bcd9d567f628bf655d2741573635346e075b1da4b",
+      "bytes": 409856512
+    },
+    "previous_v2": {
+      "path": "../../Reggie-FG32-25M-Pilot/train/step-6000.reggie",
+      "sha256": "d34161cfc5eac784955ce7182d66c26b0d53baef28f1cd530c2e9fba2889e1a4",
+      "bytes": 409856512
+    },
+    "control_v3": {
+      "path": "../Foundry-Assets/FG32-step0300-native.reggie",
+      "sha256": "6f30b909aa77c275fce4ed314d2addce36c8dae9f0328a71d691d7018027e5ea",
+      "bytes": 409858048
+    }
+  },
+  "corpus": "../Foundry-Assets/Foundry-Corpus-02",
+  "catalog_sha256": "895d6a8cc73f48c2628ffe852061d15d1785528520e33e5ffa957cdc72f57909",
+  "tokenizer_sha256": "72725ddf921f8848804a5b523218f0acde5c59f6f942c02d27fa8bc42128291a"
+}
