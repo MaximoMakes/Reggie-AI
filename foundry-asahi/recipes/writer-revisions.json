@@ -1,0 +1,11 @@
+{
+  "kind": "course",
+  "source": "context-631",
+  "seed": 631,
+  "device": "cpu",
+  "steps": 240,
+  "expanded": true,
+  "broadcast": true,
+  "phrases": true,
+  "protect": true
+}

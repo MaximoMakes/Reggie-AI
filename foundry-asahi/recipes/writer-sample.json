@@ -1,0 +1,10 @@
+{
+  "kind": "custom",
+  "source": "context-631",
+  "seed": 631,
+  "device": "cpu",
+  "steps": 10,
+  "origin": "Foundry sample",
+  "rights": "Synthetic examples",
+  "file": "writer-sample.jsonl"
+}

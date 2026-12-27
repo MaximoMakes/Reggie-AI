@@ -1,0 +1,1 @@
+{"kind":"sigma","steps":64,"interval":32,"precision":"fp32","scope":"projection","batch":4,"replicate":true,"export":false}

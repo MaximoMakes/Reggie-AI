@@ -1,0 +1,4 @@
+{"evidence":["Orla logged -3.20 mV.","Theo logged +6.10 mV."],"question":"What did Orla log?","answer":"Orla recorded -3.20 mV.","review":"ai-approved","split":"train"}
+{"evidence":["Orla logged -3.20 mV.","Theo logged +6.10 mV."],"question":"What did Theo log?","answer":"Theo recorded +6.10 mV.","review":"ai-approved","split":"train"}
+{"evidence":["Gail measured 84.00 °C.","Jules measured 81.20 °C."],"question":"Which reading belongs to Gail?","answer":"Gail recorded 84.00 °C.","review":"ai-approved","split":"dev"}
+{"evidence":["Gail measured 84.00 °C.","Jules measured 81.20 °C."],"question":"Which reading belongs to Dev?","answer":"Unknown.","review":"ai-approved","split":"dev"}

@@ -1,0 +1,14 @@
+{
+  "kind": "prose",
+  "source": "club-note.txt",
+  "rights": "Fictional Foundry demo",
+  "origin": "synthetic",
+  "author": "OpenAI Codex",
+  "language": "en",
+  "steps": 3,
+  "interval": 2,
+  "scope": "block",
+  "batch": 2,
+  "precision": "fp32",
+  "export": true
+}

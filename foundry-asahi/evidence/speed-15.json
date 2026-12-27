@@ -1,0 +1,32 @@
+{
+  "old": {
+    "model": "reader-631",
+    "cold_ms": 2949.858,
+    "warm_ms": 2.5112,
+    "p95_ms": 3.0713,
+    "requests": 288,
+    "bytes": 1056256,
+    "engine": "cpu",
+    "torch": true
+  },
+  "sameModel": {
+    "model": "reader-631",
+    "cold_ms": 461.697,
+    "warm_ms": 0.3345,
+    "p95_ms": 0.4627,
+    "requests": 288,
+    "bytes": 1056256,
+    "engine": "avx2",
+    "torch": false
+  },
+  "current": {
+    "model": "reader-7",
+    "cold_ms": 478.966,
+    "warm_ms": 0.3034,
+    "p95_ms": 0.4545,
+    "requests": 288,
+    "bytes": 330240,
+    "engine": "avx2",
+    "torch": false
+  }
+}
