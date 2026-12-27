@@ -1,5 +1,5 @@
 """Reggie Foundry for Fedora Asahi. Run with python3 foundry-asahi or python3 KIT.zip."""
-import argparse, hashlib, json, os, platform, shlex, shutil, sqlite3, stat, subprocess, sys, tempfile, zipfile
+import argparse, hashlib, os, platform, shlex, shutil, subprocess, sys, tempfile, zipfile
 from pathlib import Path, PurePosixPath
 from contextlib import ExitStack
 
@@ -63,8 +63,17 @@ def environment(prefix,app,offline,existing):
             print('Preparing a private CPU environment with',system,flush=True)
             subprocess.run([system,'-I','-m','venv',str(v)],check=True)
             pip=[str(exe),'-I','-m','pip','install','--disable-pip-version-check','--only-binary=:all:','--no-cache-dir']
-            if offline:pip+=['--no-index','--find-links',str(offline)]
-            subprocess.run(pip+['-r',str(app/'requirements-cpu.txt')],check=True)
+            requirements=app/'requirements-cpu.txt'
+            if offline:
+                pip+=['--no-index','--find-links',str(offline)]
+            else:
+                # Select PyTorch's dedicated ARM CPU index before resolving other dependencies.
+                # PyPI may otherwise select the much larger NVIDIA distribution on aarch64.
+                spec=next(line for line in requirements.read_text(encoding='utf8').splitlines() if line.startswith('torch=='))
+                if not spec.endswith('+cpu'):raise RuntimeError('CPU-only torch pin missing')
+                subprocess.run(pip+['--no-deps','--index-url','https://download.pytorch.org/whl/cpu',spec],check=True)
+            subprocess.run(pip+['-r',str(requirements)],check=True)
+            subprocess.run([str(exe),'-I','-c','import sys,torch; sys.exit("Expected a CPU build of torch" if torch.version.cuda or torch.version.hip else 0)'],check=True)
             subprocess.run([str(exe),'-I','-m','pip','check'],check=True)
             (v/'.ready').touch()
     subprocess.run([str(exe),'-I','-c','import torch,numpy,cryptography,pypdf,filelock,sqlite3; print("PyTorch",torch.__version__," NumPy",numpy.__version__); sqlite3.connect(":memory:").execute("create virtual table t using fts5(x)")'],check=True)

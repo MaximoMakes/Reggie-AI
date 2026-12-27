@@ -4,7 +4,7 @@ Run the local web interface and training studio on a little-endian ARM64 Linux s
 
 ## Install
 
-From the repository root, run the following commands as your regular user. The first line installs Fedora packages for the preferred Python environment and optional C++ build. You can skip it if Python 3.11 through 3.14 with venv, ensurepip and SQLite FTS5 is already installed. First setup needs an internet connection for Python wheels.
+From the repository root, run the following commands as your regular user. The first line installs Fedora packages for the preferred Python environment and optional C++ build. You can skip it if Python 3.11 through 3.14 with venv, ensurepip and SQLite FTS5 is already installed. First setup needs an internet connection for Python wheels. The private environment downloads the CPU build from PyTorch’s dedicated index before resolving the other dependencies.
 
 ~~~sh
 sudo dnf install python3.13 gcc-c++
