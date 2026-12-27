@@ -1,0 +1,43 @@
+name: Foundry on Linux ARM64
+on:
+  push:
+    branches: [foundry-asahi-1.5]
+    paths:
+      - 'foundry-asahi/**'
+      - '.github/workflows/foundry-asahi.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      FOUNDRY_DEVICE: cpu
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Check release files and install into the runner account
+        run: |
+          test "$(uname -m)" = aarch64
+          python3 foundry-asahi --verify
+          python3 foundry-asahi --no-launch
+          "$HOME/.local/bin/reggie-foundry" --check
+      - name: Check native kernels and CPU training in a new project
+        shell: bash
+        run: |
+          root="$HOME/.local/share/reggie-foundry"
+          py=$(echo "$root"/env/*/bin/python)
+          cd "$root"/apps/*
+          "$py" asahi_native.py --test
+          "$py" asahi_smoke.py
+          "$py" -m unittest discover -v
+          "$py" engine/test_rt3.py
