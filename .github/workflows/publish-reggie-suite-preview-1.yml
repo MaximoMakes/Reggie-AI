@@ -1,0 +1,32 @@
+name: Publish Reggie Suite 1.6 preview 1
+on:
+  push:
+    branches: [release/suite-v1.6.0-preview.1]
+permissions:
+  contents: write
+jobs:
+  preview:
+    if: github.repository == 'MaximoMakes/Reggie-AI' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Package only the verified public source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --no-checkout --depth 1 --branch main https://github.com/MaximoMakes/Reggie-AI.git source
+          git -C source checkout --quiet --detach 2e116881cf669e29039a53ab7af723c2fde6695b
+          cd source
+          echo '02310d2b570a90276392840a234e7f4bb59b697a0f98867efdf3d71b454b7ae7  SHA256SUMS' | sha256sum --check
+          sha256sum --check --quiet SHA256SUMS
+          git archive --format=zip --prefix=Reggie-Suite-v1.6.0-preview.1/ -o ../Reggie-Suite-v1.6.0-preview.1.zip 2e116881cf669e29039a53ab7af723c2fde6695b
+          cd ..
+          unzip -tq Reggie-Suite-v1.6.0-preview.1.zip
+          sha256sum Reggie-Suite-v1.6.0-preview.1.zip > Reggie-Suite-v1.6.0-preview.1.zip.sha256
+      - name: Publish a separate preview and keep the existing latest release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create suite-v1.6.0-preview.1 Reggie-Suite-v1.6.0-preview.1.zip Reggie-Suite-v1.6.0-preview.1.zip.sha256 \
+            --repo MaximoMakes/Reggie-AI --target 2e116881cf669e29039a53ab7af723c2fde6695b \
+            --prerelease --latest=false --title "Reggie Suite v1.6.0-preview.1" --notes-file source/RELEASE.md
