@@ -1,0 +1,373 @@
+[
+  {
+    "key": "start",
+    "name": "First steps",
+    "title": "Start with the right window",
+    "location": "Windows launchers",
+    "lead": "Open Reggie Chat to ask a question. Open Reggie Foundry to pick a model, review its answers, or manage a training run. Both work with local files.",
+    "go": 0,
+    "action": "Open Overview",
+    "picture": "overview",
+    "caption": "Overview shows the active training job and the separate model available in Chat.",
+    "steps": [
+      [
+        "Open Foundry",
+        "In the extracted suite folder, double-click Reggie Foundry.cmd. Wait for Overview. Use the side menu to find FG4 workspace, Model library and Backups. Scroll down if needed."
+      ],
+      [
+        "Check for work in progress",
+        "Look at the FG4 training card. If the counter is advancing, a worker is already running. Select View training to see the job. You can open Chat while it runs."
+      ],
+      [
+        "Send a first message",
+        "Select Reggie Chat or double-click Reggie Chat.cmd. Wait for Ready, type “Give me two ideas for a rainy afternoon” and press Enter."
+      ],
+      [
+        "Find help again",
+        "Choose User manual in Foundry. Search for a task such as “import” or “resume”. Open the matching section, then use its shortcut to go to the relevant screen."
+      ]
+    ],
+    "note": "The pictures show an example project. Your models, training counters and history will differ. Check important facts in generated answers."
+  },
+  {
+    "key": "chat",
+    "name": "Reggie Chat",
+    "title": "Ask a question and follow up",
+    "location": "Reggie Chat",
+    "lead": "Chat has one message box. Type your question directly. If a detail matters, include it in the message or in an earlier turn of the same conversation.",
+    "go": -1,
+    "action": "Open Reggie Chat",
+    "picture": "chat",
+    "caption": "Wait for Ready beside the model name. The arrow sends the message.",
+    "steps": [
+      [
+        "Choose a model",
+        "Pick a name from the model list. Wait for Ready. If a file disappeared or changed, refresh the list and choose a verified model before sending."
+      ],
+      [
+        "Write and send",
+        "Press Enter to send. Use Shift + Enter for a line break. Use the square Stop reply button to interrupt a long answer."
+      ],
+      [
+        "Find a conversation",
+        "Search chats and messages to find a title or message. Open a match to jump to it. Switching chats keeps drafts in memory until you close or reload the window."
+      ],
+      [
+        "Revisit a reply",
+        "Edit message keeps the original chat. Try again asks the selected model for a variation. A different reply opens in a new chat. An identical retry keeps the original."
+      ]
+    ],
+    "note": "Rename chat changes the title. Delete chat permanently removes that conversation from this device after confirmation. Your saved chats are separate from the training set."
+  },
+  {
+    "key": "library",
+    "name": "Import and switch models",
+    "title": "Load a local language model",
+    "location": "Model library / Chat models",
+    "lead": "A .reggie file contains inference weights. Foundry checks the architecture, tokenizer and file contents before it adds a local copy.",
+    "go": 5,
+    "action": "Open Model library",
+    "picture": "library",
+    "caption": "Open File details to check the model. Set default applies to a new Chat window.",
+    "steps": [
+      [
+        "Check installed models",
+        "Choose Model library, then Chat models. Expand File details. Check the model name, file size and SHA-256 digest. A digest identifies the precise file."
+      ],
+      [
+        "Import a copy",
+        "Paste the full Windows path of a trusted, compatible FG3 or FG4 .reggie file under Import a language model. Select Verify and import. An existing identical model appears only once."
+      ],
+      [
+        "Choose the starting model",
+        "Select Set default beside the desired entry. Open a new Chat window and check the displayed name. An open conversation keeps its selected model."
+      ],
+      [
+        "Switch within Chat",
+        "Select another installed language model from the list. Wait for Ready. If the original file is missing when you reopen a conversation, select a replacement explicitly."
+      ]
+    ],
+    "note": "Reggie Midget, Reggie Manz and Big Fella appear only after compatible exports are installed. A training snapshot named resume.pt cannot be imported here."
+  },
+  {
+    "key": "monitor",
+    "name": "Monitor training",
+    "title": "Read the FG4 training screen",
+    "location": "FG4 workspace / Live training",
+    "lead": "The large update counter belongs to the GPU worker. Each update is one optimizer step. Saved through shows the last verified recovery point.",
+    "go": 10,
+    "tab": 0,
+    "action": "Open Live training",
+    "picture": "queue20",
+    "caption": "Midget has saved through 602,682. Manz will wait for final evaluation and the backup on D.",
+    "steps": [
+      [
+        "Confirm the worker",
+        "Check the branch, status and report time. Loading, saving and evaluating can briefly hold the counter steady. The time estimate covers computation."
+      ],
+      [
+        "Read the token totals",
+        "Processed includes all tokens seen along this training path. Supervised counts the targets used for learning. The graph selector shows speed, memory and temperature."
+      ],
+      [
+        "Read the CPU results",
+        "In Two-turn conversations, choose Inspect saved replies. Compare two models and filter by skill or newly wrong answers. A complete pair requires two correct answers."
+      ],
+      [
+        "Manage the next trials",
+        "Under Up next, select Cancel queued trials and confirm Yes, cancel Manz to skip the trials while Midget continues. Select Keep queued to leave the plan in place."
+      ]
+    ],
+    "note": "Closing Foundry leaves the independent FG4 worker running. Manual sleep, a restart or power loss can interrupt it. Save and pause first if you plan to shut down."
+  },
+  {
+    "key": "recover",
+    "name": "Pause and recover",
+    "title": "Save progress and resume safely",
+    "location": "FG4 workspace / Checkpoints",
+    "lead": "The full checkpoint contains weights, optimizer state, training counters and random number states. Keep it if you want to continue training.",
+    "go": 10,
+    "tab": 3,
+    "action": "Open Checkpoints",
+    "picture": "points",
+    "caption": "Use the branch name, update and digest together to identify a saved generation.",
+    "steps": [
+      [
+        "Pause deliberately",
+        "In Live training, choose Save & pause once. Keep Windows running until the worker reports Paused and Saved through reaches the latest committed update."
+      ],
+      [
+        "Check the file",
+        "Open Checkpoints. Search by branch, step or digest. Select Verify on the intended row and wait for Matched. Reading a large file can take a while."
+      ],
+      [
+        "Resume the selected plan",
+        "Check the plan in Live training. Choose Resume training and confirm Start worker. Watch for increasing updates. For Midget 18 and 24, also check the Local worker message."
+      ],
+      [
+        "After an interruption",
+        "If Foundry shows Interrupted, verify the latest saved generation before resuming. Unsaved updates may be replayed. Leave incomplete save folders in place for inspection."
+      ]
+    ],
+    "note": "Resume restarts the selected training plan. Check the CPU trials and any pending queue separately after an interruption. Verify checks a saved file and leaves the active run alone."
+  },
+  {
+    "key": "compare",
+    "name": "Compare generated answers",
+    "title": "Find gains and regressions",
+    "location": "FG4 workspace / Compare replies",
+    "lead": "Use the same tests and decoding settings to compare two runs. A lower training loss alone cannot tell you whether the new model answers better.",
+    "go": 10,
+    "tab": 1,
+    "action": "Open Compare replies",
+    "picture": "compare",
+    "caption": "The filters show improved answers and failures that an average score can hide.",
+    "steps": [
+      [
+        "Set the comparison",
+        "Choose a Panel and a Before run, then select a compatible After run. The choices depend on the available results."
+      ],
+      [
+        "Inspect the changes",
+        "Use Changed to see different replies. Now correct shows gains. Regressions finds previously correct answers that the candidate missed. Use Search replies to focus on one topic."
+      ],
+      [
+        "Read the whole example",
+        "Compare the prompt, expected answer and both generated replies. In paired tasks, both answers must be correct. Check names, units, signs and changed facts."
+      ],
+      [
+        "Test conversation separately",
+        "Open Chat checks. Use Single replies for everyday messages and Three turns for conversations. Compare the model’s own replies with the reference history to find where an error starts."
+      ]
+    ],
+    "note": "Exact scoring is strict. A sensible paraphrase can miss an exact match, and a correct short answer may be a lucky guess. Read open replies for relevance, repetition and clarity."
+  },
+  {
+    "key": "data",
+    "name": "Prepare local data",
+    "title": "Prepare and inspect a source",
+    "location": "Data Studio",
+    "lead": "Choose the purpose before adding files. Reference builds a searchable local index. Language and Answers prepare training examples. Hold out reserves material for testing.",
+    "go": 1,
+    "action": "Open Data Studio",
+    "picture": "data",
+    "caption": "Changing Purpose changes the available fields and how Foundry handles your text.",
+    "steps": [
+      [
+        "Choose the right purpose",
+        "For a first import, use Reference. Choose Language for continuous prose, Answers for reviewed examples, or Hold out for a separate evaluation source."
+      ],
+      [
+        "Add and inspect text",
+        "Paste a source or choose Browse or Folder. Foundry accepts TXT, MD, JSONL, CSV, GZ and PDF inputs. For files, select Inspect text. Check PDF reading order and map CSV columns when needed."
+      ],
+      [
+        "Record permission",
+        "Fill in Rights / permission, Author group, Language and Origin. Keep related versions in the same group. Use Sensitive for preview only. Exclude private conversations and restricted material."
+      ],
+      [
+        "Review the result",
+        "Read warnings before confirming extraction. For Reference, select Index locally and open Reference to find the text. For Hold out, choose Reserve for testing. For a lesson, use Preview lesson."
+      ]
+    ],
+    "note": "Reference material stays separate from Reggie Chat. Indexing a file does not change model weights. FG4 workspace / Data quality reports the separate training library."
+  },
+  {
+    "key": "lesson",
+    "name": "Try a small experiment",
+    "title": "Preview a short practice run",
+    "location": "Data Studio / Starter",
+    "lead": "This walkthrough uses the FG3 experiment queue. You can stop after previewing the lesson without changing any weights. Wait for the GPU to be free before queueing a run.",
+    "go": 1,
+    "action": "Open Data Studio",
+    "picture": "lesson",
+    "caption": "Only the green text is scored in this example. The correct sum is 40.",
+    "steps": [
+      [
+        "Choose the starter lesson",
+        "In Data Studio set Purpose to Starter. Use the short addition exercise. Check the Starting checkpoint. If needed, open Model library, then FG3 parents, to inspect an available parent."
+      ],
+      [
+        "Set a small budget",
+        "Try 24 updates with Save every set to 8. Start with Last projection + norm and Calibrate automatically. Keep the portable export option checked if you want a .reggie file."
+      ],
+      [
+        "Inspect a sample",
+        "Select Preview lesson. The starter has 168 training rows and 24 development rows. Green tokens count toward the training score. Check the budget and disk estimate. Use Resample to check a different sum."
+      ],
+      [
+        "Run when ready",
+        "To proceed, select Queue training and confirm the number of runs and updates. Follow the run on Overview or in Experiments. Compare replies with the parent before selecting any result for future runs."
+      ]
+    ],
+    "note": "The FG3 queue and FG4 workspace have separate controls. Hold next affects queued work. Use Save & pause in the active training screen to stop a running job safely."
+  },
+  {
+    "key": "answers",
+    "name": "Review answer examples",
+    "title": "Prepare a reviewed answer file",
+    "location": "Data Studio / Answers",
+    "lead": "Use one JSON object per line in a UTF-8 JSONL file. The example below is deliberately pending so you can inspect the format before approving any answer.",
+    "go": 1,
+    "action": "Open Data Studio",
+    "picture": "answers",
+    "caption": "Expand Input & blind review for the required fields and an example.",
+    "steps": [
+      [
+        "Write a source row",
+        "Give each group a stable name. Keep all paraphrases or variants of an example together in train or dev. A dev row is for checking performance."
+      ],
+      [
+        "Verify the target",
+        "Check the answer against your source. Use human-approved only after a person reviews it. Use ai-approved only for examples that have gone through the corresponding review. Pending rows stay out of training."
+      ],
+      [
+        "Preview the file",
+        "Choose Answers in Data Studio. Add the JSONL file, complete the source information and select Preview lesson. Inspect dropped rows and the highlighted answer. Correct the source if the target is wrong."
+      ],
+      [
+        "Use blind review if appropriate",
+        "Input & blind review can export prompts without the answers. Keep private material local. If you have independent verdicts, paste the verdict JSONL and select Check verdicts."
+      ]
+    ],
+    "example": "{\"prompt\":\"Opposite of empty?\",\"answer\":\"Full.\",\"group\":\"v1\",\"split\":\"train\",\"review\":\"pending\"}",
+    "note": "A single pending row is only a format example. Training requires enough eligible, reviewed material. Keep held-out examples separate throughout the project."
+  },
+  {
+    "key": "tools",
+    "name": "Use the specialist tools",
+    "title": "Choose the right kind of test",
+    "location": "Model lab, Writer lab and Compare",
+    "lead": "Foundry separates everyday conversation from tasks that require source text, specialist models or a controlled comparison.",
+    "go": -2,
+    "action": "Open Model lab",
+    "picture": "lab",
+    "caption": "Model lab exposes test controls and specialists. Return with Back to Foundry.",
+    "steps": [
+      [
+        "Test a specialist",
+        "Open Model lab and choose New test. Select the Test model. A Reader or Writer may need a source passage and a question. These tools have their own tests and history."
+      ],
+      [
+        "Check the source",
+        "Use a small passage you can verify. Ask about one fact, then change just that fact and repeat the test. A copied word can still refer to the wrong person or the wrong time."
+      ],
+      [
+        "Use Writer lab for lessons",
+        "Choose Back to Foundry, then Writer lab. Inspect the starting writer, lesson and device. Preview the examples before committing to a training copy."
+      ],
+      [
+        "Compare compatible models",
+        "Use Compare for an FG3 checkpoint comparison. Use FG4 workspace for saved FG4 results. A specialist score describes that task only."
+      ]
+    ],
+    "note": "Reggie Chat accepts plain messages. No extra source field, reference lookup or review task is required to get an answer."
+  },
+  {
+    "key": "backup",
+    "name": "Back up and restore",
+    "title": "Keep a recoverable copy",
+    "location": "Backups",
+    "lead": "Choose a private folder with enough free space. Let the project finish saving before you start. A separate drive protects you if the working drive fails.",
+    "go": 6,
+    "action": "Open Backups",
+    "picture": "backup",
+    "caption": "Use the left panel to export. Restore into an unused folder on the right.",
+    "steps": [
+      [
+        "Prepare the project",
+        "Finish or pause active work and check that the project queue is empty. Save important FG4 recovery points separately. The backup can include private sources and references."
+      ],
+      [
+        "Choose what to keep",
+        "Enter a private destination folder. Include training recovery snapshots if you want to resume training. Include models and parent weights if you need those files in the backup."
+      ],
+      [
+        "Verify the archive",
+        "Select Create & verify backup. Record the ZIP location, file count and SHA-256 value. Keep the original project until you have checked the restored copy."
+      ],
+      [
+        "Restore safely",
+        "Use a trusted ZIP. Enter a New folder that does not already exist, then select Restore and check. Use the project launcher to open the restored copy. The current window keeps its original project."
+      ]
+    ],
+    "note": "The external corpus and the FG4 research workspace are separate from a Foundry project ZIP. Preserve the matching plans, code, checkpoint receipts, model files and corpus separately."
+  },
+  {
+    "key": "fix",
+    "name": "Troubleshooting",
+    "title": "Resolve common problems",
+    "location": "Troubleshooting",
+    "lead": "Start with the symptom. Keep the original model, checkpoint and any partially written files in place while you investigate.",
+    "go": 10,
+    "tab": 0,
+    "action": "Check the worker",
+    "steps": [
+      [
+        "The model is missing",
+        "Use Model library to verify and import the correct .reggie file. Refresh the model list and select it again. Check its digest if two files have the same name. A .pt training snapshot needs a separate export."
+      ],
+      [
+        "Chat cannot send",
+        "Wait for Ready or stop the current reply. Keep a copy of your draft. For a long message, send a shorter section. If context was dropped, start a fresh chat with the essential details."
+      ],
+      [
+        "The counter seems stuck",
+        "Check the worker status and last report. Saving and evaluation take time. If the report stays stale, check FG4 workspace and the local logs before attempting a restart. Avoid a second GPU worker."
+      ],
+      [
+        "Training will not resume",
+        "Check whether the plan is complete, a pause is still set, another job holds the GPU, or free space is low. If a checkpoint fails Verify, preserve it and return to a known-good copy before continuing."
+      ],
+      [
+        "An import has no training rows",
+        "Check the selected purpose, rights, split, review status and overlap warnings. A preview-only source, a pending answer or a test-only group contributes no training rows."
+      ],
+      [
+        "The wrong window opened",
+        "Use Reggie Chat.cmd for conversation and Reggie Foundry.cmd for project tools. In Foundry, Back to Foundry leaves Model lab. Return to this guide with User manual."
+      ]
+    ],
+    "note": "When reporting a problem, include the screen, action, branch, step and exact error. Remove private prompts, personal paths and source material before sharing."
+  }
+]

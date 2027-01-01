@@ -1,0 +1,9 @@
+{
+  "kind": "lesson",
+  "steps": 8,
+  "interval": 4,
+  "scope": "projection",
+  "batch": 2,
+  "precision": "fp32",
+  "export": true
+}
