@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.jsonl
+*.jsonl.gz
+*.reggie
+*.log
+step-*/
+.writing-*/
+summary.json
+receipt.json
+.venv/
+.env

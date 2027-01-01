@@ -1,6 +1,17 @@
 # Reggie-AI
 A local AI that can do some stuff, but mostly speaks in Shakesperean Toronto Mans.
 
+## Reggie on AWS · training preview
+
+[Run the EC2 preview](aws/README.md) to fine-tune the last layers of a private Reggie Midget (91.9M) or Reggie Manz (809.9M) checkpoint on one NVIDIA GPU. The command-line worker supports time limits, resumable checkpoints, direct answers and optional private S3 backups. The repository contains the code. Model weights and training data stay with the owner.
+
+With Python, PyTorch and NumPy installed, try the offline checks from the repository root.
+
+~~~sh
+python aws/reggie.py doctor --device cpu
+python aws/test_preview.py
+~~~
+
 ## Reggie Foundry 1.5 for Fedora Asahi
 
 This branch adds the Linux ARM64 port in [foundry-asahi](foundry-asahi/README.md). The original project remains in [reggie](reggie).
