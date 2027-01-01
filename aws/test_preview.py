@@ -36,6 +36,9 @@ class MemoryStore:
 
 
 class Preview(unittest.TestCase):
+    def test_cli_resolves_to_worker(self):
+        self.assertEqual(Path(reggie.__file__).resolve(), Path(__file__).resolve().with_name("reggie.py"))
+
     def setUp(self):
         torch.set_num_threads(1)
         work = TemporaryDirectory()

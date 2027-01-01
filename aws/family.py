@@ -10,9 +10,14 @@ import torch
 from torch import nn
 
 ENGINE = Path(__file__).resolve().parents[1] / "foundry-asahi" / "engine"
+# Foundry has its own reggie.py. Scope the engine path to these imports so
+# later CLI imports still resolve to the worker in this directory.
 sys.path.insert(0, str(ENGINE))
-from network import ReggieV4Torch
-from tokenizer import load_tokenizer
+try:
+    from network import ReggieV4Torch
+    from tokenizer import load_tokenizer
+finally:
+    sys.path.pop(0)
 
 VOCAB = ENGINE / "fresh_digit_bpe_2048.json"
 VOCAB_ID = "72725ddf921f8848804a5b523218f0acde5c59f6f942c02d27fa8bc42128291a"
