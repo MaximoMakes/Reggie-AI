@@ -19,7 +19,7 @@ python aws/reggie.py doctor --device cpu
 python aws/test_preview.py
 ~~~
 
-These offline checks need no weights, credentials or AWS account. They exercise attention, label masking, validation, time limits, pause and resume, damaged files and simulated S3 transfers. The preview has been checked on CPU with a real Midget snapshot. Manz has a parameter layout check. EC2, CUDA training in this worker and live S3 transfers still need a field test.
+These offline checks need no weights, credentials or AWS account. They exercise attention, label masking, validation, time limits, pause and resume, damaged files and simulated S3 transfers. A real Midget snapshot matched the desktop model's CPU scores at all 21 positions of a test prompt. A local RTX 3080 trial completed 32 updates with BF16, resumed to 40 and reopened the result on CPU. These are compatibility tests. The short GPU trial scored 0 of 4 on its development sample both before and after training. Manz has a parameter layout check only. EC2 and live S3 transfers still need a field test.
 
 ## 2. Prepare a private job on the source computer
 
